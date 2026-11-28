@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>AJ6X</title>
+  <link rel="self" type="application/atom+xml" href="https://aj6x.com/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://aj6x.com/"/>
+  <id>https://aj6x.com/feed.xml</id>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <author><name>AJ6X</name><uri>https://aj6x.com/</uri></author>
+  <icon>https://aj6x.com/favicon.svg</icon>
+  <entry>
+    <title>Chickadee Ridge W7N/WC-005</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7n-wc-005/"/>
+    <id>https://aj6x.com/w7n-wc-005/</id>
+    <published>2026-11-28T00:00:00Z</published>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>An easy walk on the Tahoe Rim Trail with chickadees eating from your hand, a short scramble to a boulder-topped ridge, and a storm that cut the 2022 activation short.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Slide Mountain W7N/WC-004</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7n-wc-004/"/>
+    <id>https://aj6x.com/w7n-wc-004/</id>
+    <published>2026-11-28T00:00:00Z</published>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>The other easy 10-pointer above the Mount Rose Highway: a steep service road to an antenna farm and a ski lift, a pen lost between the rocks, and enough RFI to send me to FT8.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Mount Rose W7N/WC-001</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7n-wc-001/"/>
+    <id>https://aj6x.com/w7n-wc-001/</id>
+    <published>2026-11-28T00:00:00Z</published>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>The highest summit above Lake Tahoe&#x27;s north shore: a popular trail past a waterfall, a long summit ridge, and three activators on top the same morning, which is how I met Derek W7DLZ and David K7DMJ.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Tamarack Peak W7N/WC-003</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7n-wc-003/"/>
+    <id>https://aj6x.com/w7n-wc-003/</id>
+    <published>2026-11-27T00:00:00Z</published>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Three times up the peak next to Mount Rose: in April snow among the skiers, with the day it clicked and the worst sunburn of my life; on a rushed Friday with Slide Mountain after; and with the kids, who built their mascots a log shelter.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Clyde Mountain W6/NS-296</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ns-296/"/>
+    <id>https://aj6x.com/w6-ns-296/</id>
+    <published>2026-11-27T00:00:00Z</published>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A steep bushwhack off Bowman Lake Road with our friend Derek W7DLZ: old jeep trails that lead nowhere, manzanita to swim through, and 10m for the 2024 challenge.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Mount Houghton W7N/WC-002</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7n-wc-002/"/>
+    <id>https://aj6x.com/w7n-wc-002/</id>
+    <published>2026-11-21T00:00:00Z</published>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A long, pleasant walk with our friend Derek W7DLZ, past a lake and through ancient whitebark pines, to a windy summit with 15m open to Japan, Brazil and Australia.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>West Prospect Peak W6/NE-020</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ne-020/"/>
+    <id>https://aj6x.com/w6-ne-020/</id>
+    <published>2026-11-21T00:00:00Z</published>
+    <updated>2026-11-21T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>On the way home from our first California QSO Party: a fire lookout, a singing dog, and hours of great conversation. SOTA came second, and that was fine.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Sunol Peak W6/NC-244</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-nc-244/"/>
+    <id>https://aj6x.com/w6-nc-244/</id>
+    <published>2026-11-21T00:00:00Z</published>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A summit that used to be hard to reach, now a public trail: three activations next to a noisy antenna farm, from 4 cold contacts to the three of us on the air.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Hawkins Peak W6/SC-213</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-sc-213/"/>
+    <id>https://aj6x.com/w6-sc-213/</id>
+    <published>2026-10-29T00:00:00Z</published>
+    <updated>2026-10-29T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A 4 AM start by last week&#x27;s clock, stairs cut into the rock on the High Peaks, a volunteer with a Yagi, and a very hot way down Condor Gulch.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>South Chalone Peak W6/SC-153</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-sc-153/"/>
+    <id>https://aj6x.com/w6-sc-153/</id>
+    <published>2026-10-28T00:00:00Z</published>
+    <updated>2026-10-28T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Three ways into South Chalone&#x27;s activation zone: a summit decorated with trash, a snake that wouldn&#x27;t move, and 15m open to Japan from deep in the brush.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>North Chalone Peak W6/SC-149</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-sc-149/"/>
+    <id>https://aj6x.com/w6-sc-149/</id>
+    <published>2026-10-28T00:00:00Z</published>
+    <updated>2026-10-28T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Three trips through the Bear Gulch caves to the fire lookout on North Chalone: 20m CW, and an Outhouse On The Air.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Black Mountain W6/NC-386</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-nc-386/"/>
+    <id>https://aj6x.com/w6-nc-386/</id>
+    <published>2026-10-26T00:00:00Z</published>
+    <updated>2026-10-26T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>The first ever activation of Black Mountain, on MALT&#x27;s Day on the Ranch: 40m for the regulars, 15m for DX, and a QRT mid-pileup.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Hicks Mountain W6/NC-362</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-nc-362/"/>
+    <id>https://aj6x.com/w6-nc-362/</id>
+    <published>2026-10-26T00:00:00Z</published>
+    <updated>2026-10-26T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>The first ever activation of a private Marin summit, on a MALT ranch hike: six contacts on 40m CW, with seven minutes to spare.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+</feed>
