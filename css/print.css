@@ -121,7 +121,7 @@ figure img {
 }
 
 /* a single photo prints the size of one in a pair of landscapes (half the text width less the gap,
-   3.26in), centred, so every photo on paper is about the same size */
+   3.26in), centered, so every photo on paper is about the same size */
 :not(.row) > figure.photo { width: 3.26in; margin-inline: auto; }
 /* a panorama (2:1 or wider) alone takes the full text width: at 3.26in it would be a thin strip */
 :not(.row) > figure.photo.wide { width: auto; }
@@ -290,7 +290,7 @@ figure.banner { margin: 0; }
 
 /* Summit to summit: the map first, on a page with its heading, in a print frame of its own (6.72 × 7.8 in, wider than the screen map,
    as the hiking map's); the groups and the notes after it. The hiking map's paper colors, and one red ramp, darkest for the
-   strongest link, so it reads in grey too. Explicit sizes: WebKit doesn't size an inline SVG from height: auto. The markers,
+   strongest link, so it reads in gray too. Explicit sizes: WebKit doesn't size an inline SVG from height: auto. The markers,
    drawn for the screen frame, are placed by --left and --span. */
 h2#s2s { break-before: page; page-break-before: always; break-after: avoid; page-break-after: avoid; margin-top: 0; }
 details.s2s { display: none; }

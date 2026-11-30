@@ -169,7 +169,7 @@ figure img { width: 100%; }
 figure:is(.map, .aerial) img { max-height: none; }
 
 /* photos: one per row, at the text width, never taller than 70% of the window, so it leaves room for
-   its caption and some text on a laptop (a capped photo is centred in its box) */
+   its caption and some text on a laptop (a capped photo is centered in its box) */
 figure.photo { max-width: var(--prose); margin-inline: auto; }
 figure.photo img { max-height: 70vh; max-height: 70svh; object-fit: contain; }
 /* a phone on its side: 70% of a ~400px window is a thumbnail, so a photo fills the visible height
@@ -200,8 +200,8 @@ figure.qsomap .hit:hover + .tip, figure.qsomap .hit:focus + .tip { visibility: v
 figure.qsomap .hit { cursor: default; outline: none; }
 figure.qsomap .hit:focus-visible { stroke: #fff; stroke-width: 6; }
 figcaption .key { white-space: nowrap; margin-right: 0.6em; }
-figure.map a.full { display: block; cursor: zoom-in; }   /* the map opens its full-colour paper version */
-/* aerial photo: the photo and its marks stacked (both capped and centred alike) */
+figure.map a.full { display: block; cursor: zoom-in; }   /* the map opens its full-color paper version */
+/* aerial photo: the photo and its marks stacked (both capped and centered alike) */
 figure.aerial .stack { display: grid; width: min(100%, 91vh); width: min(100%, 91svh); margin: 0 auto; }   /* nearly square: all of it in the window */
 figure.aerial .stack img { grid-area: 1 / 1; }
 /* its key on a patch of photo green, as the marks are drawn on the photo (summit.py PALETTES['photo']) */
@@ -508,7 +508,7 @@ footer.site {
   header.site nav { flex-direction: column; flex-wrap: nowrap; }
   /* the links' text on the hexagon's straight left side (x 3.215 of the logo's 48) */
   header.site nav a { padding: 0.5em 1rem 0.5em calc(1rem + (var(--sidebar) - 2rem) * 3.215 / 48); }
-  main, footer.site { grid-column: 2; margin-inline: auto; }   /* centred in the space beside the sidebar */
+  main, footer.site { grid-column: 2; margin-inline: auto; }   /* centered in the space beside the sidebar */
 }
 
 /* ---- article bits */
