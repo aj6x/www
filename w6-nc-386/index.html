@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -96,7 +96,7 @@
       <figure class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0869-pano-banner/hdr-small.avif 1008w, /images/sota-2026-0869-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0869-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0869-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0869-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0869-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0869-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-0869-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Panorama from the summit: the antenna mast in the grass, and Nicasio Reservoir below among green hills" width="2016" height="672" fetchpriority="high">
         </picture>
         <figcaption>From the summit towards Nicasio Reservoir, with my antenna mast in the foreground.</figcaption>
@@ -182,21 +182,21 @@
         <figcaption>Track: 6.2 mi, 1,479′ of climbing, 49′ to 1,274′<span class="download"> · <a href="track.gpx" download>GPX track</a></span><br><span class="cell-key">Cell service, 4G, from the carriers' maps: <span><i class="good"></i>good</span> <span><i class="fair"></i>fair</span> <span><i class="weak"></i>weak</span></span></figcaption>
       </figure>
       <p>Black Mountain rises right above Point Reyes Station in West Marin, between the town and Nicasio Reservoir. It&rsquo;s also known as Elephant Mountain. It&rsquo;s all private ranch land: grassy slopes, cattle and sheep, and great views over the reservoir. It&rsquo;s been a SOTA summit since 2012, but nobody had ever activated it.</p>
-      <p>My friend Tony <a href="https://km6am.com">KM6AM</a> told me about the Marin Agricultural Land Trust (MALT), which organizes open days on private Marin ranches. We talked about activating Black Mountain on a 2025 hike, but it fell through because of competing kids&rsquo; activities. This time I found out about the <a href="https://malt.org/malt_events/2026-malt-day-on-the-ranch/">Day on the Ranch</a> event just a few days before it was scheduled. With spots still available, I signed up and asked Tony if he could join. He had something else to do that day. In fact, so did I: I was volunteering for the weekend at the Henry E. Bothin Youth Camp, and I didn&rsquo;t know yet if I could actually make it.</p>
+      <p>My friend Tony <a href="https://km6am.com" data-print="km6am.com">KM6AM</a> told me about the Marin Agricultural Land Trust (MALT), which organizes open days on private Marin ranches. We talked about activating Black Mountain on a 2025 hike, but it fell through because of competing kids&rsquo; activities. This time I found out about the <a href="https://malt.org/malt_events/2026-malt-day-on-the-ranch/" data-print="malt.org">Day on the Ranch</a> event just a few days before it was scheduled. With spots still available, I signed up and asked Tony if he could join. He had something else to do that day. In fact, so did I: I was volunteering for the weekend at the Henry E. Bothin Youth Camp, and I didn&rsquo;t know yet if I could actually make it.</p>
       <p>Later that year, another MALT hike took me to <a href="/w6-nc-362/">Hicks Mountain</a>, just across Nicasio Reservoir.</p>
       <h2>The ranch</h2>
-      <p>The ranch is about 1,200 acres on the west side of the mountain, from the edge of town down to the floodplain of Lagunitas Creek. Both the ranch and the mountain are named after James &ldquo;Santiago&rdquo; Black, who made a fortune ranching cattle during the Gold Rush. At one point he was the biggest property taxpayer in Marin, and he was also mayor of San Rafael, a judge and the county coroner. (<a href="https://www.blackmountainranch.info">Black Mountain Ranch</a>)</p>
-      <p>MALT bought the development rights in 1993, so the ranch stays agricultural and can never be subdivided. In 2021 it changed hands for only the third time since the Mexican land grant: Marcel Houtzager, a money manager from Ross, bought it from Dave Osborn for $8.8 million. He&rsquo;s not a rancher himself, and he calls MALT a co-owner. (<a href="https://www.ptreyeslight.com/article/historic-sale-black-mountain">Point Reyes Light</a>)</p>
-      <p>Today the ranch hosts many small operations. Stemple Creek Ranch (Loren and Lisa Poncia) grazes about 140 Black Angus beef cattle, Three Bags Full keeps about 60 Jacob sheep for wool, The Farm grows flowers and vegetables, Fibershed works on local fiber and dye plants, and Point Reyes Lavender grows, well, lavender. Little Wing Farm grew vegetables and flowers for its farm stand by the road, but it appears to have closed. The three-story barn by Point Reyes–Petaluma Road has been renovated, too. (<a href="https://www.blackmountainranch.info">Black Mountain Ranch</a>, <a href="https://malt.org/agriculture/black-mountain-ranch-community/">MALT</a>)</p>
+      <p>The ranch is about 1,200 acres on the west side of the mountain, from the edge of town down to the floodplain of Lagunitas Creek. Both the ranch and the mountain are named after James &ldquo;Santiago&rdquo; Black, who made a fortune ranching cattle during the Gold Rush. At one point he was the biggest property taxpayer in Marin, and he was also mayor of San Rafael, a judge and the county coroner. (<a href="https://www.blackmountainranch.info" data-print="blackmountainranch.info">Black Mountain Ranch</a>)</p>
+      <p>MALT bought the development rights in 1993, so the ranch stays agricultural and can never be subdivided. In 2021 it changed hands for only the third time since the Mexican land grant: Marcel Houtzager, a money manager from Ross, bought it from Dave Osborn for $8.8 million. He&rsquo;s not a rancher himself, and he calls MALT a co-owner. (<a href="https://www.ptreyeslight.com/article/historic-sale-black-mountain" data-print="ptreyeslight.com">Point Reyes Light</a>)</p>
+      <p>Today the ranch hosts many small operations. Stemple Creek Ranch (Loren and Lisa Poncia) grazes about 140 Black Angus beef cattle, Three Bags Full keeps about 60 Jacob sheep for wool, The Farm grows flowers and vegetables, Fibershed works on local fiber and dye plants, and Point Reyes Lavender grows, well, lavender. Little Wing Farm grew vegetables and flowers for its farm stand by the road, but it appears to have closed. The three-story barn by Point Reyes–Petaluma Road has been renovated, too. (<a href="https://www.blackmountainranch.info" data-print="blackmountainranch.info">Black Mountain Ranch</a>, <a href="https://malt.org/agriculture/black-mountain-ranch-community/" data-print="malt.org">MALT</a>)</p>
       <h2>Getting there</h2>
-      <p>The ranch is open only for organized events. MALT&rsquo;s <a href="https://malt.org/malt_events/2026-malt-day-on-the-ranch/">Day on the Ranch</a> was on Saturday, 2 May 2026, from 1 to 4 PM: live music, picnics, local cheese and soft serve, food and wool from the ranch&rsquo;s farmers, and hikes. It&rsquo;s free, with a suggested $30 donation. MALT also holds hikes here in the fall (the latest on <a href="https://malt.org/?p=21375">24 October 2026</a>): six miles round trip and about 1,200′ of climbing to the top, steep in places and exposed to sun, wind or rain, or a shorter walk and a picnic. My GPS says 6.2 miles and 1,480′, the whole hike. The ranch also runs its own <a href="https://www.blackmountainranch.info">tours, hikes and workshops</a>.</p>
+      <p>The ranch is open only for organized events. MALT&rsquo;s <a href="https://malt.org/malt_events/2026-malt-day-on-the-ranch/" data-print="malt.org">Day on the Ranch</a> was on Saturday, 2 May 2026, from 1 to 4 PM: live music, picnics, local cheese and soft serve, food and wool from the ranch&rsquo;s farmers, and hikes. It&rsquo;s free, with a suggested $30 donation. MALT also holds hikes here in the fall (the latest on <a href="https://malt.org/?p=21375" data-print="malt.org">24 October 2026</a>): six miles round trip and about 1,200′ of climbing to the top, steep in places and exposed to sun, wind or rain, or a shorter walk and a picnic. My GPS says 6.2 miles and 1,480′, the whole hike. The ranch also runs its own <a href="https://www.blackmountainranch.info" data-print="blackmountainranch.info">tours, hikes and workshops</a>.</p>
       <ul>
         <li><strong>When:</strong> whenever MALT organizes the next hike.</li>
         <li><strong>Water:</strong> none on the trail.</li>
         <li><strong>Time:</strong> the event ran from 1 to 4 PM. That was enough time to set up properly, operate for about half an hour, and pack away.</li>
         <li><strong>Sun:</strong> none that day: nice and cool weather for hiking. There&rsquo;s no shade, so a summer day could get very hot.</li>
         <li><strong>Fog and wind:</strong> on this day it was cool and cloudy, perfect for a quick hike. On a sunny day, one Peakbagger trip report estimated sustained winds of 30 mph or more near the top, so bring a layer.</li>
-        <li><strong>Dogs and smoking:</strong> no dogs other than service animals, and no smoking: these are working ranches. (<a href="https://malt.org/events-hike-info/">MALT&rsquo;s event policies</a>)</li>
+        <li><strong>Dogs and smoking:</strong> no dogs other than service animals, and no smoking: these are working ranches. (<a href="https://malt.org/events-hike-info/" data-print="malt.org">MALT&rsquo;s event policies</a>)</li>
         <li><strong>Toilets:</strong> portable toilets at the trailhead.</li>
         <li><strong>Ticks:</strong> it was wet, and parts of the trail were overgrown. I kept checking, but found none out there. The only one we saw all day was in the car on the way down, crawling on a fellow hiker&rsquo;s leg.</li>
         <li><strong>Cell:</strong> Verizon worked on much of the hike.</li>
@@ -213,7 +213,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0857/hdr-small.avif 1008w, /images/sota-2026-0857/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0857/sdr-avif-small.avif 1008w, /images/sota-2026-0857/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0857/sdr-avif-small.avif 1008w, /images/sota-2026-0857/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0857/sdr-small.jpg" srcset="/images/sota-2026-0857/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A gravel ranch road climbing between a wire fence and tall grass, under a cloudy sky, with a small shed on the hill ahead" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Near the start: a nice ranch road at a good slope.</figcaption>
@@ -221,7 +221,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0858/hdr-small.avif 1008w, /images/sota-2026-0858/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0858/sdr-avif-small.avif 1008w, /images/sota-2026-0858/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0858/sdr-avif-small.avif 1008w, /images/sota-2026-0858/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0858/sdr-small.jpg" srcset="/images/sota-2026-0858/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Black Mountain, a green cone-shaped peak, beyond tall grass and bright green shrubs" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Close to the ridge, looking back over my shoulder at Black Mountain.</figcaption>
@@ -232,7 +232,7 @@
       <figure class="photo" style="--aspect: 1.3333">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0859/hdr-small.avif 1008w, /images/sota-2026-0859/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0859/sdr-avif-small.avif 1008w, /images/sota-2026-0859/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0859/sdr-avif-small.avif 1008w, /images/sota-2026-0859/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0859/sdr-small.jpg" srcset="/images/sota-2026-0859/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A pillar of rock standing alone in a grassy field, Black Mountain in the distance on the left" width="2016" height="1512" decoding="async">
         </picture>
         <figcaption>Up on the ridge: Black Mountain, and an interesting rock.</figcaption>
@@ -241,7 +241,7 @@
       <figure class="photo wide" style="--aspect: 3.0000">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0860/hdr-small.avif 1008w, /images/sota-2026-0860/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0860/sdr-avif-small.avif 1008w, /images/sota-2026-0860/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0860/sdr-avif-small.avif 1008w, /images/sota-2026-0860/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0860/sdr-small.jpg" srcset="/images/sota-2026-0860/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A line of black cattle standing behind a fence across a grassy field, all facing the camera" width="2016" height="672" decoding="async">
         </picture>
         <figcaption>Farther on the ridge: a group of cows looking at us intensely from behind a fence. They were so focused on the hikers, maybe they don&#x27;t see that every day. Both the humans and the cows were fascinated by the curious creatures on the other side. After a minute I conceded the staring contest and resumed the hike.</figcaption>
@@ -250,7 +250,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0862/hdr-small.avif 1008w, /images/sota-2026-0862/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0862/sdr-avif-small.avif 1008w, /images/sota-2026-0862/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0862/sdr-avif-small.avif 1008w, /images/sota-2026-0862/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0862/sdr-small.jpg" srcset="/images/sota-2026-0862/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="An old shed with a broken roof in a grassy field, Black Mountain in the distance, two wheel tracks through the grass in front" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Somewhat farther on the ridge: an old shed, and Black Mountain in the distance. Note the overgrown ranch road.</figcaption>
@@ -258,7 +258,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0864/hdr-small.avif 1008w, /images/sota-2026-0864/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0864/sdr-avif-small.avif 1008w, /images/sota-2026-0864/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0864/sdr-avif-small.avif 1008w, /images/sota-2026-0864/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0864/sdr-small.jpg" srcset="/images/sota-2026-0864/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Buildings and a road winding up across a grassy slope, with water and hills in the distance" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Off to the side, on the neighboring property: not sure what this is, but there&#x27;s a nice road all the way up.</figcaption>
@@ -270,7 +270,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0865/hdr-small.avif 1008w, /images/sota-2026-0865/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0865/sdr-avif-small.avif 1008w, /images/sota-2026-0865/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0865/sdr-avif-small.avif 1008w, /images/sota-2026-0865/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0865/sdr-small.jpg" srcset="/images/sota-2026-0865/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A grassy ridge with a two-track road leading to a steep green slope, a red truck parked by a fence on the left" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Close by, a truck idling on the other side of the fence. Maybe making sure nobody accidentally jumps the fence into the neighboring property?</figcaption>
@@ -278,7 +278,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0866/hdr-small.avif 1008w, /images/sota-2026-0866/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0866/sdr-avif-small.avif 1008w, /images/sota-2026-0866/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0866/sdr-avif-small.avif 1008w, /images/sota-2026-0866/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0866/sdr-small.jpg" srcset="/images/sota-2026-0866/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A shiny black beetle on bare soil next to a small green plant" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>This little fella was recklessly idling on the road. Later I looked it up: it turned out to be a darkling beetle (Eleodes), also known as a stink beetle.</figcaption>
@@ -292,7 +292,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0867/hdr-small.avif 1008w, /images/sota-2026-0867/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0867/sdr-avif-small.avif 1008w, /images/sota-2026-0867/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0867/sdr-avif-small.avif 1008w, /images/sota-2026-0867/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0867/sdr-small.jpg" srcset="/images/sota-2026-0867/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A grassy hilltop ahead with antennas and small structures on top, a reservoir in the valley on the left" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The towers ahead, on the false summit.</figcaption>
@@ -300,7 +300,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0868/hdr-small.avif 1008w, /images/sota-2026-0868/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0868/sdr-avif-small.avif 1008w, /images/sota-2026-0868/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0868/sdr-avif-small.avif 1008w, /images/sota-2026-0868/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0868/sdr-small.jpg" srcset="/images/sota-2026-0868/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A rounded grassy hilltop with a cluster of antennas, equipment sheds and a parked car, hazy hills beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>From the summit, looking back at the false summit and all its towers.</figcaption>
@@ -312,7 +312,7 @@
       <figure class="photo" style="--aspect: 1.3333">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0878/hdr-small.avif 1008w, /images/sota-2026-0878/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0878/sdr-avif-small.avif 1008w, /images/sota-2026-0878/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0878/sdr-avif-small.avif 1008w, /images/sota-2026-0878/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0878/sdr-small.jpg" srcset="/images/sota-2026-0878/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A black fiberglass mast in the grass with a thin wire running from it, a backpack at its foot, Nicasio Reservoir below" width="2016" height="1512" decoding="async">
         </picture>
         <figcaption>The antenna mast on the summit, with Nicasio Reservoir below.</figcaption>
@@ -340,7 +340,7 @@
       <figure class="photo" style="--aspect: 1.3333">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0879/hdr-small.avif 1008w, /images/sota-2026-0879/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0879/sdr-avif-small.avif 1008w, /images/sota-2026-0879/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0879/sdr-avif-small.avif 1008w, /images/sota-2026-0879/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0879/sdr-small.jpg" srcset="/images/sota-2026-0879/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A big white fluffy dog sleeping on bare ground" width="2016" height="1512" decoding="async">
         </picture>
         <figcaption>A member of the security team, watching the trailhead gate.</figcaption>

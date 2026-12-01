@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -96,7 +96,7 @@
       <figure class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1547-banner/hdr-small.avif 1008w, /images/sota-2022-1547-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2022-1547-banner/sdr-avif-small.avif 1008w, /images/sota-2022-1547-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2022-1547-banner/sdr-avif-small.avif 1008w, /images/sota-2022-1547-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2022-1547-banner/sdr-small.jpg" srcset="/images/sota-2022-1547-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A rocky summit with a row of wind-bent whitebark pines, bare light-gray peaks beyond, and a desert valley under big clouds on the left" width="2016" height="672" fetchpriority="high">
         </picture>
         <figcaption>From the summit, looking east-southeast: Slide Mountain in the middle, Tamarack Peak on the right, and the valleys toward Reno on the left.</figcaption>
@@ -181,10 +181,10 @@
         <figcaption>Track: 8.6 mi, 1,892′ of climbing, 8,898′ to 10,483′<span class="download"> · <a href="track.gpx" download>GPX track</a></span><br><span class="cell-key">Cell service, 4G, from the carriers' maps: <span><i class="good"></i>good</span> <span><i class="fair"></i>fair</span> <span><i class="weak"></i>weak</span></span></figcaption>
       </figure>
       <p>Mount Houghton is the second highest of the four 10-point summits clustered around Mount Rose, in Washoe County, Nevada, high above Incline Village and Lake Tahoe: Mount Rose (10,776′), Mount Houghton (10,490′), Tamarack Peak (9,897′) and Slide Mountain (9,698′). It&rsquo;s in the Mount Rose Wilderness, on the Humboldt-Toiyabe National Forest.</p>
-      <p>We went hiking for the weekend with our friend Derek <a href="https://sotl.as/activators/W7DLZ">W7DLZ</a>. If you chase SOTA in the West, you know the call: six times Mountain Goat, with over 900 activations on more than 300 summits (<a href="https://sotl.as/activators/W7DLZ">SOTLAS</a>, November 2026). He was the first Nevada-grown activator to make Mountain Goat twice (<a href="https://reflector.sota.org.uk/t/derek-w7dlz-2x-mg-pack-leader-in-w7n-s/35287">SOTA Reflector</a>, 2024), and in 2025 he was the top US activator by points, with a new US record of 1,820 points, which he has already beaten in 2026: he keeps breaking his own records! He also earned two Mountain Goats in about 12 months (2,000 activator points), which he thinks may be another record. He is a great inspiration to our family!</p>
+      <p>We went hiking for the weekend with our friend Derek <a href="https://sotl.as/activators/W7DLZ" data-print="sotl.as">W7DLZ</a>. If you chase SOTA in the West, you know the call: six times Mountain Goat, with over 900 activations on more than 300 summits (<a href="https://sotl.as/activators/W7DLZ" data-print="sotl.as">SOTLAS</a>, November 2026). He was the first Nevada-grown activator to make Mountain Goat twice (<a href="https://reflector.sota.org.uk/t/derek-w7dlz-2x-mg-pack-leader-in-w7n-s/35287" data-print="reflector.sota.org.uk">SOTA Reflector</a>, 2024), and in 2025 he was the top US activator by points, with a new US record of 1,820 points, which he has already beaten in 2026: he keeps breaking his own records! He also earned two Mountain Goats in about 12 months (2,000 activator points), which he thinks may be another record. He is a great inspiration to our family!</p>
       <h2>Getting there</h2>
       <p>The hike starts at the Mount Rose Summit Trailhead, on the pass of the Mount Rose Highway (NV-431), at about 8,900′, with parking and restrooms: the same trailhead as for <a href="/w7n-wc-003/">Tamarack Peak</a>, <a href="/w7n-wc-001/">Mount Rose</a> and <a href="/w7n-wc-004/">Slide Mountain</a>. From there it&rsquo;s the Tahoe Rim Trail, around Tamarack Peak and past Third Creek Pond, then up the ridge to the top.</p>
-      <p>No parking fee, any time of year. In summer the lot fills up on weekends and holidays: start early. In winter, Derek tells us, the Mount Rose trailhead lot at the pass is partly plowed, and still free. He thinks he saw new signs restricting parking along the highway, so check before you park on the shoulder (<a href="https://tahoerimtrail.org/winter-access/">Tahoe Rim Trail Association</a>).</p>
+      <p>No parking fee, any time of year. In summer the lot fills up on weekends and holidays: start early. In winter, Derek tells us, the Mount Rose trailhead lot at the pass is partly plowed, and still free. He thinks he saw new signs restricting parking along the highway, so check before you park on the shoulder (<a href="https://tahoerimtrail.org/winter-access/" data-print="tahoerimtrail.org">Tahoe Rim Trail Association</a>).</p>
       <ul>
         <li><strong>When:</strong> summer and early fall, once the snow is gone.</li>
         <li><strong>Water:</strong> none on the trail (the pond is not for drinking without a filter).</li>
@@ -200,7 +200,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0146/hdr-small.avif 1008w, /images/sota-2022-0146/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0146/sdr-avif-small.avif 1008w, /images/sota-2022-0146/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0146/sdr-avif-small.avif 1008w, /images/sota-2022-0146/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0146/sdr-small.jpg" srcset="/images/sota-2022-0146/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A big round seed head of salsify among small white and pink wildflowers" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Salsify, also called goat&#x27;s beard, gone to seed. Fitting, on a SOTA hike!</figcaption>
@@ -208,19 +208,19 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1322/hdr-small.avif 1008w, /images/sota-2022-1322/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-1322/sdr-avif-small.avif 1008w, /images/sota-2022-1322/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1322/sdr-avif-small.avif 1008w, /images/sota-2022-1322/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-1322/sdr-small.jpg" srcset="/images/sota-2022-1322/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Lake Tahoe in the distance below wispy clouds, forest and a meadow in front, a dead tree in the foreground" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Walking around Tamarack Peak, with Lake Tahoe on the left.</figcaption>
         </figure>
       </div>
 
-      <p>Then past a nice lake, Third Creek Pond, and on through the whitebark pines. They look amazing up here, twisted and bleached by the wind. Whitebark pines can live for over a thousand years, and they depend on a single bird, the Clark&rsquo;s nutcracker, to plant their seeds: it hides them in the ground for the winter and forgets some of them. Since 2022 they&rsquo;re listed as threatened under the Endangered Species Act, because of blister rust, beetles and a warming climate (<a href="https://www.fws.gov/species/whitebark-pine-pinus-albicaulis">U.S. Fish and Wildlife Service</a>).</p>
+      <p>Then past a nice lake, Third Creek Pond, and on through the whitebark pines. They look amazing up here, twisted and bleached by the wind. Whitebark pines can live for over a thousand years, and they depend on a single bird, the Clark&rsquo;s nutcracker, to plant their seeds: it hides them in the ground for the winter and forgets some of them. Since 2022 they&rsquo;re listed as threatened under the Endangered Species Act, because of blister rust, beetles and a warming climate (<a href="https://www.fws.gov/species/whitebark-pine-pinus-albicaulis" data-print="fws.gov">U.S. Fish and Wildlife Service</a>).</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0147/hdr-small.avif 1008w, /images/sota-2022-0147/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0147/sdr-avif-small.avif 1008w, /images/sota-2022-0147/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0147/sdr-avif-small.avif 1008w, /images/sota-2022-0147/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0147/sdr-small.jpg" srcset="/images/sota-2022-0147/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="The trail passing between weathered, twisted whitebark pine trunks, some fallen, under a blue sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Through the old whitebark pines.</figcaption>
@@ -228,7 +228,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0150/hdr-small.avif 1008w, /images/sota-2022-0150/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0150/sdr-avif-small.avif 1008w, /images/sota-2022-0150/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0150/sdr-avif-small.avif 1008w, /images/sota-2022-0150/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0150/sdr-small.jpg" srcset="/images/sota-2022-0150/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A slope covered in small white flowers, scattered pines, and a craggy volcanic ridge across the valley under building clouds" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Further up, looking down toward Tamarack Peak.</figcaption>
@@ -243,7 +243,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1113/hdr-small.avif 1008w, /images/sota-2026-1113/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1113/sdr-avif-small.avif 1008w, /images/sota-2026-1113/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1113/sdr-avif-small.avif 1008w, /images/sota-2026-1113/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1113/sdr-small.jpg" srcset="/images/sota-2026-1113/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A rocky ridge leading to a rounded brown summit under a deep blue sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>From the top, looking northeast toward Mount Rose.</figcaption>
@@ -251,7 +251,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1114/hdr-small.avif 1008w, /images/sota-2026-1114/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1114/sdr-avif-small.avif 1008w, /images/sota-2026-1114/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1114/sdr-avif-small.avif 1008w, /images/sota-2026-1114/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1114/sdr-small.jpg" srcset="/images/sota-2026-1114/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A plush goat mascot in a white jacket sitting on top of a stone cairn" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Our mascot made it to the top, too.</figcaption>
@@ -262,7 +262,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0148/hdr-small.avif 1008w, /images/sota-2022-0148/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0148/sdr-avif-small.avif 1008w, /images/sota-2022-0148/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0148/sdr-avif-small.avif 1008w, /images/sota-2022-0148/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0148/sdr-small.jpg" srcset="/images/sota-2022-0148/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A rough stone cairn on the summit, hazy ridges beyond and a reservoir catching the sun in the distance" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The summit cairn.</figcaption>
@@ -270,7 +270,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1547/hdr-small.avif 1008w, /images/sota-2022-1547/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-1547/sdr-avif-small.avif 1008w, /images/sota-2022-1547/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1547/sdr-avif-small.avif 1008w, /images/sota-2022-1547/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-1547/sdr-small.jpg" srcset="/images/sota-2022-1547/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A rocky summit with a row of wind-bent whitebark pines, bare light-gray peaks beyond, and a desert valley under big clouds on the left" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The view from the summit, east-southeast: Slide Mountain in the middle, Tamarack Peak on the right.</figcaption>
@@ -302,7 +302,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0149/hdr-small.avif 1008w, /images/sota-2022-0149/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0149/sdr-avif-small.avif 1008w, /images/sota-2022-0149/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0149/sdr-avif-small.avif 1008w, /images/sota-2022-0149/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0149/sdr-small.jpg" srcset="/images/sota-2022-0149/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A rocky trail along the ridge, forested valleys below and a reservoir shining in the distance" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Almost there, looking back.</figcaption>
@@ -310,7 +310,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1115/hdr-small.avif 1008w, /images/sota-2026-1115/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1115/sdr-avif-small.avif 1008w, /images/sota-2026-1115/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1115/sdr-avif-small.avif 1008w, /images/sota-2026-1115/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1115/sdr-small.jpg" srcset="/images/sota-2026-1115/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A small pond with reflections, ringed by green grass and pines, a rocky ridge behind under a clear sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Third Creek Pond, on the way down.</figcaption>

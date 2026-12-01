@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -96,7 +96,7 @@
       <figure class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0826-banner/hdr-small.avif 1008w, /images/sota-2026-0826-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0826-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0826-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0826-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0826-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0826-banner/sdr-small.jpg" srcset="/images/sota-2026-0826-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="North Chalone summit with the fire lookout tower" width="2016" height="672" fetchpriority="high">
         </picture>
         <figcaption>Fire lookout on the North Chalone Peak</figcaption>
@@ -186,25 +186,25 @@
       <h2>Getting there</h2>
       <p>Pinnacles has two entrances, east and west, and no road through the park between them. For the Chalones, take the east entrance, off Highway 25 south of Hollister. The entrance fee is $30 per vehicle, good for 7 days, and the America the Beautiful pass covers it. On busy weekends there&rsquo;s a shuttle up to Bear Gulch, but count on driving there early instead.</p>
       <ul>
-        <li><strong>Water:</strong> Make sure you have enough water; there are no water sources on the trail. Top off at the water filling station at the Bear Gulch Day Use Area (Brian <a href="https://ab6d.com/pinnacles-national-park-south-chalone-peak/">AB6D</a>).</li>
+        <li><strong>Water:</strong> Make sure you have enough water; there are no water sources on the trail. Top off at the water filling station at the Bear Gulch Day Use Area (Brian <a href="https://ab6d.com/pinnacles-national-park-south-chalone-peak/" data-print="ab6d.com">AB6D</a>).</li>
         <li><strong>Heat:</strong> There is little shade on the trail. One party hiked it at 105°F and needed 5½ hours (from Peakbagger).</li>
         <li><strong>Lights:</strong> Take lights for the caves, and in case the hike runs into the evening.</li>
         <li><strong>Snakes:</strong> Watch out for snakes.</li>
       </ul>
       <h3>Trailhead</h3>
-      <p>Each time we started early from the Bay Area, around 5 AM, and drove all the way to the Bear Gulch parking area. Spots fill up quickly on weekends; once there were only two left. If all the spots are taken, you have to park downhill and take a shuttle to the top, which costs a lot of time. Miss the last shuttle and you walk all the way down the mountain, possibly in darkness. Brian <a href="https://ab6d.com/pinnacles-national-park-south-chalone-peak/">AB6D</a> lists the other lots on the east side, from the High Peaks Trailhead, just past Bear Gulch, to the ones down on Chalone Creek Road, a flat extra mile or so on the Bear Gulch Trail.</p>
+      <p>Each time we started early from the Bay Area, around 5 AM, and drove all the way to the Bear Gulch parking area. Spots fill up quickly on weekends; once there were only two left. If all the spots are taken, you have to park downhill and take a shuttle to the top, which costs a lot of time. Miss the last shuttle and you walk all the way down the mountain, possibly in darkness. Brian <a href="https://ab6d.com/pinnacles-national-park-south-chalone-peak/" data-print="ab6d.com">AB6D</a> lists the other lots on the east side, from the High Peaks Trailhead, just past Bear Gulch, to the ones down on Chalone Creek Road, a flat extra mile or so on the Bear Gulch Trail.</p>
       <p>An alternative is to start from the west side, at the Chaparral parking area: a longer hike, with more elevation gain.</p>
       <h3>The way up</h3>
       <p>My GPS says 4.1 miles and 2,000′ of climbing from the Bear Gulch parking area to the top of North Chalone. The route goes through the caves up to the Bear Gulch Reservoir, then follows the Chalone Peak Trail all the way to the summit, with no real drops along the way.</p>
       <h3>Caves</h3>
-      <p>Bear Gulch Cave is a talus cave: not carved into the rock, but a narrow canyon roofed over by huge boulders that fell in and got wedged between the walls. The Civilian Conservation Corps built the stairs and railings in the 1930s. It&rsquo;s also home to several hundred Townsend&rsquo;s big-eared bats, the largest colony known between San Francisco and the Mexican border. That&rsquo;s why the lower cave is open most of the year, but the upper cave only for a week or a few in March and in October, and the whole cave closes from mid-May to mid-July, while the bats raise their young. Check the <a href="https://www.nps.gov/pinn/planyourvisit/cavestatus.htm">cave status</a> before you go (<a href="https://www.nps.gov/articles/bats-bear-gulch-cave.htm">NPS</a>).</p>
+      <p>Bear Gulch Cave is a talus cave: not carved into the rock, but a narrow canyon roofed over by huge boulders that fell in and got wedged between the walls. The Civilian Conservation Corps built the stairs and railings in the 1930s. It&rsquo;s also home to several hundred Townsend&rsquo;s big-eared bats, the largest colony known between San Francisco and the Mexican border. That&rsquo;s why the lower cave is open most of the year, but the upper cave only for a week or a few in March and in October, and the whole cave closes from mid-May to mid-July, while the bats raise their young. Check the <a href="https://www.nps.gov/pinn/planyourvisit/cavestatus.htm" data-print="nps.gov">cave status</a> before you go (<a href="https://www.nps.gov/articles/bats-bear-gulch-cave.htm" data-print="nps.gov">NPS</a>).</p>
       <p>The caves are awesome. Choosing between the cave trails is somewhat confusing, but once you&rsquo;ve chosen, the path is clear. The Moses Spring Trail goes around the caves, along the cliffs above them, a nice way back during daylight.</p>
       <p>Coming out of the caves, there is a short, steep climb up stairs to the reservoir.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0838/hdr-small.avif 1008w, /images/sota-2026-0838/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0838/sdr-avif-small.avif 1008w, /images/sota-2026-0838/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0838/sdr-avif-small.avif 1008w, /images/sota-2026-0838/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0838/sdr-small.jpg" srcset="/images/sota-2026-0838/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="KO6MFO and KO6MFP exploring the caves" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>KO6MFO and KO6MFP exploring the caves</figcaption>
@@ -212,7 +212,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0343/hdr-small.avif 1008w, /images/sota-2023-0343/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0343/sdr-avif-small.avif 1008w, /images/sota-2023-0343/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0343/sdr-avif-small.avif 1008w, /images/sota-2023-0343/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0343/sdr-small.jpg" srcset="/images/sota-2023-0343/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="The steep climb on stairs from the caves to the reservoir" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The steep climb on stairs from the caves to the reservoir</figcaption>
@@ -220,13 +220,13 @@
       </div>
 
       <h3>Bear Gulch Reservoir</h3>
-      <p>The reservoir is artificial: the Civilian Conservation Corps built the stone dam in 1935, during the Great Depression, partly to hold back floods downstream, but mostly because it&rsquo;s beautiful. Today it&rsquo;s also home to the California red-legged frog, a threatened species (<a href="https://www.nps.gov/places/bear-gulch-reservoir.htm">NPS</a>).</p>
+      <p>The reservoir is artificial: the Civilian Conservation Corps built the stone dam in 1935, during the Great Depression, partly to hold back floods downstream, but mostly because it&rsquo;s beautiful. Today it&rsquo;s also home to the California red-legged frog, a threatened species (<a href="https://www.nps.gov/places/bear-gulch-reservoir.htm" data-print="nps.gov">NPS</a>).</p>
       <p>Beautiful spot. It&rsquo;s usually crowded, and most visitors stop here. We keep going, and spend more time here on the way back; at sunset and dusk, the place is magical.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0104/hdr-small.avif 1008w, /images/sota-2022-0104/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0104/sdr-avif-small.avif 1008w, /images/sota-2022-0104/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0104/sdr-avif-small.avif 1008w, /images/sota-2022-0104/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0104/sdr-small.jpg" srcset="/images/sota-2022-0104/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="North Chalone and the fire lookout tower visible in the distance" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>North Chalone and the fire lookout tower visible in the distance</figcaption>
@@ -234,7 +234,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0099/hdr-small.avif 1008w, /images/sota-2022-0099/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0099/sdr-avif-small.avif 1008w, /images/sota-2022-0099/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0099/sdr-avif-small.avif 1008w, /images/sota-2022-0099/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0099/sdr-small.jpg" srcset="/images/sota-2022-0099/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Bear Gulch Reservoir. Note the person taking a selfie on the right; two steps back would yield the best photo" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Bear Gulch Reservoir. Note the person taking a selfie on the right; two steps back would yield the best photo</figcaption>
@@ -244,13 +244,13 @@
       <h3>Chalone Peak Trail</h3>
       <p>Past the reservoir, the crowds thin out. For North and South Chalone, the eponymous Chalone Peak Trail keeps climbing with changing views, and the Balconies are visible behind. Eventually North Chalone and the fire lookout tower on top come into view. Get to a fence at the top of the trail, cross it on the ladder, and continue to the left on the dirt road along the ridge. Another ladder takes you over a locked gate just below the summit.</p>
       <h3>Summit</h3>
-      <p>The views from the summit are dramatic: the Salinas Valley to the west, the Big Sur peaks to the south, the Hain Wilderness and Mt Defiance to the east, and the High Peaks, with Hawkins and Scout Peaks, to the north. The fire lookout tower was built by the Civilian Conservation Corps in 1935, burned down in 1951 and was rebuilt in 1952 (<a href="https://www.nps.gov/places/chalone-peak-fire-lookout.htm">NPS</a>). Today it looks abandoned, and it&rsquo;s usually locked; since 1986 it has held a camera that measures visibility and air quality.</p>
-      <p>A good operating spot is in the shade of the tower. A few posts nearby make it easy to strap the antenna mast on (Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-149-north-chalone-peak.html">AA6XA</a>). There is also a surprisingly decent outhouse for such a remote spot.</p>
+      <p>The views from the summit are dramatic: the Salinas Valley to the west, the Big Sur peaks to the south, the Hain Wilderness and Mt Defiance to the east, and the High Peaks, with Hawkins and Scout Peaks, to the north. The fire lookout tower was built by the Civilian Conservation Corps in 1935, burned down in 1951 and was rebuilt in 1952 (<a href="https://www.nps.gov/places/chalone-peak-fire-lookout.htm" data-print="nps.gov">NPS</a>). Today it looks abandoned, and it&rsquo;s usually locked; since 1986 it has held a camera that measures visibility and air quality.</p>
+      <p>A good operating spot is in the shade of the tower. A few posts nearby make it easy to strap the antenna mast on (Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-149-north-chalone-peak.html" data-print="longgreentunnel.blogspot.com">AA6XA</a>). There is also a surprisingly decent outhouse for such a remote spot.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0826/hdr-small.avif 1008w, /images/sota-2026-0826/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0826/sdr-avif-small.avif 1008w, /images/sota-2026-0826/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0826/sdr-avif-small.avif 1008w, /images/sota-2026-0826/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0826/sdr-small.jpg" srcset="/images/sota-2026-0826/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="North Chalone summit with fire lookout tower" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>North Chalone summit with fire lookout tower</figcaption>
@@ -258,18 +258,18 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0828/hdr-small.avif 1008w, /images/sota-2026-0828/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0828/sdr-avif-small.avif 1008w, /images/sota-2026-0828/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0828/sdr-avif-small.avif 1008w, /images/sota-2026-0828/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0828/sdr-small.jpg" srcset="/images/sota-2026-0828/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="KO6MFO activating for OOTA (Outhouses On The Air)" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>KO6MFO activating for OOTA (Outhouses On The Air)</figcaption>
         </figure>
       </div>
 
-      <p>Keep an eye out for wildlife and plants. Pinnacles is one of the places where California condors are released into the wild: Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-149-north-chalone-peak.html">AA6XA</a> had two fly in low over the tower and land on a rock a few meters away, then hop down onto the outhouse roof. Others have seen a pair along the trail (from Peakbagger).</p>
+      <p>Keep an eye out for wildlife and plants. Pinnacles is one of the places where California condors are released into the wild: Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-149-north-chalone-peak.html" data-print="longgreentunnel.blogspot.com">AA6XA</a> had two fly in low over the tower and land on a rock a few meters away, then hop down onto the outhouse roof. Others have seen a pair along the trail (from Peakbagger).</p>
       <figure class="photo" style="--aspect: 1.3333">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0829/hdr-small.avif 1008w, /images/sota-2026-0829/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0829/sdr-avif-small.avif 1008w, /images/sota-2026-0829/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0829/sdr-avif-small.avif 1008w, /images/sota-2026-0829/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0829/sdr-small.jpg" srcset="/images/sota-2026-0829/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Woolly Indian paintbrush, a native California plant" width="2016" height="1512" decoding="async">
         </picture>
         <figcaption>Woolly Indian paintbrush, a native California plant</figcaption>
@@ -280,7 +280,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0824/hdr-small.avif 1008w, /images/sota-2026-0824/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0824/sdr-avif-small.avif 1008w, /images/sota-2026-0824/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0824/sdr-avif-small.avif 1008w, /images/sota-2026-0824/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0824/sdr-small.jpg" srcset="/images/sota-2026-0824/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="USGS summit marker" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>USGS summit marker</figcaption>
@@ -288,7 +288,7 @@
         <figure class="photo" style="--aspect: 0.7500">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0825/hdr-small.avif 756w, /images/sota-2026-0825/hdr-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0825/sdr-avif-small.avif 756w, /images/sota-2026-0825/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0825/sdr-avif-small.avif 756w, /images/sota-2026-0825/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0825/sdr-small.jpg" srcset="/images/sota-2026-0825/sdr-small.jpg 756w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Filling in the summit register" width="1512" height="2016" decoding="async">
           </picture>
           <figcaption>Filling in the summit register</figcaption>
@@ -296,7 +296,7 @@
       </div>
 
       <h2>Activations</h2>
-      <p>There is usually little success with VHF here. Calling CQ never got us a single contact; but once, in 2023, we got several contacts with stations in Santa Cruz and Salinas by jumping into an ongoing ragchew on 2m simplex. On a 2017 activation, Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-149-north-chalone-peak.html">AA6XA</a> had no VHF contacts either. Count on HF.</p>
+      <p>There is usually little success with VHF here. Calling CQ never got us a single contact; but once, in 2023, we got several contacts with stations in Santa Cruz and Salinas by jumping into an ongoing ragchew on 2m simplex. On a 2017 activation, Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-149-north-chalone-peak.html" data-print="longgreentunnel.blogspot.com">AA6XA</a> had no VHF contacts either. Count on HF.</p>
       <h3 id="2022-02-05">5 February 2022</h3>
       <dl class="facts activation">
         <div><dt>Radio</dt><dd>Icom IC-705</dd></div>

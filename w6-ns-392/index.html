@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -87,7 +87,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0270-banner/hdr-small.avif 1008w, /images/sota-2022-0270-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2022-0270-banner/sdr-avif-small.avif 1008w, /images/sota-2022-0270-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2022-0270-banner/sdr-avif-small.avif 1008w, /images/sota-2022-0270-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2022-0270-banner/sdr-small.jpg" srcset="/images/sota-2022-0270-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A lake in a wide valley below slopes of burned trees and yellow aspens, a dirt road winding down to it, blue ridges and clouds beyond" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -175,10 +175,10 @@
         <li><strong>When:</strong> I went in early October.</li>
         <li><strong>Time:</strong> about 45 minutes up.</li>
         <li><strong>Cell service:</strong> by the carriers&rsquo; coverage maps (the map below), Verizon only, and steady only on the last steep stretch to the top; AT&amp;T and T-Mobile file no coverage anywhere near.</li>
-        <li><strong>Toilets:</strong> at the trailhead, portable toilets during the fishing season (<a href="https://wildlife.ca.gov/Lands/Places-to-Visit/Heenan-Lake-WA">CDFW</a>).</li>
+        <li><strong>Toilets:</strong> at the trailhead, portable toilets during the fishing season (<a href="https://wildlife.ca.gov/Lands/Places-to-Visit/Heenan-Lake-WA" data-print="wildlife.ca.gov">CDFW</a>).</li>
       </ul>
       <h3>Trailhead</h3>
-      <p>The hike starts at the parking lot by Heenan Lake, at 7,180′, in the Heenan Lake Wildlife Area. It&rsquo;s mainly used for fishing: the lot and its facilities are open during the special fishing season (<a href="https://wildlife.ca.gov/Lands/Places-to-Visit/Heenan-Lake-WA">CDFW</a>).</p>
+      <p>The hike starts at the parking lot by Heenan Lake, at 7,180′, in the Heenan Lake Wildlife Area. It&rsquo;s mainly used for fishing: the lot and its facilities are open during the special fishing season (<a href="https://wildlife.ca.gov/Lands/Places-to-Visit/Heenan-Lake-WA" data-print="wildlife.ca.gov">CDFW</a>).</p>
       <h3>The way up</h3>
       <p>Heading the other way from the lake, it&rsquo;s a Class 2 hike up the mountain. Some navigation is needed to find a good way up: first across a flatter bench, then steeply up the last 300 yards. The summit is about 600′ up from the trailhead, and 0.7 mi by my track.</p>
       <h3>Summit</h3>
@@ -187,7 +187,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0273/hdr-small.avif 1008w, /images/sota-2022-0273/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0273/sdr-avif-small.avif 1008w, /images/sota-2022-0273/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0273/sdr-avif-small.avif 1008w, /images/sota-2022-0273/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0273/sdr-small.jpg" srcset="/images/sota-2022-0273/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A bleached dead tree with twisted branches on the bare, rocky summit, burned slopes and a lake below, under a blue sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The tree on top.</figcaption>
@@ -195,7 +195,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0270/hdr-small.avif 1008w, /images/sota-2022-0270/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0270/sdr-avif-small.avif 1008w, /images/sota-2022-0270/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0270/sdr-avif-small.avif 1008w, /images/sota-2022-0270/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0270/sdr-small.jpg" srcset="/images/sota-2022-0270/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A lake in a wide valley below slopes of burned trees and yellow aspens, a dirt road winding down to it, blue ridges and clouds beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Looking southeast from the top, over Heenan Lake.</figcaption>
@@ -207,7 +207,7 @@
         <figure class="photo" style="--aspect: 0.7500">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0271/hdr-small.avif 756w, /images/sota-2022-0271/hdr-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0271/sdr-avif-small.avif 756w, /images/sota-2022-0271/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0271/sdr-avif-small.avif 756w, /images/sota-2022-0271/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0271/sdr-small.jpg" srcset="/images/sota-2022-0271/sdr-small.jpg 756w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A hand holding a small notebook page: Peak 7,779, 539 feet of prominence, and the first entries, from 2020 and 2021" width="1512" height="2016" decoding="async">
           </picture>
           <figcaption>The register&#x27;s first page.</figcaption>
@@ -215,7 +215,7 @@
         <figure class="photo" style="--aspect: 0.7500">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0272/hdr-small.avif 756w, /images/sota-2022-0272/hdr-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0272/sdr-avif-small.avif 756w, /images/sota-2022-0272/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0272/sdr-avif-small.avif 756w, /images/sota-2022-0272/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0272/sdr-small.jpg" srcset="/images/sota-2022-0272/sdr-small.jpg 756w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A hand holding a notebook page of SOTA entries from 2021 and 2022, the last ones W7DLZ and K6KM on 9/8/22, then AJ6X on 10/8/22, one month late" width="1512" height="2016" decoding="async">
           </picture>
           <figcaption>The last page, with my entry: one month late for the party.</figcaption>

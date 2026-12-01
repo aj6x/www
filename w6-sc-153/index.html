@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -96,7 +96,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0347-banner/hdr-small.avif 1008w, /images/sota-2023-0347-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2023-0347-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0347-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2023-0347-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0347-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2023-0347-banner/sdr-small.jpg" srcset="/images/sota-2023-0347-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="South Chalone trail" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -184,22 +184,22 @@
       <h2>Getting there</h2>
       <p>The entrance, the trailhead, the caves and the way up to North Chalone are in <a href="/w6-sc-149/">North Chalone&rsquo;s article</a>. The water, heat, lights and snakes notes apply here even more: this is the far end of the hike, with the long way back still ahead.</p>
       <h3>The way up</h3>
-      <p>From North Chalone, follow the unmaintained trail to South Chalone Peak. It leaves the dirt road on the right, just after the ladder over the locked gate below the North Chalone summit, and is easy to miss when it&rsquo;s overgrown in spring (Brian <a href="https://ab6d.com/pinnacles-national-park-south-chalone-peak/">AB6D</a>). There&rsquo;s a small sign, nearly due west of the North Chalone summit, and another at the saddle; the trail is 1.6 miles one way (from Peakbagger). Few people come this way: grass grows on the trail, so use tick repellent. The trail fizzles out near the summit, but within the activation zone. There are a few options:</p>
+      <p>From North Chalone, follow the unmaintained trail to South Chalone Peak. It leaves the dirt road on the right, just after the ladder over the locked gate below the North Chalone summit, and is easy to miss when it&rsquo;s overgrown in spring (Brian <a href="https://ab6d.com/pinnacles-national-park-south-chalone-peak/" data-print="ab6d.com">AB6D</a>). There&rsquo;s a small sign, nearly due west of the North Chalone summit, and another at the saddle; the trail is 1.6 miles one way (from Peakbagger). Few people come this way: grass grows on the trail, so use tick repellent. The trail fizzles out near the summit, but within the activation zone. There are a few options:</p>
       <ul>
-        <li>Follow the trail, and before reaching its end go off-trail up to the summit: Class 2, steep and brushy. That&rsquo;s how I went in 2022. Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-153-south-chalone-peak.html">AA6XA</a> found the easiest way up: an open, grassy slope on the right, shortly before the trail reaches the ridge. From the trail&rsquo;s end you can see it: walk back about two minutes and head up west, about five minutes to the summit, with a few cairns along the way (from Peakbagger).</li>
+        <li>Follow the trail, and before reaching its end go off-trail up to the summit: Class 2, steep and brushy. That&rsquo;s how I went in 2022. Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-153-south-chalone-peak.html" data-print="longgreentunnel.blogspot.com">AA6XA</a> found the easiest way up: an open, grassy slope on the right, shortly before the trail reaches the ridge. From the trail&rsquo;s end you can see it: walk back about two minutes and head up west, about five minutes to the summit, with a few cairns along the way (from Peakbagger).</li>
         <li>From the saddle, go up along the western fence. Very steep, and a few years ago the area was full of snakes. You can reach the activation zone this way, but not the summit: dense brush on top. That&rsquo;s how Marco KM6ELO and I went in 2023: we got into the activation zone, but couldn&rsquo;t push through the vegetation.</li>
-        <li>Follow the trail to its end (another pile of trash), just inside the activation zone. A few steps away there are some rocks, more interesting than the trash: Brian <a href="https://ab6d.com/pinnacles-national-park-south-chalone-peak/">AB6D</a>&rsquo;s &ldquo;secret spot&rdquo;, with a map of the way there. That&rsquo;s where the kids and I went in 2026, and that&rsquo;s the route and the spot for us from now on.</li>
+        <li>Follow the trail to its end (another pile of trash), just inside the activation zone. A few steps away there are some rocks, more interesting than the trash: Brian <a href="https://ab6d.com/pinnacles-national-park-south-chalone-peak/" data-print="ab6d.com">AB6D</a>&rsquo;s &ldquo;secret spot&rdquo;, with a map of the way there. That&rsquo;s where the kids and I went in 2026, and that&rsquo;s the route and the spot for us from now on.</li>
       </ul>
       <h3>Summit</h3>
       <p>The trash is what&rsquo;s left of an abandoned construction project: fencing material spread around the clearing at the trail&rsquo;s end, and a big black box on the summit that at least makes a nice bench (from Peakbagger).</p>
       <h4>To the actual summit</h4>
-      <p>In 2022 I followed the trail to its end first, then walked back to the point closest to the summit and went up from there: a steep talus slope, then pushing through dense brush. Class 2, where the trail into the activation zone is Class 1. Others found an open, grassy slope instead (see Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-153-south-chalone-peak.html">AA6XA</a> above). I found the summit, flat, brushy, with no views, and decorated with an eclectic collection of trash. There is a summit register too, if you want to sign it. A bit further on there was a little open space, just enough to raise the antenna.</p>
+      <p>In 2022 I followed the trail to its end first, then walked back to the point closest to the summit and went up from there: a steep talus slope, then pushing through dense brush. Class 2, where the trail into the activation zone is Class 1. Others found an open, grassy slope instead (see Jeffrey <a href="https://longgreentunnel.blogspot.com/2017/11/w6sc-153-south-chalone-peak.html" data-print="longgreentunnel.blogspot.com">AA6XA</a> above). I found the summit, flat, brushy, with no views, and decorated with an eclectic collection of trash. There is a summit register too, if you want to sign it. A bit further on there was a little open space, just enough to raise the antenna.</p>
       <h4>Along the fence</h4>
       <p>Marco KM6ELO and I went this way in 2023, on a warm June afternoon, in full sun. Steep all the way. We had hiking poles, and they earned their keep: on steep terrain they give you two more points of contact, going up and even more coming down. In snake country, always take them. Tapping the ground ahead and sweeping the grass gives a snake time to notice you and get out of the way, and the pole, not your foot or hand, is the first thing to get close to it.</p>
       <figure class="photo wide" style="--aspect: 3.0000">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0347-banner/hdr-small.avif 1008w, /images/sota-2023-0347-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2023-0347-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0347-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2023-0347-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0347-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2023-0347-banner/sdr-small.jpg" srcset="/images/sota-2023-0347-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Gopher snake on the steep climb near the fence" width="2016" height="672" decoding="async">
         </picture>
         <figcaption>Gopher snake on the steep climb near the fence</figcaption>
@@ -210,7 +210,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0100/hdr-small.avif 1008w, /images/sota-2022-0100/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0100/sdr-avif-small.avif 1008w, /images/sota-2022-0100/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0100/sdr-avif-small.avif 1008w, /images/sota-2022-0100/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0100/sdr-small.jpg" srcset="/images/sota-2022-0100/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Pile of trash on the actual summit" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Pile of trash on the actual summit</figcaption>
@@ -218,7 +218,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0349/hdr-small.avif 1008w, /images/sota-2023-0349/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0349/sdr-avif-small.avif 1008w, /images/sota-2023-0349/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0349/sdr-avif-small.avif 1008w, /images/sota-2023-0349/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0349/sdr-small.jpg" srcset="/images/sota-2023-0349/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="This is the one option with great views for a picnic on the summit" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>This is the one option with great views for a picnic on the summit</figcaption>
@@ -231,7 +231,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0832/hdr-small.avif 1008w, /images/sota-2026-0832/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0832/sdr-avif-small.avif 1008w, /images/sota-2026-0832/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0832/sdr-avif-small.avif 1008w, /images/sota-2026-0832/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0832/sdr-small.jpg" srcset="/images/sota-2026-0832/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Another pile of trash where the trail ends" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Another pile of trash where the trail ends</figcaption>
@@ -239,7 +239,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0831/hdr-small.avif 1008w, /images/sota-2026-0831/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0831/sdr-avif-small.avif 1008w, /images/sota-2026-0831/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0831/sdr-avif-small.avif 1008w, /images/sota-2026-0831/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0831/sdr-small.jpg" srcset="/images/sota-2026-0831/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Radio on the rocks" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Radio on the rocks</figcaption>
@@ -280,7 +280,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0833/hdr-small.avif 1008w, /images/sota-2026-0833/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0833/sdr-avif-small.avif 1008w, /images/sota-2026-0833/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0833/sdr-avif-small.avif 1008w, /images/sota-2026-0833/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0833/sdr-small.jpg" srcset="/images/sota-2026-0833/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="After sunset, light going away" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>After sunset, light going away</figcaption>
@@ -288,7 +288,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0835/hdr-small.avif 1008w, /images/sota-2026-0835/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0835/sdr-avif-small.avif 1008w, /images/sota-2026-0835/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0835/sdr-avif-small.avif 1008w, /images/sota-2026-0835/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0835/sdr-small.jpg" srcset="/images/sota-2026-0835/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Twilight, with KO6MFO and KO6MFP using headlamps to stay on the trail" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Twilight, with KO6MFO and KO6MFP using headlamps to stay on the trail</figcaption>
@@ -299,7 +299,7 @@
       <figure class="photo" style="--aspect: 1.3333">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0836/hdr-small.avif 1008w, /images/sota-2026-0836/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0836/sdr-avif-small.avif 1008w, /images/sota-2026-0836/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0836/sdr-avif-small.avif 1008w, /images/sota-2026-0836/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0836/sdr-small.jpg" srcset="/images/sota-2026-0836/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Bear Gulch Reservoir, serene at dusk" width="2016" height="1512" decoding="async">
         </picture>
         <figcaption>Bear Gulch Reservoir, serene at dusk</figcaption>

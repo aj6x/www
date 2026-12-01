@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -87,7 +87,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0378-banner/hdr-small.avif 1008w, /images/sota-2023-0378-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2023-0378-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0378-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2023-0378-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0378-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2023-0378-banner/sdr-small.jpg" srcset="/images/sota-2023-0378-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A red and white mast and other towers on the skyline above dead and living pines, lit by low evening sun under a clear sky" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -175,7 +175,7 @@
       <h2>Getting there</h2>
       <p>The hike starts at the Mount Rose Summit Trailhead, on the pass of the Mount Rose Highway (NV-431), at about 8,950′: the same trailhead as for <a href="/w7n-wc-001/">Mount Rose</a>, <a href="/w7n-wc-003/">Tamarack Peak</a> and <a href="/w7n-wc-002/">Mount Houghton</a>, but Slide goes the other way, across the highway. From there it&rsquo;s Slide Mountain Road, a service road, all the way to the top: about 1.4 miles and 750′ of climbing.</p>
       <ul>
-        <li><strong>When:</strong> I went in June, August and September. In winter the road is part of the Mt. Rose ski area, and the resort doesn&rsquo;t allow any uphill travel, on foot or on skins (<a href="https://skirose.com/mountain-safety/">Mt. Rose</a>). A lift reaches right under the summit, so in winter it&rsquo;s for skiers: ride up, activate, ski down. Or come in summer.</li>
+        <li><strong>When:</strong> I went in June, August and September. In winter the road is part of the Mt. Rose ski area, and the resort doesn&rsquo;t allow any uphill travel, on foot or on skins (<a href="https://skirose.com/mountain-safety/" data-print="skirose.com">Mt. Rose</a>). A lift reaches right under the summit, so in winter it&rsquo;s for skiers: ride up, activate, ski down. Or come in summer.</li>
         <li><strong>Water:</strong> none.</li>
         <li><strong>Time:</strong> about an hour and a quarter up, and 40 minutes down.</li>
         <li><strong>Cell service:</strong> good on top, on all three carriers.</li>
@@ -193,7 +193,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0527/hdr-small.avif 1008w, /images/sota-2024-0527/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0527/sdr-avif-small.avif 1008w, /images/sota-2024-0527/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0527/sdr-avif-small.avif 1008w, /images/sota-2024-0527/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0527/sdr-small.jpg" srcset="/images/sota-2024-0527/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A patch of old snow beside a dirt road, a lattice tower and a frame of white dish antennas on the rise beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Old snow on the road just below the top, at the end of June 2024.</figcaption>
@@ -201,7 +201,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0163/hdr-small.avif 1008w, /images/sota-2022-0163/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0163/sdr-avif-small.avif 1008w, /images/sota-2022-0163/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0163/sdr-avif-small.avif 1008w, /images/sota-2022-0163/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0163/sdr-small.jpg" srcset="/images/sota-2022-0163/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Two communication towers, one red and white, one gray lattice with a red mast, rising above stunted pines and granite slabs under white clouds" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Two of the towers on top.</figcaption>
@@ -253,7 +253,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1326/hdr-small.avif 1008w, /images/sota-2022-1326/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-1326/sdr-avif-small.avif 1008w, /images/sota-2022-1326/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1326/sdr-avif-small.avif 1008w, /images/sota-2022-1326/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-1326/sdr-small.jpg" srcset="/images/sota-2022-1326/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A folding camp chair with two plush toys among granite boulders, a radio on a rock and a thin vertical antenna pole beside it, a lattice tower behind the ridge" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>My spot on the rocks, below the towers. The kids sent their mascots along to keep my seat warm; they took the job very seriously.</figcaption>
@@ -261,7 +261,7 @@
         <figure class="photo" style="--aspect: 0.7500">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1327/hdr-small.avif 756w, /images/sota-2022-1327/hdr-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-1327/sdr-avif-small.avif 756w, /images/sota-2022-1327/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1327/sdr-avif-small.avif 756w, /images/sota-2022-1327/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-1327/sdr-small.jpg" srcset="/images/sota-2022-1327/sdr-small.jpg 756w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Two workers in harnesses climbing a red and white tower, among panel antennas and a radome" width="1512" height="2016" decoding="async">
           </picture>
           <figcaption>Work on the towers that day.</figcaption>
@@ -276,7 +276,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0378/hdr-small.avif 1008w, /images/sota-2023-0378/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0378/sdr-avif-small.avif 1008w, /images/sota-2023-0378/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0378/sdr-avif-small.avif 1008w, /images/sota-2023-0378/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0378/sdr-small.jpg" srcset="/images/sota-2023-0378/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A red and white mast and other towers on the skyline above a slope of dead and living pines, lit by low evening sun" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The towers on top, from the road near the top, on the way down in 2023.</figcaption>
@@ -284,7 +284,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-1419/hdr-small.avif 1008w, /images/sota-2024-1419/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-1419/sdr-avif-small.avif 1008w, /images/sota-2024-1419/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-1419/sdr-avif-small.avif 1008w, /images/sota-2024-1419/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-1419/sdr-small.jpg" srcset="/images/sota-2024-1419/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A yellow ski run sign on a wooden frame among pines: Around the World, Slow Zone, Easiest Way Down" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>“Easiest Way Down”: I&#x27;m quite sure that doesn&#x27;t apply to hiking.</figcaption>

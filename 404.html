@@ -9,6 +9,17 @@
   <meta name="theme-color" content="#00978d">
   <link rel="alternate" type="application/atom+xml" title="AJ6X" href="/feed.xml">
   <script>
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
+    const img = s.parentNode.querySelector('img');
+    s.dataset.media = s.media; s.media = 'not all';
+    img.dataset.srcset = img.srcset; img.srcset = '';
+  }));
+  addEventListener('afterprint', () => document.querySelectorAll('picture source[data-media]').forEach(s => {
+    const img = s.parentNode.querySelector('img');
+    s.media = s.dataset.media; img.srcset = img.dataset.srcset;
+  }));
+  </script>
+  <script>
   (function () {
     var d = new Date(), y = d.getFullYear(), jan = new Date(y, 0, 1).getTimezoneOffset(), jul = new Date(y, 6, 1).getTimezoneOffset();
     var h = d.getHours() + d.getMinutes() / 60, day = (d - new Date(y, 0, 0)) / 864e5;

@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -87,7 +87,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0550-banner/hdr-small.avif 1008w, /images/sota-2024-0550-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2024-0550-banner/sdr-avif-small.avif 1008w, /images/sota-2024-0550-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2024-0550-banner/sdr-avif-small.avif 1008w, /images/sota-2024-0550-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2024-0550-banner/sdr-small.jpg" srcset="/images/sota-2024-0550-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A low wall of stacked rocks on the summit ridge, the rocky top of Mount Rose beyond it, under a sky full of small white clouds" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -181,7 +181,7 @@
         <li><strong>Sun:</strong> some shade under the pines on the way to the waterfall, then less and less. The last climb and the top are in full sun.</li>
         <li><strong>Crowds:</strong> lots of people, especially on the way to the waterfall. It&rsquo;s surprising how many go all the way up: not a trivial hike.</li>
         <li><strong>Dogs:</strong> lots of them.</li>
-        <li><strong>Wilderness:</strong> no permit needed for a day hike; groups of up to 15, and no bikes (<a href="https://fs.usda.gov/r05/laketahoebasin/recreation/mt-rose-wilderness">Forest Service</a>).</li>
+        <li><strong>Wilderness:</strong> no permit needed for a day hike; groups of up to 15, and no bikes (<a href="https://fs.usda.gov/r05/laketahoebasin/recreation/mt-rose-wilderness" data-print="fs.usda.gov">Forest Service</a>).</li>
         <li><strong>Toilets:</strong> at the trailhead.</li>
       </ul>
       <h3>Trailhead</h3>
@@ -190,7 +190,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0557/hdr-small.avif 1008w, /images/sota-2024-0557/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0557/sdr-avif-small.avif 1008w, /images/sota-2024-0557/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0557/sdr-avif-small.avif 1008w, /images/sota-2024-0557/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0557/sdr-small.jpg" srcset="/images/sota-2024-0557/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A trailhead sign: Attention dog owners, please control, clean up and bag after your dog; attention dogs, don&#x27;t disturb the wildlife, humans and dogs, stay on the trail, that&#x27;s a good dog" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>At the trailhead: “That’s a good dog!”</figcaption>
@@ -198,7 +198,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0176/hdr-small.avif 1008w, /images/sota-2022-0176/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0176/sdr-avif-small.avif 1008w, /images/sota-2022-0176/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0176/sdr-avif-small.avif 1008w, /images/sota-2022-0176/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0176/sdr-small.jpg" srcset="/images/sota-2022-0176/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A wide sandy trail in the shade of a whitebark pine with dead, bleached limbs, a hiker far ahead under a deep blue sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The first stretch of trail, in August 2022.</figcaption>
@@ -207,12 +207,12 @@
 
       <h3>The way up</h3>
       <p>The trail starts out climbing a bit, about 300′ in the first mile, then runs nearly flat, even slightly downhill, for a long stretch to Galena Falls, 2.5 miles in. Many people turn around here: a good hike on its own.</p>
-      <p>Past the falls the trail goes through the meadows of upper Galena Creek, crossing the creek a few times, among willows, corn lilies and wildflowers. The Forest Service keeps a <a href="https://www.fs.usda.gov/wildflowers/regions/intermountain/MtRoseMeadows/index.shtml">list of what blooms here</a>, mid-June to mid-August: lupines, paintbrush, columbines, elephant&rsquo;s heads and many more. Then it starts rising again, to the Mount Rose Wilderness sign, 3.8 miles in, at about 9,750′.</p>
+      <p>Past the falls the trail goes through the meadows of upper Galena Creek, crossing the creek a few times, among willows, corn lilies and wildflowers. The Forest Service keeps a <a href="https://www.fs.usda.gov/wildflowers/regions/intermountain/MtRoseMeadows/index.shtml" data-print="fs.usda.gov">list of what blooms here</a>, mid-June to mid-August: lupines, paintbrush, columbines, elephant&rsquo;s heads and many more. Then it starts rising again, to the Mount Rose Wilderness sign, 3.8 miles in, at about 9,750′.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0556/hdr-small.avif 1008w, /images/sota-2024-0556/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0556/sdr-avif-small.avif 1008w, /images/sota-2024-0556/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0556/sdr-avif-small.avif 1008w, /images/sota-2024-0556/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0556/sdr-small.jpg" srcset="/images/sota-2024-0556/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A waterfall spilling over dark rocks among green shrubs and pines" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Galena Falls, 2.5 miles in, on the way down in 2024.</figcaption>
@@ -220,7 +220,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-1430/hdr-small.avif 1008w, /images/sota-2024-1430/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-1430/sdr-avif-small.avif 1008w, /images/sota-2024-1430/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-1430/sdr-avif-small.avif 1008w, /images/sota-2024-1430/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-1430/sdr-small.jpg" srcset="/images/sota-2024-1430/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A wooden sign carved MOUNT ROSE WILDERNESS, Humboldt-Toiyabe National Forest, at the edge of a dry meadow below pines and a rocky slope" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The Mount Rose Wilderness boundary, 3.8 miles in: the climb starts here.</figcaption>
@@ -232,7 +232,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0554/hdr-small.avif 1008w, /images/sota-2024-0554/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0554/sdr-avif-small.avif 1008w, /images/sota-2024-0554/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0554/sdr-avif-small.avif 1008w, /images/sota-2024-0554/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0554/sdr-small.jpg" srcset="/images/sota-2024-0554/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Dark purple larkspur flowers on a tall stem" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Larkspur in the meadows above the falls.</figcaption>
@@ -240,7 +240,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0555/hdr-small.avif 1008w, /images/sota-2024-0555/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0555/sdr-avif-small.avif 1008w, /images/sota-2024-0555/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0555/sdr-avif-small.avif 1008w, /images/sota-2024-0555/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0555/sdr-small.jpg" srcset="/images/sota-2024-0555/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A cluster of bright red berries among serrated green leaves" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Red elderberry, near the falls.</figcaption>
@@ -254,7 +254,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0550/hdr-small.avif 1008w, /images/sota-2024-0550/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0550/sdr-avif-small.avif 1008w, /images/sota-2024-0550/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0550/sdr-avif-small.avif 1008w, /images/sota-2024-0550/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0550/sdr-small.jpg" srcset="/images/sota-2024-0550/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A low wall of stacked rocks on the summit ridge, the rocky top of Mount Rose beyond it, under a sky full of small white clouds" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The wind break at my spot, with the high point beyond it.</figcaption>
@@ -262,7 +262,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0549/hdr-small.avif 1008w, /images/sota-2024-0549/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0549/sdr-avif-small.avif 1008w, /images/sota-2024-0549/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0549/sdr-avif-small.avif 1008w, /images/sota-2024-0549/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0549/sdr-small.jpg" srcset="/images/sota-2024-0549/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Lake Tahoe below forested ridges and a green meadow, the summit rocks in front" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Lake Tahoe from the top, in 2024.</figcaption>
@@ -288,7 +288,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0551/hdr-small.avif 1008w, /images/sota-2024-0551/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0551/sdr-avif-small.avif 1008w, /images/sota-2024-0551/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0551/sdr-avif-small.avif 1008w, /images/sota-2024-0551/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0551/sdr-small.jpg" srcset="/images/sota-2024-0551/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A thin antenna wire running up to a pole over the summit rocks, Reno and the Truckee Meadows spread out far below" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The EFHW going up, with Reno and the Truckee Meadows below.</figcaption>
@@ -296,7 +296,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0553/hdr-small.avif 1008w, /images/sota-2024-0553/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0553/sdr-avif-small.avif 1008w, /images/sota-2024-0553/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0553/sdr-avif-small.avif 1008w, /images/sota-2024-0553/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0553/sdr-small.jpg" srcset="/images/sota-2024-0553/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A hiker with a red backpack and a sun hat on the open, rocky slope, looking out over forested ridges toward a reservoir" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Derek heading down, looking north toward the reservoirs north of Truckee.</figcaption>
@@ -321,7 +321,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0379/hdr-small.avif 1008w, /images/sota-2023-0379/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0379/sdr-avif-small.avif 1008w, /images/sota-2023-0379/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0379/sdr-avif-small.avif 1008w, /images/sota-2023-0379/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0379/sdr-small.jpg" srcset="/images/sota-2023-0379/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A bronze disc set in rock: U.S. Coast and Geodetic Survey reference mark, with an arrow pointing to the station" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The reference mark on top, in 2023.</figcaption>
@@ -329,7 +329,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-1376/hdr-small.avif 1008w, /images/sota-2023-1376/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-1376/sdr-avif-small.avif 1008w, /images/sota-2023-1376/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-1376/sdr-avif-small.avif 1008w, /images/sota-2023-1376/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-1376/sdr-small.jpg" srcset="/images/sota-2023-1376/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A golden-mantled ground squirrel peeking out between the summit rocks" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>A neighbor at my spot.</figcaption>

@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -87,7 +87,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0650-banner/hdr-small.avif 1008w, /images/sota-2025-0650-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2025-0650-banner/sdr-avif-small.avif 1008w, /images/sota-2025-0650-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2025-0650-banner/sdr-avif-small.avif 1008w, /images/sota-2025-0650-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2025-0650-banner/sdr-small.jpg" srcset="/images/sota-2025-0650-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake in its caldera from Dutton Ridge, rocky cliffs on both sides, the far rim and a sky with small clouds" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -164,8 +164,8 @@
       <p>Dutton Ridge rises on the southeast rim of Crater Lake, 8,147′, above the Phantom Ship, in Crater Lake National Park. Worth 8 points, and 3 more for an activation in winter.</p>
       <p>It was the second summit of my 2025 trip to the 4th Annual W7O/PNW SOTA Campout, the day after <a href="/w7o-cs-003/">Mount Scott</a>.</p>
       <h2>Getting there</h2>
-      <p>A road goes all around the lake, Rim Drive, but parts of East Rim Drive have been closed for construction in recent summers. In 2025 the closure ran from Sun Notch to Reflection Point (<a href="https://www.nps.gov/crla/learn/news/upload/Crater_Lake_Reflections_Summer-Fall_2025_Low-Res_508-2.pdf">NPS</a>), which still made it possible to park at the Sun Notch Trailhead. In 2026 the closed stretch moved: about 8 miles from Park Headquarters to Phantom Ship Overlook, closed to all traffic, bicycles and pedestrians included (<a href="https://www.nps.gov/crla/learn/news/upload/Crater_Lake_Reflections_Summer-Fall_2026_Low-Res_508.pdf">NPS</a>). That made Dutton Ridge extremely difficult to reach, and in 2026 I couldn&rsquo;t go back. Check the <a href="https://www.nps.gov/crla/planyourvisit/conditions.htm">current conditions</a> before you go.</p>
-      <p>In 2026 I spoke with the park rangers at the Rim Visitor Center. They confirmed the closures, and they also confirmed that walking off trail is fine in the park, with one exception: the Llao Rock area, closed whenever there is less than a foot of continuous snow, to protect rare plants such as the pumice grapefern and the Crater Lake rockcress (<a href="https://www.nps.gov/crla/learn/nature/plants-of-conservation-concern.htm">NPS</a>). They also said that while no rule forbids it, going straight up from Phantom Ship Overlook would be way too steep. I had to see it with my own eyes: I immediately agreed, and turned around.</p>
+      <p>A road goes all around the lake, Rim Drive, but parts of East Rim Drive have been closed for construction in recent summers. In 2025 the closure ran from Sun Notch to Reflection Point (<a href="https://www.nps.gov/crla/learn/news/upload/Crater_Lake_Reflections_Summer-Fall_2025_Low-Res_508-2.pdf" data-print="nps.gov">NPS</a>), which still made it possible to park at the Sun Notch Trailhead. In 2026 the closed stretch moved: about 8 miles from Park Headquarters to Phantom Ship Overlook, closed to all traffic, bicycles and pedestrians included (<a href="https://www.nps.gov/crla/learn/news/upload/Crater_Lake_Reflections_Summer-Fall_2026_Low-Res_508.pdf" data-print="nps.gov">NPS</a>). That made Dutton Ridge extremely difficult to reach, and in 2026 I couldn&rsquo;t go back. Check the <a href="https://www.nps.gov/crla/planyourvisit/conditions.htm" data-print="nps.gov">current conditions</a> before you go.</p>
+      <p>In 2026 I spoke with the park rangers at the Rim Visitor Center. They confirmed the closures, and they also confirmed that walking off trail is fine in the park, with one exception: the Llao Rock area, closed whenever there is less than a foot of continuous snow, to protect rare plants such as the pumice grapefern and the Crater Lake rockcress (<a href="https://www.nps.gov/crla/learn/nature/plants-of-conservation-concern.htm" data-print="nps.gov">NPS</a>). They also said that while no rule forbids it, going straight up from Phantom Ship Overlook would be way too steep. I had to see it with my own eyes: I immediately agreed, and turned around.</p>
       <ul>
         <li><strong>When:</strong> I went in late July 2025.</li>
         <li><strong>Mosquitoes:</strong> lots of them in the shade lower down, in the morning.</li>
@@ -182,7 +182,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0647/hdr-small.avif 1008w, /images/sota-2025-0647/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0647/sdr-avif-small.avif 1008w, /images/sota-2025-0647/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0647/sdr-avif-small.avif 1008w, /images/sota-2025-0647/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0647/sdr-small.jpg" srcset="/images/sota-2025-0647/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="An open ridge of gravel and low plants, whitebark pines along its crest, under a clear blue sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The gentle slope on top, early in the morning.</figcaption>
@@ -190,7 +190,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0648/hdr-small.avif 1008w, /images/sota-2025-0648/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0648/sdr-avif-small.avif 1008w, /images/sota-2025-0648/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0648/sdr-avif-small.avif 1008w, /images/sota-2025-0648/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0648/sdr-small.jpg" srcset="/images/sota-2025-0648/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake and Wizard Island from the rim, steep rocks in front, the far side of the caldera beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>A front-row view of the lake.</figcaption>
@@ -204,7 +204,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-1445/hdr-small.avif 1008w, /images/sota-2025-1445/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-1445/sdr-avif-small.avif 1008w, /images/sota-2025-1445/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-1445/sdr-avif-small.avif 1008w, /images/sota-2025-1445/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-1445/sdr-small.jpg" srcset="/images/sota-2025-1445/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="The Phantom Ship, a jagged rock island, in the deep blue water far below the cliffs" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The Phantom Ship, straight below.</figcaption>
@@ -212,7 +212,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0650/hdr-small.avif 1008w, /images/sota-2025-0650/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0650/sdr-avif-small.avif 1008w, /images/sota-2025-0650/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0650/sdr-avif-small.avif 1008w, /images/sota-2025-0650/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0650/sdr-small.jpg" srcset="/images/sota-2025-0650/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake in its caldera from Dutton Ridge, rocky cliffs on both sides, the far rim and a sky with small clouds" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The lake from the top, at midday.</figcaption>
@@ -222,7 +222,7 @@
       <figure class="photo" style="--aspect: 1.3333">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0649/hdr-small.avif 1008w, /images/sota-2025-0649/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2025-0649/sdr-avif-small.avif 1008w, /images/sota-2025-0649/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2025-0649/sdr-avif-small.avif 1008w, /images/sota-2025-0649/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2025-0649/sdr-small.jpg" srcset="/images/sota-2025-0649/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Deep blue water filling the whole frame, rippled by the wind" width="2016" height="1512" decoding="async">
         </picture>
         <figcaption>Nothing but the blue.</figcaption>
@@ -251,7 +251,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0651/hdr-small.avif 1008w, /images/sota-2025-0651/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0651/sdr-avif-small.avif 1008w, /images/sota-2025-0651/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0651/sdr-avif-small.avif 1008w, /images/sota-2025-0651/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0651/sdr-small.jpg" srcset="/images/sota-2025-0651/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake and Wizard Island from the ridge in the afternoon, the caldera wall beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The lake in the afternoon, before heading down.</figcaption>
@@ -259,7 +259,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0652/hdr-small.avif 1008w, /images/sota-2025-0652/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0652/sdr-avif-small.avif 1008w, /images/sota-2025-0652/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0652/sdr-avif-small.avif 1008w, /images/sota-2025-0652/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0652/sdr-small.jpg" srcset="/images/sota-2025-0652/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A wide green meadow with scattered pines, a hazy plain and far ridges beyond, clouds in the sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The easy way down, the gentle slope.</figcaption>

@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -87,7 +87,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0934-pano-banner/hdr-small.avif 1008w, /images/sota-2026-0934-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0934-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0934-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0934-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0934-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0934-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-0934-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Dark summit rocks spotted with yellow lichen climbing to a pink relay hut with antennas and a dish, under a clear blue sky, the Carson Valley far below on the right" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -190,7 +190,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0166/hdr-small.avif 1008w, /images/sota-2022-0166/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0166/sdr-avif-small.avif 1008w, /images/sota-2022-0166/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0166/sdr-avif-small.avif 1008w, /images/sota-2022-0166/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0166/sdr-small.jpg" srcset="/images/sota-2022-0166/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Two green signs on a green metal wall: Restrooms open dawn to dusk, and Facility under HD surveillance, both from Douglas County Parks and Recreation" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>At the trailhead: restrooms, under HD surveillance.</figcaption>
@@ -198,7 +198,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0167/hdr-small.avif 1008w, /images/sota-2022-0167/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0167/sdr-avif-small.avif 1008w, /images/sota-2022-0167/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0167/sdr-avif-small.avif 1008w, /images/sota-2022-0167/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0167/sdr-small.jpg" srcset="/images/sota-2022-0167/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A sandy dirt road curving through tall firs and pines in thick fog, low green shrubs and granite boulders along its edges" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Genoa Peak Road in the fog, in 2022.</figcaption>
@@ -216,7 +216,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0168/hdr-small.avif 1008w, /images/sota-2022-0168/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0168/sdr-avif-small.avif 1008w, /images/sota-2022-0168/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0168/sdr-avif-small.avif 1008w, /images/sota-2022-0168/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0168/sdr-small.jpg" srcset="/images/sota-2022-0168/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Tall firs and pines around a small clearing of dark soil, low clouds in the sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Under the firs, on the way up in 2022.</figcaption>
@@ -224,7 +224,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0169/hdr-small.avif 1008w, /images/sota-2022-0169/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0169/sdr-avif-small.avif 1008w, /images/sota-2022-0169/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0169/sdr-avif-small.avif 1008w, /images/sota-2022-0169/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0169/sdr-small.jpg" srcset="/images/sota-2022-0169/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A dirt trail beside signs: Sierra Canyon Trail, no motor vehicles; Attention bikers, hikers and horses on trail, please control your speed; and a yellow Forest Service sign, Area closed to motor vehicles" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The Sierra Canyon Trail junction, closed to motorized vehicles.</figcaption>
@@ -238,7 +238,7 @@
       <figure class="photo wide" style="--aspect: 3.0000">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0934-pano/hdr-small.avif 1008w, /images/sota-2026-0934-pano/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-0934-pano/sdr-avif-small.avif 1008w, /images/sota-2026-0934-pano/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-0934-pano/sdr-avif-small.avif 1008w, /images/sota-2026-0934-pano/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-0934-pano/sdr-small.jpg" srcset="/images/sota-2026-0934-pano/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Lake Tahoe stretching across the whole view under a clear sky, forested ridges in front and the snow-streaked Sierra beyond, a dirt road curving through a meadow below" width="2016" height="672" decoding="async">
         </picture>
         <figcaption>Lake Tahoe from the top, in 2026.</figcaption>
@@ -263,7 +263,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0932/hdr-small.avif 1008w, /images/sota-2026-0932/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0932/sdr-avif-small.avif 1008w, /images/sota-2026-0932/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0932/sdr-avif-small.avif 1008w, /images/sota-2026-0932/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0932/sdr-small.jpg" srcset="/images/sota-2026-0932/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A broken black metal box, its circuit board showing, among dark rocks and old cables" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Old electronics among the summit rocks.</figcaption>
@@ -271,7 +271,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0933/hdr-small.avif 1008w, /images/sota-2026-0933/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0933/sdr-avif-small.avif 1008w, /images/sota-2026-0933/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0933/sdr-avif-small.avif 1008w, /images/sota-2026-0933/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0933/sdr-small.jpg" srcset="/images/sota-2026-0933/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A hiker with a blue pack picking a way down the summit rocks toward a dirt road and a small white building, Lake Tahoe and the Sierra beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Heading down to the road, with Lake Tahoe beyond.</figcaption>
@@ -298,7 +298,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1549/hdr-small.avif 1008w, /images/sota-2022-1549/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-1549/sdr-avif-small.avif 1008w, /images/sota-2022-1549/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1549/sdr-avif-small.avif 1008w, /images/sota-2022-1549/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-1549/sdr-small.jpg" srcset="/images/sota-2022-1549/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Dark broken rocks in front, clouds drifting through forested ridges below and a long ridge beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Clouds in the valleys, from the top.</figcaption>
@@ -306,7 +306,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0170/hdr-small.avif 1008w, /images/sota-2022-0170/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0170/sdr-avif-small.avif 1008w, /images/sota-2022-0170/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0170/sdr-avif-small.avif 1008w, /images/sota-2022-0170/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0170/sdr-small.jpg" srcset="/images/sota-2022-0170/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A folding camp chair on the summit rocks with two plush mascots on its seat, clouds over forested ridges behind" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The mascots keeping my seat.</figcaption>
@@ -317,7 +317,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0171/hdr-small.avif 1008w, /images/sota-2022-0171/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0171/sdr-avif-small.avif 1008w, /images/sota-2022-0171/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0171/sdr-avif-small.avif 1008w, /images/sota-2022-0171/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0171/sdr-small.jpg" srcset="/images/sota-2022-0171/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A steep slope of sagebrush and rocks dropping to a wide valley, clouds filling the side canyons below" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The Carson Valley to the east, clouds below.</figcaption>
@@ -325,7 +325,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0172/hdr-small.avif 1008w, /images/sota-2022-0172/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0172/sdr-avif-small.avif 1008w, /images/sota-2022-0172/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0172/sdr-avif-small.avif 1008w, /images/sota-2022-0172/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0172/sdr-small.jpg" srcset="/images/sota-2022-0172/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A black telescopic mast standing in a field of dark rock chips, thin green guy lines and orange radial wires running out from it" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The mast in the flat black rocks: green guy lines, orange radials.</figcaption>
@@ -338,7 +338,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0173/hdr-small.avif 1008w, /images/sota-2022-0173/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0173/sdr-avif-small.avif 1008w, /images/sota-2022-0173/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0173/sdr-avif-small.avif 1008w, /images/sota-2022-0173/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0173/sdr-small.jpg" srcset="/images/sota-2022-0173/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A long hiker&#x27;s shadow on a sandy dirt road, granite boulders and pines lit orange by the low sun" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Sunset on Genoa Peak Road, on the way down in 2022.</figcaption>
@@ -346,7 +346,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0174/hdr-small.avif 1008w, /images/sota-2022-0174/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0174/sdr-avif-small.avif 1008w, /images/sota-2022-0174/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0174/sdr-avif-small.avif 1008w, /images/sota-2022-0174/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0174/sdr-small.jpg" srcset="/images/sota-2022-0174/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Tall pines and firs glowing orange in the last light, beside a sandy road" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The last light on the firs.</figcaption>

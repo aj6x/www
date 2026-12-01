@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -87,7 +87,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1116-pano-banner/hdr-small.avif 1008w, /images/sota-2026-1116-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-1116-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1116-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-1116-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1116-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-1116-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-1116-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A hiker crossing low brush and young pines on the ridge, with Lake Spaulding and forested Sierra ridges beyond" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -171,7 +171,7 @@
         <figcaption>Track: 1.0 mi, 568′ of climbing, 5,455′ to 6,036′<span class="download"> · <a href="track.gpx" download>GPX track</a></span><br><span class="cell-key">Cell service, 4G, from the carriers' maps: <span><i class="good"></i>good</span> <span><i class="fair"></i>fair</span> <span><i class="weak"></i>weak</span></span></figcaption>
       </figure>
       <p>Clyde Mountain is a forested knob above Fuller Lake, off Bowman Lake Road, a few miles north of I-80. No trail, no tower, no register. Just a short, steep push through dense forest, then manzanita, to a rocky top with a view over Lake Spaulding. And who was Clyde? No idea, I couldn&rsquo;t find out.</p>
-      <p>The water here has a long history. The South Yuba Canal, one of the first big water projects in California, was dug in 1854–1858 to sell water to the gold mines of Nevada City and Grass Valley, and Bowman Reservoir, up the same road, was built in 1872–1876 for the hydraulic mines of the San Juan Ridge (<a href="https://www.nidwater.com/history-of-the-south-yuba-canal">NID: the canal</a>, <a href="https://www.nidwater.com/bowman-dam-history">NID: Bowman Dam</a>). Today the water runs through PG&amp;E&rsquo;s lakes and powerhouses, Lake Spaulding and Fuller Lake among them.</p>
+      <p>The water here has a long history. The South Yuba Canal, one of the first big water projects in California, was dug in 1854–1858 to sell water to the gold mines of Nevada City and Grass Valley, and Bowman Reservoir, up the same road, was built in 1872–1876 for the hydraulic mines of the San Juan Ridge (<a href="https://www.nidwater.com/history-of-the-south-yuba-canal" data-print="nidwater.com">NID: the canal</a>, <a href="https://www.nidwater.com/bowman-dam-history" data-print="nidwater.com">NID: Bowman Dam</a>). Today the water runs through PG&amp;E&rsquo;s lakes and powerhouses, Lake Spaulding and Fuller Lake among them.</p>
       <p>We usually come here with our friend Derek W7DLZ. It&rsquo;s a long drive for all of us, and Clyde Mountain has paved access, so we pair it with another summit the same day: in 2024 between Grouse Ridge and Lowell Hill Ridge, in 2026 right after Lowell Hill Ridge.</p>
       <h2>Getting there</h2>
       <p>A paved road goes right past the foot of the mountain, and from there it&rsquo;s straight up, no trail. The mountain is in the Tahoe National Forest. Nothing is posted along the way we go in, and nothing up there looks maintained, or even visited in decades, apart from the odd activator. Forest Service road 18-004, &ldquo;Clyde Mountain&rdquo;, comes around the west side from Bowman Lake Road (see Old roads).</p>
@@ -190,7 +190,7 @@
       <figure class="photo" style="--aspect: 1.3333">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0565/hdr-small.avif 1008w, /images/sota-2024-0565/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2024-0565/sdr-avif-small.avif 1008w, /images/sota-2024-0565/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2024-0565/sdr-avif-small.avif 1008w, /images/sota-2024-0565/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2024-0565/sdr-small.jpg" srcset="/images/sota-2024-0565/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A steep forested slope of pines and cedars, the ground littered with fallen logs, dead branches and low plants" width="2016" height="1512" decoding="async">
         </picture>
         <figcaption>The way up, just above the road: steep, with poor footing on all the fallen wood and plants, except where an old road segment runs for a while.</figcaption>
@@ -198,7 +198,7 @@
 
       <h3>Old roads</h3>
       <p>Old roads crisscross the mountain under the trees, and they show clearly in the USGS lidar, a laser scan of the bare ground. I traced what I could see. We came across some of them on the way up and walked along them for a bit, but they kept heading off in different directions. This map might help, or not: none of it is tested.</p>
-      <p>Some of these were jeep trails not that long ago. In 2014 WB0USI <a href="https://www.sotadata.org.uk/en/summits/article/9631/view">described a route</a> that starts at an old four-wheel-drive access, &ldquo;now blocked off by a dirt berm&rdquo;, right where two of the traced roads leave Bowman Lake Road, and follows an overgrown jeep trail under the power line. Where that jeep trail turns southwest, a faint bench in the lidar runs the same way, so it&rsquo;s on the map too. And one line on the east side keeps level around the slope, like an old water ditch. It looks like it would carry water nicely downhill.</p>
+      <p>Some of these were jeep trails not that long ago. In 2014 WB0USI <a href="https://www.sotadata.org.uk/en/summits/article/9631/view" data-print="sotadata.org.uk">described a route</a> that starts at an old four-wheel-drive access, &ldquo;now blocked off by a dirt berm&rdquo;, right where two of the traced roads leave Bowman Lake Road, and follows an overgrown jeep trail under the power line. Where that jeep trail turns southwest, a faint bench in the lidar runs the same way, so it&rsquo;s on the map too. And one line on the east side keeps level around the slope, like an old water ditch. It looks like it would carry water nicely downhill.</p>
       <p>One road is on the Forest Service&rsquo;s own maps: 18-004, &ldquo;Clyde Mountain&rdquo;, a high-clearance road that leaves Bowman Lake Road about a mile north of the summit and loops around the west side. At its closest it passes about 250 yards west of the activation zone, so it may be another way up. We haven&rsquo;t tried it, and I don&rsquo;t know if it&rsquo;s gated.</p>
       <figure class="aerial oldroads">
         <div class="stack">
@@ -209,13 +209,13 @@
       </figure>
 
       <h3>Summit</h3>
-      <p>Getting into the activation zone is easy enough. Getting to the summit itself, the way we come, is nearly impossible without swimming through the manzanita. Greenleaf manzanita, as Jeffrey KC6X <a href="https://w6sota.org/web/2026/09/18/w6-ns-296-clyde-mountain/">identified it in 2026</a>, knee- to waist-high around granite outcrops. Jeff <a href="https://longgreentunnel.blogspot.com/2018/09/w6ns-296-clyde-mountain.html">AA6XA</a> pushed through it in 2018 and got a few cuts, long pants and all. The view opens over the lakes to the east, and I-80 to the south.</p>
+      <p>Getting into the activation zone is easy enough. Getting to the summit itself, the way we come, is nearly impossible without swimming through the manzanita. Greenleaf manzanita, as Jeffrey KC6X <a href="https://w6sota.org/web/2026/09/18/w6-ns-296-clyde-mountain/" data-print="w6sota.org">identified it in 2026</a>, knee- to waist-high around granite outcrops. Jeff <a href="https://longgreentunnel.blogspot.com/2018/09/w6ns-296-clyde-mountain.html" data-print="longgreentunnel.blogspot.com">AA6XA</a> pushed through it in 2018 and got a few cuts, long pants and all. The view opens over the lakes to the east, and I-80 to the south.</p>
       <p>The manzanita makes setting up tricky. Putting up an antenna is fiddly, and getting the wires back without tangling them hopelessly in the bushes is even harder.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1116/hdr-small.avif 1008w, /images/sota-2026-1116/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1116/sdr-avif-small.avif 1008w, /images/sota-2026-1116/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1116/sdr-avif-small.avif 1008w, /images/sota-2026-1116/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1116/sdr-small.jpg" srcset="/images/sota-2026-1116/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Looking east over a ridge of low brush and young pines to a blue reservoir among forested hills, a hiker walking through the brush on the left" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Lake Spaulding from the activation zone, looking east.</figcaption>
@@ -223,7 +223,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1118/hdr-small.avif 1008w, /images/sota-2026-1118/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1118/sdr-avif-small.avif 1008w, /images/sota-2026-1118/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1118/sdr-avif-small.avif 1008w, /images/sota-2026-1118/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1118/sdr-small.jpg" srcset="/images/sota-2026-1118/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Three hikers with trekking poles stand on an open patch of rock and gravel among low manzanita, forested ridges and mountains behind them" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>KO6MFO, KO6MFP and W7DLZ in the summit photo after the activation, on one of the few spots up there with solid footing.</figcaption>
@@ -256,7 +256,7 @@
         <div><dt>Modes</dt><dd>CW (7), FM (1)</dd></div>
         <div><dt>On air</dt><dd>19:59–21:13 UTC</dd></div>
       </dl>
-      <p>This was the middle summit of a three-summit day, between Grouse Ridge and Lowell Hill Ridge, with Derek W7DLZ. That time I set up lower in the activation zone. First Derek and I worked each other on 2m FM. 40m CW was slow, with one contact, and 20m CW was better. 2024 was the year of SOTA&rsquo;s <a href="https://www.icqpodcast.com/news/2023/12/31/2024-10-metre-sota-challenge">10 metre challenge</a>, so I tried 10m too, and got one: Peter WB6POT. 8 contacts in all.</p>
+      <p>This was the middle summit of a three-summit day, between Grouse Ridge and Lowell Hill Ridge, with Derek W7DLZ. That time I set up lower in the activation zone. First Derek and I worked each other on 2m FM. 40m CW was slow, with one contact, and 20m CW was better. 2024 was the year of SOTA&rsquo;s <a href="https://www.icqpodcast.com/news/2023/12/31/2024-10-metre-sota-challenge" data-print="icqpodcast.com">10 metre challenge</a>, so I tried 10m too, and got one: Peter WB6POT. 8 contacts in all.</p>
       <p>A reminder: I tried 10m for the challenge, but also because in 2024, near the top of the solar cycle, the band was open a lot more often. When it&rsquo;s open, give it a few minutes.</p>
       <h2>And back</h2>
       <p>Going back down, good luck finding the exact same way, even with the GPS track from the way up.</p>

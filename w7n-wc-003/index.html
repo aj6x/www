@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -87,7 +87,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1155-banner/hdr-small.avif 1008w, /images/sota-2022-1155-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2022-1155-banner/sdr-avif-small.avif 1008w, /images/sota-2022-1155-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2022-1155-banner/sdr-avif-small.avif 1008w, /images/sota-2022-1155-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2022-1155-banner/sdr-small.jpg" srcset="/images/sota-2022-1155-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A snowy ridge with scattered pines falling away to forested hills, a peak with radio towers on the left and a lake in the valley far beyond" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -190,7 +190,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0557/hdr-small.avif 1008w, /images/sota-2024-0557/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2024-0557/sdr-avif-small.avif 1008w, /images/sota-2024-0557/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0557/sdr-avif-small.avif 1008w, /images/sota-2024-0557/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2024-0557/sdr-small.jpg" srcset="/images/sota-2024-0557/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A trailhead sign: Attention dog owners, please control, clean up and bag after your dog; attention dogs, don&#x27;t disturb the wildlife, humans and dogs, stay on the trail, that&#x27;s a good dog" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>At the trailhead: “That’s a good dog!”</figcaption>
@@ -198,7 +198,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-1374/hdr-small.avif 1008w, /images/sota-2023-1374/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-1374/sdr-avif-small.avif 1008w, /images/sota-2023-1374/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-1374/sdr-avif-small.avif 1008w, /images/sota-2023-1374/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-1374/sdr-small.jpg" srcset="/images/sota-2023-1374/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A dirt path between twisted, half-dead whitebark pines under a deep blue sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Old trees on the way up, in September 2023.</figcaption>
@@ -213,7 +213,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1155/hdr-small.avif 1008w, /images/sota-2022-1155/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-1155/sdr-avif-small.avif 1008w, /images/sota-2022-1155/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1155/sdr-avif-small.avif 1008w, /images/sota-2022-1155/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-1155/sdr-small.jpg" srcset="/images/sota-2022-1155/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Looking down a snowy ridge with scattered pines to forested hills, a peak with radio towers on the left and a lake far out in the valley" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Looking east in April 2022, toward Slide Mountain and its towers.</figcaption>
@@ -221,7 +221,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0111/hdr-small.avif 1008w, /images/sota-2022-0111/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0111/sdr-avif-small.avif 1008w, /images/sota-2022-0111/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0111/sdr-avif-small.avif 1008w, /images/sota-2022-0111/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0111/sdr-small.jpg" srcset="/images/sota-2022-0111/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A selfie in a wide-brimmed hat, sunglasses and a white neck gaiter pulled over the face, the antenna wire and a pole behind, Lake Tahoe far below" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Me, with “proper” sun protection, Lake Tahoe behind.</figcaption>
@@ -246,7 +246,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1111/hdr-small.avif 1008w, /images/sota-2026-1111/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1111/sdr-avif-small.avif 1008w, /images/sota-2026-1111/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1111/sdr-avif-small.avif 1008w, /images/sota-2026-1111/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1111/sdr-small.jpg" srcset="/images/sota-2026-1111/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Two plush toys lying on a cloth among rocks, in front of a little teepee of dead logs, with pines and hazy valleys behind" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The mascots in the log shelter the kids built while I set up the antenna.</figcaption>
@@ -254,7 +254,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1112/hdr-small.avif 1008w, /images/sota-2026-1112/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1112/sdr-avif-small.avif 1008w, /images/sota-2026-1112/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1112/sdr-avif-small.avif 1008w, /images/sota-2026-1112/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1112/sdr-small.jpg" srcset="/images/sota-2026-1112/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Through bent, silvery whitebark pines, Lake Tahoe far below under white clouds" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Lake Tahoe through the whitebark pines.</figcaption>
@@ -288,12 +288,12 @@
       </dl>
       <p>There was snow, well packed, and I followed other people&rsquo;s tracks. I steered well clear of the big drop on one side: the snow was rounded over the edge, and I couldn&rsquo;t tell whether it was safe, so away I stayed. Then on top, I set up in the snow.</p>
       <p>It was a beautiful sunny day. More on this later. While I was on the air, quite a few people made the climb, most of them on skis with skins on, all curious what I was doing up there without skis. Then off with the skins and down they went.</p>
-      <p>I got on the air at 2:34 PM on 40m SSB, with crystal-clear signals: 18 contacts on 40m, one of them S2S, and two more on 15m, from much farther east. My memory says 40m sounded better then than it does now, in the same season. Propagation? Or more solar inverters and other noisy electronics everywhere: the ARRL lab measured some grow lights more than 30 dB over the FCC limits (<a href="https://www.arrl.org/grow-light-rfi">ARRL</a>), and I&rsquo;ve read that some gadgets pass their tests and then ship without the filtering. Maybe.</p>
+      <p>I got on the air at 2:34 PM on 40m SSB, with crystal-clear signals: 18 contacts on 40m, one of them S2S, and two more on 15m, from much farther east. My memory says 40m sounded better then than it does now, in the same season. Propagation? Or more solar inverters and other noisy electronics everywhere: the ARRL lab measured some grow lights more than 30 dB over the FCC limits (<a href="https://www.arrl.org/grow-light-rfi" data-print="arrl.org">ARRL</a>), and I&rsquo;ve read that some gadgets pass their tests and then ship without the filtering. Maybe.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1307/hdr-small.avif 1008w, /images/sota-2022-1307/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-1307/sdr-avif-small.avif 1008w, /images/sota-2022-1307/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1307/sdr-avif-small.avif 1008w, /images/sota-2022-1307/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-1307/sdr-small.jpg" srcset="/images/sota-2022-1307/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A paw print melted out in old snow" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Someone else&#x27;s tracks in the snow. A dog, probably, on this trail, but I can&#x27;t tell.</figcaption>
@@ -301,7 +301,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0112/hdr-small.avif 1008w, /images/sota-2022-0112/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0112/sdr-avif-small.avif 1008w, /images/sota-2022-0112/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0112/sdr-avif-small.avif 1008w, /images/sota-2022-0112/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0112/sdr-small.jpg" srcset="/images/sota-2022-0112/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A rocky ridge with a lone pine and patches of snow, snowy hills and a long valley beyond, the photographer&#x27;s shadow in front" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>On the way down, April 2022.</figcaption>
@@ -314,7 +314,7 @@
       <figure class="photo" style="--aspect: 0.7500">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1308/hdr-small.avif 756w, /images/sota-2022-1308/hdr-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2022-1308/sdr-avif-small.avif 756w, /images/sota-2022-1308/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2022-1308/sdr-avif-small.avif 756w, /images/sota-2022-1308/sdr-avif-large.avif 1512w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2022-1308/sdr-small.jpg" srcset="/images/sota-2022-1308/sdr-small.jpg 756w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A tall dead pine with rust-colored needles next to bare silver snags, against a blue sky" width="1512" height="2016" decoding="async">
         </picture>
         <figcaption>Dead trees on the way down, April 2022.</figcaption>

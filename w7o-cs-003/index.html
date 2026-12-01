@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -87,7 +87,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-1564-banner/hdr-small.avif 1008w, /images/sota-2025-1564-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2025-1564-banner/sdr-avif-small.avif 1008w, /images/sota-2025-1564-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2025-1564-banner/sdr-avif-small.avif 1008w, /images/sota-2025-1564-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2025-1564-banner/sdr-small.jpg" srcset="/images/sota-2025-1564-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake and Wizard Island seen from high on Mount Scott, the steep caldera walls beyond, forest and meadows in front, butterflies in the sky" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -161,23 +161,23 @@
         </div>
         <figcaption>Track: 4.3 mi, 1,292′ of climbing, 7,663′ to 8,908′<span class="download"> · <a href="track.gpx" download>GPX track</a></span><br><span class="cell-key">Cell service, 4G, from the carriers' maps: <span><i class="good"></i>good</span> <span><i class="fair"></i>fair</span> <span><i class="weak"></i>weak</span></span></figcaption>
       </figure>
-      <p>Mount Scott is the highest point in Crater Lake National Park, 8,929′, on the east side of the lake, with a fire lookout on top. The lake fills the caldera left when Mount Mazama erupted and collapsed, about 7,700 years ago, and at 1,943 feet it is the deepest lake in the United States (<a href="https://www.nps.gov/places/crater-lake.htm">NPS</a>, <a href="https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-crater-lake-national-park">USGS</a>).</p>
+      <p>Mount Scott is the highest point in Crater Lake National Park, 8,929′, on the east side of the lake, with a fire lookout on top. The lake fills the caldera left when Mount Mazama erupted and collapsed, about 7,700 years ago, and at 1,943 feet it is the deepest lake in the United States (<a href="https://www.nps.gov/places/crater-lake.htm" data-print="nps.gov">NPS</a>, <a href="https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-crater-lake-national-park" data-print="usgs.gov">USGS</a>).</p>
       <p>There are summits all around the lake, with gorgeous views. They keep changing with the hour of the day, with where you stand and the angle of the sun, and with the wind.</p>
-      <p>In 2025 I made the trip up to Oregon for the 4th Annual W7O/PNW SOTA Campout, at Broken Arrow Campground on the south end of Diamond Lake, just north of the park, from July 25 to 28. Amy AG7GP organized it (<a href="https://reflector.sota.org.uk/t/4th-annual-w7o-pnw-sota-campout-2025/37274">SOTA Reflector</a>). After arriving at the camp, Mount Scott was the first summit I activated, the next day. That experience was so incredible that I made sure KO6MFO and KO6MFP came along in 2026: we spent a few days at Crater Lake first, then went on to the Fifth Annual W7O/PNW SOTA Campout, again organized by Amy AG7GP, at Crane Prairie Campground, southwest of Bend, from July 9 to 12 (<a href="https://reflector.sota.org.uk/t/2026-fifth-annual-w7o-pnw-sota-campout-is-here/39946">SOTA Reflector</a>).</p>
+      <p>In 2025 I made the trip up to Oregon for the 4th Annual W7O/PNW SOTA Campout, at Broken Arrow Campground on the south end of Diamond Lake, just north of the park, from July 25 to 28. Amy AG7GP organized it (<a href="https://reflector.sota.org.uk/t/4th-annual-w7o-pnw-sota-campout-2025/37274" data-print="reflector.sota.org.uk">SOTA Reflector</a>). After arriving at the camp, Mount Scott was the first summit I activated, the next day. That experience was so incredible that I made sure KO6MFO and KO6MFP came along in 2026: we spent a few days at Crater Lake first, then went on to the Fifth Annual W7O/PNW SOTA Campout, again organized by Amy AG7GP, at Crane Prairie Campground, southwest of Bend, from July 9 to 12 (<a href="https://reflector.sota.org.uk/t/2026-fifth-annual-w7o-pnw-sota-campout-is-here/39946" data-print="reflector.sota.org.uk">SOTA Reflector</a>).</p>
       <h2>Getting there</h2>
-      <p>Crater Lake is a national park, with an entrance fee. The trailhead is on East Rim Drive, which opens only in summer, usually between mid-June and late July, and closes for the season by November 1, earlier with heavy snow. Construction has closed parts of East Rim Drive in recent summers, so check the <a href="https://www.nps.gov/crla/planyourvisit/conditions.htm">current conditions</a> before you go.</p>
+      <p>Crater Lake is a national park, with an entrance fee. The trailhead is on East Rim Drive, which opens only in summer, usually between mid-June and late July, and closes for the season by November 1, earlier with heavy snow. Construction has closed parts of East Rim Drive in recent summers, so check the <a href="https://www.nps.gov/crla/planyourvisit/conditions.htm" data-print="nps.gov">current conditions</a> before you go.</p>
       <ul>
         <li><strong>When:</strong> I went in late July 2025 and in early July 2026.</li>
         <li><strong>Mosquitoes:</strong> in the shady stretches lower down.</li>
         <li><strong>Cell service:</strong> by the carriers&rsquo; coverage maps (the map below), all three on top; AT&amp;T holds from where the trail turns east, about two thirds of a mile up, and T-Mobile and Verizon drop out here and there on the last stretch of ridge below the summit.</li>
       </ul>
       <h3>Trailhead</h3>
-      <p>The Mount Scott Trail starts right by East Rim Drive, near the turnoff for Cloudcap Overlook. Parking there is tight, a few cars only, so better come early. A few hundred yards away is the Whitebark Pine Picnic Area, with picnic tables and a vault toilet (<a href="https://www.nps.gov/crla/planyourvisit/conditions.htm">NPS</a>), and farther on, up its own spur road, Cloudcap Overlook.</p>
+      <p>The Mount Scott Trail starts right by East Rim Drive, near the turnoff for Cloudcap Overlook. Parking there is tight, a few cars only, so better come early. A few hundred yards away is the Whitebark Pine Picnic Area, with picnic tables and a vault toilet (<a href="https://www.nps.gov/crla/planyourvisit/conditions.htm" data-print="nps.gov">NPS</a>), and farther on, up its own spur road, Cloudcap Overlook.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0975/hdr-small.avif 1008w, /images/sota-2026-0975/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0975/sdr-avif-small.avif 1008w, /images/sota-2026-0975/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0975/sdr-avif-small.avif 1008w, /images/sota-2026-0975/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0975/sdr-small.jpg" srcset="/images/sota-2026-0975/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Two young hikers with trekking poles by a wooden sign: Mt Scott, highest point in park, elevation 8938, trail to lookout 2 1/2 miles" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>At the trailhead in 2026.</figcaption>
@@ -185,7 +185,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0978/hdr-small.avif 1008w, /images/sota-2026-0978/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0978/sdr-avif-small.avif 1008w, /images/sota-2026-0978/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0978/sdr-avif-small.avif 1008w, /images/sota-2026-0978/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0978/sdr-small.jpg" srcset="/images/sota-2026-0978/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A golden-mantled ground squirrel sitting up on a rock among pine needles, holding food in its paws" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The butterfly hunter, in 2026.</figcaption>
@@ -195,12 +195,12 @@
       <h3>The way up</h3>
       <p>A decent Class 1 hike, not too steep: about 1,280′ of climbing, and 2½ miles to the lookout, as the sign says.</p>
       <p>One curious thing on the way up in 2026: a golden-mantled ground squirrel kept running around, across the trail. On a closer look, every 10 to 15 seconds it would catch a butterfly, eat it, throw away the wings, then catch the next one. We stopped and watched it for about six minutes: it kept running, catching and eating, watching us but otherwise ignoring us.</p>
-      <p>I thought butterflies were poisonous, or at least tasted bad. Monarchs are; for these I couldn&rsquo;t find out. But a chipmunk eating butterflies and leaving the wings in a heap was already described in 1916 (<a href="https://digitalcommons.usf.edu/condor/vol18/iss2/13">The Condor</a>), and in a tortoiseshell outbreak in Yosemite, golden-mantled ground squirrels and chipmunks ate their chrysalides by the hundreds of thousands (<a href="https://www.bendsource.com/outside/the-tortoiseshell-butterfly-trust-us-theyandaposre-not-monarchs-2135639/">Bend Source</a>). Up there, they must still be a good source of food: better than going hungry.</p>
+      <p>I thought butterflies were poisonous, or at least tasted bad. Monarchs are; for these I couldn&rsquo;t find out. But a chipmunk eating butterflies and leaving the wings in a heap was already described in 1916 (<a href="https://digitalcommons.usf.edu/condor/vol18/iss2/13" data-print="digitalcommons.usf.edu">The Condor</a>), and in a tortoiseshell outbreak in Yosemite, golden-mantled ground squirrels and chipmunks ate their chrysalides by the hundreds of thousands (<a href="https://www.bendsource.com/outside/the-tortoiseshell-butterfly-trust-us-theyandaposre-not-monarchs-2135639/" data-print="bendsource.com">Bend Source</a>). Up there, they must still be a good source of food: better than going hungry.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0639/hdr-small.avif 1008w, /images/sota-2025-0639/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0639/sdr-avif-small.avif 1008w, /images/sota-2025-0639/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0639/sdr-avif-small.avif 1008w, /images/sota-2025-0639/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0639/sdr-small.jpg" srcset="/images/sota-2025-0639/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="The fire lookout on a forested ridge top, the trail climbing a sandy slope toward it, under a clear sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The lookout ahead, in 2025.</figcaption>
@@ -208,7 +208,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0640/hdr-small.avif 1008w, /images/sota-2025-0640/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0640/sdr-avif-small.avif 1008w, /images/sota-2025-0640/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0640/sdr-avif-small.avif 1008w, /images/sota-2025-0640/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0640/sdr-small.jpg" srcset="/images/sota-2025-0640/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Purple flowers in bloom beside a snowfield on the ridge, forest and a hazy plain far below" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Flowers and snow below the top, late July 2025.</figcaption>
@@ -217,12 +217,12 @@
 
       <h3>Summit</h3>
       <p>In 2025 there were patches of snow near the summit, but it was warm enough. In 2026 it was just as warm, and there was little or no snow on top. On a clear day the view goes far: I think Mount Shasta was visible in the distance in 2025, though the haze and clouds on the horizon hide it in my photos.</p>
-      <p>Another great day on the summit in 2026, looking at the impossibly blue lake below. The blue comes from the lake&rsquo;s depth and very clear water, which absorbs every other color of sunlight and sends the blue back up (<a href="https://www.nps.gov/crla/faqs.htm">NPS</a>). It looks so intense to the eye because it is deep and saturated, but also bright, under the full sun, and the brighter a color is, the more colorful it looks (the <a href="https://en.wikipedia.org/wiki/Hunt_effect_(color)">Hunt effect</a>). The best screens can show the first two, but not the third. So take these photos as an invitation: go there, see it for yourself, and marvel.</p>
+      <p>Another great day on the summit in 2026, looking at the impossibly blue lake below. The blue comes from the lake&rsquo;s depth and very clear water, which absorbs every other color of sunlight and sends the blue back up (<a href="https://www.nps.gov/crla/faqs.htm" data-print="nps.gov">NPS</a>). It looks so intense to the eye because it is deep and saturated, but also bright, under the full sun, and the brighter a color is, the more colorful it looks (the <a href="https://en.wikipedia.org/wiki/Hunt_effect_(color)" data-print="en.wikipedia.org">Hunt effect</a>). The best screens can show the first two, but not the third. So take these photos as an invitation: go there, see it for yourself, and marvel.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-1564/hdr-small.avif 1008w, /images/sota-2025-1564/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-1564/sdr-avif-small.avif 1008w, /images/sota-2025-1564/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-1564/sdr-avif-small.avif 1008w, /images/sota-2025-1564/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-1564/sdr-small.jpg" srcset="/images/sota-2025-1564/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake and Wizard Island below steep caldera walls, forest and meadows in front, butterflies in the sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Crater Lake from the top, with Wizard Island, in 2025.</figcaption>
@@ -230,7 +230,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0979/hdr-small.avif 1008w, /images/sota-2026-0979/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-0979/sdr-avif-small.avif 1008w, /images/sota-2026-0979/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0979/sdr-avif-small.avif 1008w, /images/sota-2026-0979/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-0979/sdr-small.jpg" srcset="/images/sota-2026-0979/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A weathered wooden fire lookout on the summit rocks, with a solar panel and an antenna on its roof, under a blue sky" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The lookout, in 2026.</figcaption>
@@ -272,7 +272,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0641/hdr-small.avif 1008w, /images/sota-2025-0641/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0641/sdr-avif-small.avif 1008w, /images/sota-2025-0641/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0641/sdr-avif-small.avif 1008w, /images/sota-2025-0641/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0641/sdr-small.jpg" srcset="/images/sota-2025-0641/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Orange butterflies everywhere over a rocky slope, pines and forest far below" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Butterflies circling the summit, in 2025.</figcaption>
@@ -280,7 +280,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0643/hdr-small.avif 1008w, /images/sota-2025-0643/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0643/sdr-avif-small.avif 1008w, /images/sota-2025-0643/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0643/sdr-avif-small.avif 1008w, /images/sota-2025-0643/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0643/sdr-small.jpg" srcset="/images/sota-2025-0643/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Butterflies flying over a snowfield, ridges and a wide hazy valley beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>More of them over the snow.</figcaption>
@@ -289,12 +289,12 @@
 
       <h2>And back</h2>
       <p>In 2025, at some point I was done activating, packed up and left. That&rsquo;s when I noticed the butterflies landing on the snow, spreading their wings in the sun, melting the snow and drinking the water. I guess they prefer to melt snow and sip on the mountain, where the wind helps them, instead of flying down to the lake and then out of the crater again!</p>
-      <p>They were California tortoiseshells: in some years they fly through the mountains in huge numbers, and they are known for crowding onto damp ground to drink (<a href="https://www.nps.gov/articles/000/california-tortoiseshell.htm">NPS</a>, <a href="https://butterfly.ucdavis.edu/butterfly/Nymphalis/californica">UC Davis</a>).</p>
+      <p>They were California tortoiseshells: in some years they fly through the mountains in huge numbers, and they are known for crowding onto damp ground to drink (<a href="https://www.nps.gov/articles/000/california-tortoiseshell.htm" data-print="nps.gov">NPS</a>, <a href="https://butterfly.ucdavis.edu/butterfly/Nymphalis/californica" data-print="butterfly.ucdavis.edu">UC Davis</a>).</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-1444/hdr-small.avif 1008w, /images/sota-2025-1444/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-1444/sdr-avif-small.avif 1008w, /images/sota-2025-1444/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-1444/sdr-avif-small.avif 1008w, /images/sota-2025-1444/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-1444/sdr-small.jpg" srcset="/images/sota-2025-1444/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Butterflies everywhere in the sky over the summit rocks, the lakes of the Klamath Basin, clouds and distant mountains beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The whole sky full of them, looking south over the Klamath Basin.</figcaption>
@@ -302,7 +302,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0645/hdr-small.avif 1008w, /images/sota-2025-0645/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0645/sdr-avif-small.avif 1008w, /images/sota-2025-0645/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0645/sdr-avif-small.avif 1008w, /images/sota-2025-0645/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0645/sdr-small.jpg" srcset="/images/sota-2025-0645/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Two orange butterflies with black spots and dark borders, California tortoiseshells, resting on a lichen-spotted boulder" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Two California tortoiseshells, resting.</figcaption>

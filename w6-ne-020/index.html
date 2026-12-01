@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -96,7 +96,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1138-banner/hdr-small.avif 1008w, /images/sota-2026-1138-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-1138-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1138-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-1138-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1138-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-1138-banner/sdr-small.jpg" srcset="/images/sota-2026-1138-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A small weathered cabin with solar panels on its roof, on a dry, grassy summit above miles of forested ridges, under a cloudy sky" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -179,7 +179,7 @@
         </div>
         <figcaption>Drive: 21.5 mi, 3,667′ of climbing, 4,828′ to 8,189′<span class="download"> · <a href="track.gpx" download>GPX track</a></span><br><span class="cell-key">Cell service, 4G, from the carriers' maps: <span><i class="good"></i>good</span> <span><i class="fair"></i>fair</span> <span><i class="weak"></i>weak</span></span></figcaption>
       </figure>
-      <p>For the 2026 <a href="https://cqp.org/">California QSO Party</a>, our friends Rob K6KM and Dean N6DE invited us to join them for a quick immersion into the world of contesting. They planned to activate Lassen County and Shasta County. Usually there are few stations on the air from these counties, so one station makes a big difference!</p>
+      <p>For the 2026 <a href="https://cqp.org/" data-print="cqp.org">California QSO Party</a>, our friends Rob K6KM and Dean N6DE invited us to join them for a quick immersion into the world of contesting. They planned to activate Lassen County and Shasta County. Usually there are few stations on the air from these counties, so one station makes a big difference!</p>
       <p>This was a wonderful experience for the kids and me. I couldn&rsquo;t help noticing some similarities with SOTA: setting up in the middle of nowhere, preferably with good takeoff angles. And also the differences: everything is optimized for propagation, and everyone is thoroughly prepared for everything, with a healthy margin. It was their contest, and they did all the hard work; we only joined briefly. We helped make a few contacts from the portable contest stations, and yes, it feels different!</p>
       <p>This whole corner of California is special. It&rsquo;s where the Cascades end and the Sierra Nevada begins, with Lassen Peak in the middle: volcanoes, lava flows and cinder cones, pine forests, and high, dry plateaus stretching east toward Nevada. Lots of land, very few people. Great for radio!</p>
       <h2>Getting there</h2>
@@ -192,12 +192,12 @@
       <h3>Trailhead</h3>
       <p>On Sunday the contest was wrapping up, and it was time to head home (Monday is a school day). We started later, with a plan: join Dean and Rob on West Prospect Peak, and do an activation on the way. The road up is long and dusty, but decent even for a city sedan. However, by the time we made it to the top, they had already left.</p>
       <h3>Summit</h3>
-      <p>Instead we found a fire lookout tower, still in use! The Civilian Conservation Corps built it in 1935, to replace the old lookout on neighboring Prospect Peak, about 2 miles away inside the national park (<a href="https://www.summitpost.org/prospect-peak/860076">SummitPost</a>). During fire season someone lives up here, watching the forest for smoke all day. And what a view to watch: Lassen Peak is right there in the distance, about 10 miles to the southwest.</p>
+      <p>Instead we found a fire lookout tower, still in use! The Civilian Conservation Corps built it in 1935, to replace the old lookout on neighboring Prospect Peak, about 2 miles away inside the national park (<a href="https://www.summitpost.org/prospect-peak/860076" data-print="summitpost.org">SummitPost</a>). During fire season someone lives up here, watching the forest for smoke all day. And what a view to watch: Lassen Peak is right there in the distance, about 10 miles to the southwest.</p>
       <div class="row">
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1139/hdr-small.avif 1008w, /images/sota-2026-1139/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1139/sdr-avif-small.avif 1008w, /images/sota-2026-1139/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1139/sdr-avif-small.avif 1008w, /images/sota-2026-1139/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1139/sdr-small.jpg" srcset="/images/sota-2026-1139/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A fire lookout cabin on a steel frame, stairs up the side, solar panels and a radio mast beside it, two cars parked by wind-bent trees" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The West Prospect Peak lookout, solar panels and all.</figcaption>
@@ -205,7 +205,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1138/hdr-small.avif 1008w, /images/sota-2026-1138/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1138/sdr-avif-small.avif 1008w, /images/sota-2026-1138/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1138/sdr-avif-small.avif 1008w, /images/sota-2026-1138/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1138/sdr-small.jpg" srcset="/images/sota-2026-1138/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A small weathered cabin with solar panels on its roof, a white post beside it, on a grassy summit above forested ridges" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>A cabin next to the lookout, and miles of forest beyond.</figcaption>
@@ -214,11 +214,11 @@
 
       <p>The lookout on duty was amazing. She also had a visitor: a fellow lookout from another tower nearby, with her dog, Lucky Girl.</p>
       <p>The kids had a blast playing with Lucky Girl and convincing her to sing. I kid you not, she sang almost like the borzoi in Pink Floyd&rsquo;s <em>Mademoiselle Nobs</em>!</p>
-      <p>We started chatting, and it quickly became obvious this was not an ordinary chat. We spent hours talking about everything: the scientific (astronomy and particle physics), the deep (cosmology and metaphysics), and the mundane (California&rsquo;s education system). Somewhere in between, the bristlecone pines of the White Mountains, some of them more than 4,000 years old, and camping up there under some of the darkest skies around. Now that&rsquo;s a trip for another time! Our host also pointed out the radio telescope, the <a href="https://en.wikipedia.org/wiki/Allen_Telescope_Array">Allen Telescope Array</a> at Hat Creek, about 16 miles to the north-northwest.</p>
+      <p>We started chatting, and it quickly became obvious this was not an ordinary chat. We spent hours talking about everything: the scientific (astronomy and particle physics), the deep (cosmology and metaphysics), and the mundane (California&rsquo;s education system). Somewhere in between, the bristlecone pines of the White Mountains, some of them more than 4,000 years old, and camping up there under some of the darkest skies around. Now that&rsquo;s a trip for another time! Our host also pointed out the radio telescope, the <a href="https://en.wikipedia.org/wiki/Allen_Telescope_Array" data-print="en.wikipedia.org">Allen Telescope Array</a> at Hat Creek, about 16 miles to the north-northwest.</p>
       <figure class="photo wide" style="--aspect: 2.9911">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1140-pano/hdr-small.avif 1008w, /images/sota-2026-1140-pano/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-1140-pano/sdr-avif-small.avif 1008w, /images/sota-2026-1140-pano/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-1140-pano/sdr-avif-small.avif 1008w, /images/sota-2026-1140-pano/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-1140-pano/sdr-small.jpg" srcset="/images/sota-2026-1140-pano/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A wide panorama of the summit: a dirt road, pines and gray shrubs, a solar-powered pole on the right, and hills to the horizon under clouds" width="2016" height="674" decoding="async">
         </picture>
         <figcaption>The view from the top, all the way around.</figcaption>
@@ -244,7 +244,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1137/hdr-small.avif 1008w, /images/sota-2026-1137/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1137/sdr-avif-small.avif 1008w, /images/sota-2026-1137/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1137/sdr-avif-small.avif 1008w, /images/sota-2026-1137/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1137/sdr-small.jpg" srcset="/images/sota-2026-1137/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A black and white dog with a pink leash sniffing a mat on the gravel by a white car" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Lucky Girl, our new friend.</figcaption>
@@ -252,7 +252,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1148/hdr-small.avif 1008w, /images/sota-2026-1148/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2026-1148/sdr-avif-small.avif 1008w, /images/sota-2026-1148/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1148/sdr-avif-small.avif 1008w, /images/sota-2026-1148/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2026-1148/sdr-small.jpg" srcset="/images/sota-2026-1148/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="The sun behind streaks of cloud over a wide valley and distant ridges, a propane tank and a small solar-powered station on the summit" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Sunset from the summit, just before we left.</figcaption>

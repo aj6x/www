@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -96,7 +96,7 @@
       <figure class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0353-banner/hdr-small.avif 1008w, /images/sota-2023-0353-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2023-0353-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0353-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2023-0353-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0353-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2023-0353-banner/sdr-small.jpg" srcset="/images/sota-2023-0353-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Lattice towers covered in dish antennas and a green equipment building on a grassy summit, fading into fog" width="2016" height="672" fetchpriority="high">
         </picture>
         <figcaption>The top of Sunol Peak in July 2023: the communications site, lost in the clouds.</figcaption>
@@ -182,10 +182,10 @@
         <figcaption>Track: 5.5 mi, 1,969′ of climbing, 259′ to 2,171′<span class="download"> · <a href="track.gpx" download>GPX track</a></span><br><span class="cell-key">Cell service, 4G, from the carriers' maps: <span><i class="good"></i>good</span> <span><i class="fair"></i>fair</span> <span><i class="weak"></i>weak</span></span></figcaption>
       </figure>
       <p>Sunol Peak is the high point at the south end of Sunol Ridge, right above the little town of Sunol, with Pleasanton and the Livermore Valley on one side and Fremont and the Bay on the other. Grassy hills, oak woods, lots of cows, and on top, a big communications site with antenna towers.</p>
-      <p>Reaching it used to be much harder. For years there was no public trail to the top. The early activators (the first was KJ6WEG, in 2015) went up the communications site&rsquo;s paved service road from Palomares Road, in Niles Canyon: &ldquo;an unrelenting steep uphill&rdquo;, over 1,600′ in just over 2 miles (<a href="https://www.sotadata.org.uk/en/summits/article/10109/view">KJ6WEG</a>, <a href="https://longgreentunnel.blogspot.com/2017/11/w6nc-244-sunol-peak.html">AA6XA</a>). Few people made it: one activation a year, from 2015 to 2022.</p>
-      <p>That changed at the end of 2022, with a new route from the south. The East Bay Regional Park District bought the old Tyler Ranch in 2009 and the Robertson Ranch in 2012, and added them to Pleasanton Ridge Regional Park. The two ranches opened to the public in late November 2022 (<a href="https://baynature.org/magazine/spring2023/newly-opened-wildflower-lands/">Bay Nature</a>), <a href="https://longgreentunnel.blogspot.com/2023/05/sunol-peak-w6nc-244.html">AA6XA</a> found the new trails in May 2023, the Tyler Ranch Staging Area opened that June, and the official opening was on 3 December 2023: about 18 miles of new trails, and the Sunol Ridge Trail all the way up to Sunol Peak (<a href="https://ebparks.org/projects/tyler-ranch-staging-area-and-trails-pleasanton-ridge-regional-park">EBRPD</a>). Sunol Peak went from one activation a year to 7 in 2023 and 13 a year since. I was one of the 7 in 2023, and came back twice.</p>
+      <p>Reaching it used to be much harder. For years there was no public trail to the top. The early activators (the first was KJ6WEG, in 2015) went up the communications site&rsquo;s paved service road from Palomares Road, in Niles Canyon: &ldquo;an unrelenting steep uphill&rdquo;, over 1,600′ in just over 2 miles (<a href="https://www.sotadata.org.uk/en/summits/article/10109/view" data-print="sotadata.org.uk">KJ6WEG</a>, <a href="https://longgreentunnel.blogspot.com/2017/11/w6nc-244-sunol-peak.html" data-print="longgreentunnel.blogspot.com">AA6XA</a>). Few people made it: one activation a year, from 2015 to 2022.</p>
+      <p>That changed at the end of 2022, with a new route from the south. The East Bay Regional Park District bought the old Tyler Ranch in 2009 and the Robertson Ranch in 2012, and added them to Pleasanton Ridge Regional Park. The two ranches opened to the public in late November 2022 (<a href="https://baynature.org/magazine/spring2023/newly-opened-wildflower-lands/" data-print="baynature.org">Bay Nature</a>), <a href="https://longgreentunnel.blogspot.com/2023/05/sunol-peak-w6nc-244.html" data-print="longgreentunnel.blogspot.com">AA6XA</a> found the new trails in May 2023, the Tyler Ranch Staging Area opened that June, and the official opening was on 3 December 2023: about 18 miles of new trails, and the Sunol Ridge Trail all the way up to Sunol Peak (<a href="https://ebparks.org/projects/tyler-ranch-staging-area-and-trails-pleasanton-ridge-regional-park" data-print="ebparks.org">EBRPD</a>). Sunol Peak went from one activation a year to 7 in 2023 and 13 a year since. I was one of the 7 in 2023, and came back twice.</p>
       <h2>Getting there</h2>
-      <p>The trail starts at the Tyler Ranch Staging Area, at the end of Foothill Road in Sunol. It&rsquo;s a public park: no permit, no fee. The park is open from 8 AM, and it closes early in winter: 5 PM from November to February, 6 PM in March and October, 7 PM in April and September, 8 PM in summer (<a href="https://ebparks.org/parks/pleasanton-ridge">EBRPD: Pleasanton Ridge</a>). Plan to be back at the car before the gate closes.</p>
+      <p>The trail starts at the Tyler Ranch Staging Area, at the end of Foothill Road in Sunol. It&rsquo;s a public park: no permit, no fee. The park is open from 8 AM, and it closes early in winter: 5 PM from November to February, 6 PM in March and October, 7 PM in April and September, 8 PM in summer (<a href="https://ebparks.org/parks/pleasanton-ridge" data-print="ebparks.org">EBRPD: Pleasanton Ridge</a>). Plan to be back at the car before the gate closes.</p>
       <ul>
         <li><strong>When:</strong> all year. Green after the winter rains, golden and dry in summer; fall is tarantula season.</li>
         <li><strong>Water:</strong> none on the trail. Bring plenty.</li>
@@ -208,7 +208,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0351/hdr-small.avif 1008w, /images/sota-2023-0351/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0351/sdr-avif-small.avif 1008w, /images/sota-2023-0351/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0351/sdr-avif-small.avif 1008w, /images/sota-2023-0351/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0351/sdr-small.jpg" srcset="/images/sota-2023-0351/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Golden grass sloping down to a wooden corral and fence, oak woods below and brown hills under a deep blue sky with white clouds" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Climbing out of Sunol, July 2023.</figcaption>
@@ -216,7 +216,7 @@
         <figure class="photo" style="--aspect: 1.3865">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0354/hdr-small.avif 1008w, /images/sota-2023-0354/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0354/sdr-avif-small.avif 1008w, /images/sota-2023-0354/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0354/sdr-avif-small.avif 1008w, /images/sota-2023-0354/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0354/sdr-small.jpg" srcset="/images/sota-2023-0354/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Golden rolling hills dotted with oaks under a dark gray cloud bank, the valley and its towns in the distance" width="2016" height="1454" decoding="async">
           </picture>
           <figcaption>Halfway up, under the clouds.</figcaption>
@@ -227,7 +227,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0352/hdr-small.avif 1008w, /images/sota-2023-0352/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0352/sdr-avif-small.avif 1008w, /images/sota-2023-0352/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0352/sdr-avif-small.avif 1008w, /images/sota-2023-0352/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0352/sdr-small.jpg" srcset="/images/sota-2023-0352/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Dry grass in the foreground, oak-covered ridges below, and the valley spreading out under a broken layer of cloud" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Higher up: the clouds start to sit on the ridge.</figcaption>
@@ -235,7 +235,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0744/hdr-small.avif 1008w, /images/sota-2025-0744/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2025-0744/sdr-avif-small.avif 1008w, /images/sota-2025-0744/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0744/sdr-avif-small.avif 1008w, /images/sota-2025-0744/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2025-0744/sdr-small.jpg" srcset="/images/sota-2025-0744/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Cows and calves grazing on a green, rounded hilltop, a darker ridge and the valley&#x27;s towns hazy beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Neighbors on the ridge, November 2025, after the first rains.</figcaption>
@@ -247,7 +247,7 @@
       <figure class="photo" style="--aspect: 1.3333">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0353/hdr-small.avif 1008w, /images/sota-2023-0353/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2023-0353/sdr-avif-small.avif 1008w, /images/sota-2023-0353/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2023-0353/sdr-avif-small.avif 1008w, /images/sota-2023-0353/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2023-0353/sdr-small.jpg" srcset="/images/sota-2023-0353/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A paved path climbing through dry grass toward several lattice towers covered in dish antennas and a green equipment building, all in fog" width="2016" height="1512" decoding="async">
         </picture>
         <figcaption>The top: an antenna farm, lost in the fog.</figcaption>
@@ -302,7 +302,7 @@
       <figure class="photo" style="--aspect: 1.3333">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1544/hdr-small.avif 1008w, /images/sota-2026-1544/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2026-1544/sdr-avif-small.avif 1008w, /images/sota-2026-1544/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2026-1544/sdr-avif-small.avif 1008w, /images/sota-2026-1544/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2026-1544/sdr-small.jpg" srcset="/images/sota-2026-1544/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A large hairy brown tarantula on dry, cracked dirt, golden hills and the valley blurred behind it" width="2016" height="1512" decoding="async">
         </picture>
         <figcaption>Our tarantula, September 2026.</figcaption>

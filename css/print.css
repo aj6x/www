@@ -65,6 +65,10 @@ h1, h2, h3, h4 {
    the inch back, so the spacing on the page stays the same */
 h2, h3 { break-inside: avoid; page-break-inside: avoid; }
 h2::after, h3::after { content: ""; display: block; height: 1in; margin-bottom: -1in; }
+/* an activation's date heading keeps its whole fact sheet (about 2.5in with a long S2S list), and the
+   Activation heading above it keeps both */
+h3:has(+ dl.facts)::after { height: 2.6in; margin-bottom: -2.6in; }
+h2:has(+ h3 + dl.facts)::after { height: 3in; margin-bottom: -3in; }
 
 h1 { font-size: 22pt; margin: 0.15in 0 0.05in; }
 h2 { font-size: 17pt; margin: 0.25in 0 0.06in; }
@@ -95,11 +99,15 @@ li::marker { color: var(--spectrum-red); }
 a { color: var(--antwarp-blue); text-decoration: none; }
 :is(h1, h2, h3) a { color: inherit; }
 
-main a[href^="http"]:not(.ref)::after {
-  content: " (" attr(href) ")";
+/* an outside link carries its site's name on paper (build.py print_hosts): the full address, often a long PDF
+   path, ran over several lines */
+main a[data-print]::after {
+  content: " (" attr(data-print) ")";
   font-size: 0.8em;
-  word-break: break-all;
 }
+
+/* summit and park references stay whole: W6/NC-209, never W6/NC- and 209 on two lines */
+a.ref { white-space: nowrap; }
 
 /* images: whole figures; a photo is at most 3.5in tall (a single 3:4 portrait 2.63in wide), and a
    single one no wider than one of a pair (below), so text and photos share pages more often */
@@ -164,7 +172,7 @@ figcaption {
 iframe, .skip, .hdr-sample, .pager, .more, aside.note { display: none; }
 
 /* summit articles: the profile prints (vector); the QSO logs don't, the sheets carry the totals */
-.profile { margin: 0.15in 0 0; break-inside: avoid; page-break-inside: avoid; }
+.profile { margin: 0.15in 0 0; padding-top: 0.12in; break-inside: avoid; page-break-inside: avoid; }   /* the top axis label sits above the plot: inside the box, or it prints on the page before */
 .profile .plot { position: relative; height: 0.75in; margin: 0 0 0.22in 0.5in; }
 .profile svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .profile .line { fill: none; stroke: var(--spectrum-red); stroke-width: 1.2; vector-effect: non-scaling-stroke; }
@@ -265,6 +273,8 @@ dl.facts {
 dl.facts div { display: flex; align-items: baseline; gap: 6pt; padding: 2pt 0; }
 dl.facts dt { flex: 0 0 1.1in; }
 dl.facts dd { margin: 0; }
+/* a list (an activation's summits to summit) takes both columns */
+dl.facts:not(.grid) div:has(dd > a.ref ~ a.ref) { grid-column: 1 / -1; }
 
 /* a summit's fact sheet (build.py FACT_GRID): three columns, a row per question, the label above its value */
 dl.facts.grid { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 0.2in; }

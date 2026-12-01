@@ -54,7 +54,7 @@
 }
   </script>
   <script>
-  addEventListener('beforeprint', () => document.querySelectorAll('picture source[media*="dynamic-range"]').forEach(s => {
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
     img.dataset.srcset = img.srcset; img.srcset = '';
@@ -87,7 +87,7 @@
       <div class="banner cropped">
         <picture>
           <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0165-banner/hdr-small.avif 1008w, /images/sota-2022-0165-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-          <source type="image/avif" srcset="/images/sota-2022-0165-banner/sdr-avif-small.avif 1008w, /images/sota-2022-0165-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2022-0165-banner/sdr-avif-small.avif 1008w, /images/sota-2022-0165-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
           <img src="/images/sota-2022-0165-banner/sdr-small.jpg" srcset="/images/sota-2022-0165-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Granite boulders on the ridge top, a dark storm cloud with rain falling over a lake and far mountains beyond" width="2016" height="672" fetchpriority="high">
         </picture>
       </div>
@@ -189,7 +189,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-1380/hdr-small.avif 1008w, /images/sota-2023-1380/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-1380/sdr-avif-small.avif 1008w, /images/sota-2023-1380/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-1380/sdr-avif-small.avif 1008w, /images/sota-2023-1380/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-1380/sdr-small.jpg" srcset="/images/sota-2023-1380/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A mountain chickadee eating seeds from a child&#x27;s outstretched hand, above a dirt trail" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The first chickadee, a few minutes from the trailhead.</figcaption>
@@ -197,14 +197,14 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0392/hdr-small.avif 1008w, /images/sota-2023-0392/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0392/sdr-avif-small.avif 1008w, /images/sota-2023-0392/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0392/sdr-avif-small.avif 1008w, /images/sota-2023-0392/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0392/sdr-small.jpg" srcset="/images/sota-2023-0392/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A mountain chickadee perched on an open palm full of seeds, a child with trekking poles behind" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>And another one.</figcaption>
         </figure>
       </div>
 
-      <p>Should you feed them? The usual rule is not to feed wildlife, yet almost everyone here does. I couldn&rsquo;t find an official statement about this spot either way. What I did find is a <a href="https://www.unr.edu/nevada-today/news/2023/chickadee-supplementary-feeding">2023 study</a> by the University of Nevada, Reno, on these very birds: hand-feeding didn&rsquo;t harm them, as long as people stick to food like what they find on their own (unsalted pine nuts, black-oil sunflower seeds), never human food, and don&rsquo;t try to catch them. As one of the researchers put it: &ldquo;give them their space&rdquo;.</p>
+      <p>Should you feed them? The usual rule is not to feed wildlife, yet almost everyone here does. I couldn&rsquo;t find an official statement about this spot either way. What I did find is a <a href="https://www.unr.edu/nevada-today/news/2023/chickadee-supplementary-feeding" data-print="unr.edu">2023 study</a> by the University of Nevada, Reno, on these very birds: hand-feeding didn&rsquo;t harm them, as long as people stick to food like what they find on their own (unsalted pine nuts, black-oil sunflower seeds), never human food, and don&rsquo;t try to catch them. As one of the researchers put it: &ldquo;give them their space&rdquo;.</p>
       <p>Then the Tahoe Rim Trail, easy and pleasant, until it&rsquo;s time to leave it and head up to the ridge. There are a few ways to do that:</p>
       <ul>
         <li><strong>Straight up:</strong> what I tried the first time. It soon gets too steep. Don&rsquo;t.</li>
@@ -216,7 +216,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1330/hdr-small.avif 1008w, /images/sota-2022-1330/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-1330/sdr-avif-small.avif 1008w, /images/sota-2022-1330/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1330/sdr-avif-small.avif 1008w, /images/sota-2022-1330/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-1330/sdr-small.jpg" srcset="/images/sota-2022-1330/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A blue Tahoe Rim Trail marker with the outline of Lake Tahoe, nailed to a tree trunk" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The Tahoe Rim Trail, which the route follows most of the way.</figcaption>
@@ -224,7 +224,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0394/hdr-small.avif 1008w, /images/sota-2023-0394/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0394/sdr-avif-small.avif 1008w, /images/sota-2023-0394/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0394/sdr-avif-small.avif 1008w, /images/sota-2023-0394/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0394/sdr-small.jpg" srcset="/images/sota-2023-0394/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A radio on a small tripod on a granite boulder, two children in hooded jackets sitting on the rocks beyond, a wire antenna running up into a fir" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>On top in 2023: the IC-705 on a boulder, the kids on the rocks.</figcaption>
@@ -262,7 +262,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0164/hdr-small.avif 1008w, /images/sota-2022-0164/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0164/sdr-avif-small.avif 1008w, /images/sota-2022-0164/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0164/sdr-avif-small.avif 1008w, /images/sota-2022-0164/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0164/sdr-small.jpg" srcset="/images/sota-2022-0164/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Big rounded granite boulders and pines on the ridge under towering storm clouds" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>The clouds building over the ridge, just after the activation.</figcaption>
@@ -270,7 +270,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0165/hdr-small.avif 1008w, /images/sota-2022-0165/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2022-0165/sdr-avif-small.avif 1008w, /images/sota-2022-0165/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0165/sdr-avif-small.avif 1008w, /images/sota-2022-0165/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2022-0165/sdr-small.jpg" srcset="/images/sota-2022-0165/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Granite boulders on the ridge top, a dark storm cloud with rain falling over a lake and far mountains beyond" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Rain falling over the lake. Time to go.</figcaption>
@@ -284,7 +284,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0395/hdr-small.avif 1008w, /images/sota-2023-0395/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-0395/sdr-avif-small.avif 1008w, /images/sota-2023-0395/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0395/sdr-avif-small.avif 1008w, /images/sota-2023-0395/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-0395/sdr-small.jpg" srcset="/images/sota-2023-0395/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Low green shrubs and sandy ground below pines and a dead snag, lit gold by low sun" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Evening light on the way down, in 2023.</figcaption>
@@ -292,7 +292,7 @@
         <figure class="photo" style="--aspect: 1.3333">
           <picture>
             <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-1384/hdr-small.avif 1008w, /images/sota-2023-1384/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
-            <source type="image/avif" srcset="/images/sota-2023-1384/sdr-avif-small.avif 1008w, /images/sota-2023-1384/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-1384/sdr-avif-small.avif 1008w, /images/sota-2023-1384/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
             <img src="/images/sota-2023-1384/sdr-small.jpg" srcset="/images/sota-2023-1384/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A trail marker post in a meadow at dusk, below a long ridge and a rounded peak" width="2016" height="1512" decoding="async">
           </picture>
           <figcaption>Back at Tahoe Meadows at dusk, in 2023.</figcaption>
