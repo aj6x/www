@@ -304,6 +304,15 @@ figure.banner { margin: 0; }
    drawn for the screen frame, are placed by --left and --span. */
 h2#s2s { break-before: page; page-break-before: always; break-after: avoid; page-break-after: avoid; margin-top: 0; }
 details.s2s { display: none; }
+/* a one-off S2S path in an article (Sonora Peak): the paper relief, then the profile, red as the hike; explicit sizes for WebKit */
+figure.s2spath { break-inside: avoid; page-break-inside: avoid; margin: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+figure.s2spath .stack { display: grid; width: 6.72in; height: 2.24in; }
+figure.s2spath .stack > :not(.screen-only) { grid-area: 1 / 1; width: 100%; height: 100%; max-height: none; }
+figure.s2spath > svg { display: block; width: 6.72in; height: 1.07in; margin-top: 0.08in; }
+figure.s2spath polygon { fill: #e6dfca; }
+figure.s2spath line { stroke: var(--spectrum-red); stroke-width: 2; vector-effect: non-scaling-stroke; }
+figure.s2spath circle { fill: var(--spectrum-red); }
+figure.s2spath figcaption { font-size: var(--small); font-family: var(--condensed); }
 figure.s2smap { break-inside: avoid; page-break-inside: avoid; margin: 0; }
 figure.s2smap .stack { display: grid; width: 4in; height: calc(4in / var(--paper)); margin: 0 auto; overflow: hidden; }   /* two thirds: the map and its groups on one page */
 figure.s2smap .stack > :not(.screen-only) { display: block; grid-area: 1 / 1; width: 100%; height: 100%; max-width: none; max-height: none; }

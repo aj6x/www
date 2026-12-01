@@ -398,6 +398,10 @@ details.s2s :is(td, th) { padding-inline: .4em; }
 .s2sprofile line.blocked { stroke-dasharray: 6 5; }
 .s2sprofile figcaption { font-size: var(--small); font-family: var(--condensed); }
 .s2snote { font-size: var(--small); }
+/* a one-off S2S path in an article (Sonora Peak): the relief strip with its marks, then the profile under it */
+figure.s2spath .stack { display: grid; }
+figure.s2spath .stack > * { grid-area: 1 / 1; width: 100%; height: auto; max-height: none; }
+figure.s2spath svg { margin-top: .5rem; }
 
 /* QSO logs: one closed <details> per activation, opens without JavaScript */
 details.log { margin: 1rem auto; max-width: var(--prose); }
