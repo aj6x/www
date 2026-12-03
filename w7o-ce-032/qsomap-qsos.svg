@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2016 2016" width="2016" height="2016" class="qsos" font-family='"Roboto Condensed", "Avenir Next Condensed", "Arial Narrow", sans-serif' role="group" aria-label="QSOs">
+<metadata><georef xmlns="https://aj6x.com/ns/georef" crs="+proj=aeqd +lat_0=43.470500 +lon_0=-121.863900" projection="azimuthal equidistant around the summit" centre-x="1008" centre-y="1008" radius-px="1008" radius-km="72" radial-scale="linear"/></metadata>
+<g fill="none" stroke-linecap="round">
+<path d="M1008.0,1008.0L1276.1,148.9" stroke="#001018" stroke-opacity="0.6" stroke-width="8.8"/>
+<path d="M1008.0,1008.0L1371.3,603.7" stroke="#001018" stroke-opacity="0.6" stroke-width="8.8"/>
+<path d="M1008.0,1008.0L1089.3,474.3" stroke="#001018" stroke-opacity="0.6" stroke-width="8.8"/>
+<path d="M1008.0,1008.0L1301.4,609.6" stroke="#001018" stroke-opacity="0.6" stroke-width="10.1"/>
+<path d="M1008.0,1008.0L1219.6,681.9" stroke="#001018" stroke-opacity="0.6" stroke-width="10.1"/>
+<path d="M1008.0,1008.0L1196.1,491.6" stroke="#001018" stroke-opacity="0.6" stroke-width="10.1"/>
+<path d="M1008.0,1008.0L1256.5,173.0" stroke="#001018" stroke-opacity="0.6" stroke-width="10.1"/>
+<path d="M1008.0,1008.0L1276.1,148.9" stroke="#ff1493" stroke-width="3.8"/>
+<path d="M1008.0,1008.0L1371.3,603.7" stroke="#ff1493" stroke-width="3.8"/>
+<path d="M1008.0,1008.0L1089.3,474.3" stroke="#ff1493" stroke-width="3.8"/>
+<path d="M1008.0,1008.0L1301.4,609.6" stroke="#ff1493" stroke-width="5.0"/>
+<path d="M1008.0,1008.0L1219.6,681.9" stroke="#ff1493" stroke-width="5.0"/>
+<path d="M1008.0,1008.0L1196.1,491.6" stroke="#ff1493" stroke-width="5.0"/>
+<path d="M1008.0,1008.0L1256.5,173.0" stroke="#ff1493" stroke-width="5.0"/>
+</g>
+<circle cx="1276.1" cy="148.9" r="11.0" fill="#ff1493" stroke="#001018" stroke-width="3.1"/>
+<circle cx="1371.3" cy="603.7" r="14.8" fill="#ff1493" stroke="#001018" stroke-width="3.1"/>
+<circle cx="1089.3" cy="474.3" r="16.4" fill="#ff1493" stroke="#001018" stroke-width="3.1"/>
+<path d="M1301.4,596.4l12.8,22.1h-25.6z" fill="#ff1493" stroke="#001018" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M1219.6,668.7l12.8,22.1h-25.6z" fill="#ff1493" stroke="#001018" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M1196.1,478.4l12.8,22.1h-25.6z" fill="#ff1493" stroke="#001018" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M1256.5,159.8l12.8,22.1h-25.6z" fill="#ff1493" stroke="#001018" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="1275.4" y="183.4" font-size="34.6" font-weight="700" fill="#ffffff" stroke="#001018" stroke-opacity="0.75" stroke-linejoin="round" paint-order="stroke" stroke-width="8.2">W7O/CM-011</text>
+<text x="1215.0" y="502.0" font-size="34.6" font-weight="700" fill="#ffffff" stroke="#001018" stroke-opacity="0.75" stroke-linejoin="round" paint-order="stroke" stroke-width="8.2">W7O/CM-038</text>
+<text x="1320.3" y="620.0" font-size="34.6" font-weight="700" fill="#ffffff" stroke="#001018" stroke-opacity="0.75" stroke-linejoin="round" paint-order="stroke" stroke-width="8.2">W7O/CM-094</text>
+<text x="1238.5" y="692.3" font-size="34.6" font-weight="700" fill="#ffffff" stroke="#001018" stroke-opacity="0.75" stroke-linejoin="round" paint-order="stroke" stroke-width="8.2">W7O/CM-097</text>
+<path d="M1008.0,991.0l16.4,28.3h-32.9z" fill="#ffffff" stroke="#001018" stroke-width="3.8" stroke-linejoin="round"/>
+<circle class="hit" cx="1276.1" cy="148.9" r="22.1" fill="transparent" tabindex="0" aria-label="KD7LX · 2m FM"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="997.3" y="118.9" width="250.4" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="1009.9" y="161.0">KD7LX · 2m FM</text></g>
+<circle class="hit" cx="1371.3" cy="603.7" r="22.1" fill="transparent" tabindex="0" aria-label="KJ7ZNH · 2m FM"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="1075.2" y="573.7" width="267.8" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="1087.8" y="615.8">KJ7ZNH · 2m FM</text></g>
+<circle class="hit" cx="1089.3" cy="474.3" r="22.7" fill="transparent" tabindex="0" aria-label="AG7GP · 2m FM"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="809.9" y="444.4" width="250.4" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="822.5" y="486.4">AG7GP · 2m FM</text></g>
+<circle class="hit" cx="1301.4" cy="609.6" r="22.7" fill="transparent" tabindex="0" aria-label="KF7RQ · W7O/CM-094 · 2m FM"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="796.8" y="579.7" width="475.6" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="809.4" y="621.8">KF7RQ · W7O/CM-094 · 2m FM</text></g>
+<circle class="hit" cx="1219.6" cy="681.9" r="22.7" fill="transparent" tabindex="0" aria-label="K7AGL · W7O/CM-097 · 2m FM"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="715.0" y="652.0" width="475.6" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="727.6" y="694.1">K7AGL · W7O/CM-097 · 2m FM</text></g>
+<circle class="hit" cx="1196.1" cy="491.6" r="28.0" fill="transparent" tabindex="0" aria-label="N7EMT · W7O/CM-038 · 2m FM; KE7F · W7O/CM-038 · 2m FM; KM7GBK · W7O/CM-038 · 2m FM"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="668.8" y="416.6" width="493.0" height="149.9" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="681.4" y="458.7">N7EMT · W7O/CM-038 · 2m FM</text><text x="681.4" y="503.7">KE7F · W7O/CM-038 · 2m FM</text><text x="681.4" y="548.8">KM7GBK · W7O/CM-038 · 2m FM</text></g>
+<circle class="hit" cx="1256.5" cy="173.0" r="22.7" fill="transparent" tabindex="0" aria-label="KD7LX · W7O/CM-011 · 2m FM"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="751.9" y="143.1" width="475.6" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="764.5" y="185.1">KD7LX · W7O/CM-011 · 2m FM</text></g>
+</svg>

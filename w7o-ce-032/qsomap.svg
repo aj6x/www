@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2016 2016" width="2016" height="2016" font-family='"Roboto Condensed", "Avenir Next Condensed", "Arial Narrow", sans-serif'>
+<metadata><georef xmlns="https://aj6x.com/ns/georef" crs="+proj=aeqd +lat_0=43.470500 +lon_0=-121.863900" projection="azimuthal equidistant around the summit" centre-x="1008" centre-y="1008" radius-px="1008" radius-km="72" radial-scale="linear"/></metadata>
+<title>QSO map of Odell Butte W7O/CE-032</title>
+<defs><radialGradient id="fade"><stop offset="0.8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0.3"/></radialGradient><mask id="rim"><rect width="2016" height="2016" fill="url(#fade)"/></mask></defs>
+<g fill="none" stroke="#ffffff" stroke-linejoin="round" stroke-linecap="round" mask="url(#rim)">
+<path d="" stroke-opacity="0.25" stroke-width="1.6"/>
+<path d="" stroke-opacity="0.45" stroke-width="7.6" stroke-dasharray="12.6 7.9"/>
+<path d="" stroke-opacity="0.5" stroke-width="10.7"/>
+<path d="" stroke="#1a1a1a" stroke-opacity="0.8" stroke-width="3.1" stroke-dasharray="12.6 7.9"/>
+<path d="" stroke="#111111" stroke-opacity="0.9" stroke-width="5.0"/>
+</g>
+<g fill="none" stroke="#ffffff">
+<circle cx="1008.0" cy="1008.0" r="112.9" stroke-opacity="0.6" stroke-width="2.2" stroke-dasharray="9.4 9.4"/>
+<circle cx="1008.0" cy="1008.0" r="225.8" stroke-opacity="0.6" stroke-width="2.2" stroke-dasharray="9.4 9.4"/>
+<circle cx="1008.0" cy="1008.0" r="451.7" stroke-opacity="0.6" stroke-width="2.2" stroke-dasharray="9.4 9.4"/>
+<circle cx="1008.0" cy="1008.0" r="1006.1" stroke-opacity="0.9" stroke-width="3.8"/>
+</g>
+<text x="964.8" y="1112.3" text-anchor="middle" dominant-baseline="central" font-size="31.5" fill="#ffffff" stroke="#001018" stroke-opacity="0.75" stroke-linejoin="round" paint-order="stroke" stroke-width="7.6">5 mi</text>
+<text x="921.6" y="1216.7" text-anchor="middle" dominant-baseline="central" font-size="31.5" fill="#ffffff" stroke="#001018" stroke-opacity="0.75" stroke-linejoin="round" paint-order="stroke" stroke-width="7.6">10 mi</text>
+<text x="835.1" y="1425.3" text-anchor="middle" dominant-baseline="central" font-size="31.5" fill="#ffffff" stroke="#001018" stroke-opacity="0.75" stroke-linejoin="round" paint-order="stroke" stroke-width="7.6">20 mi</text>
+</svg>

@@ -4,9 +4,19 @@
   <link rel="self" type="application/atom+xml" href="https://aj6x.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://aj6x.com/"/>
   <id>https://aj6x.com/feed.xml</id>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <author><name>AJ6X</name><uri>https://aj6x.com/</uri></author>
   <icon>https://aj6x.com/favicon.svg</icon>
+  <entry>
+    <title>Odell Butte W7O/CE-032</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7o-ce-032/"/>
+    <id>https://aj6x.com/w7o-ce-032/</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A fire lookout and a radio site at the end of a gravel road: our fourth summit on the Saturday of the 2026 campout, with S2S on 2m to the summits all around.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
   <entry>
     <title>Applegate Peak W7O/CS-010</title>
     <link rel="alternate" type="text/html" href="https://aj6x.com/w7o-cs-010/"/>
@@ -195,16 +205,6 @@
     <updated>2026-10-28T00:00:00Z</updated>
     <category term="sota" label="SOTA"/>
     <summary>Three ways into South Chalone&#x27;s activation zone: a summit decorated with trash, a snake that wouldn&#x27;t move, and 15m open to Japan from deep in the brush.</summary>
-    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
-  </entry>
-  <entry>
-    <title>North Chalone Peak W6/SC-149</title>
-    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-sc-149/"/>
-    <id>https://aj6x.com/w6-sc-149/</id>
-    <published>2026-10-28T00:00:00Z</published>
-    <updated>2026-10-28T00:00:00Z</updated>
-    <category term="sota" label="SOTA"/>
-    <summary>Three trips through the Bear Gulch caves to the fire lookout on North Chalone: 20m CW, and an Outhouse On The Air.</summary>
     <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
   </entry>
 </feed>

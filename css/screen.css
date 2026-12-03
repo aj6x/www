@@ -219,6 +219,7 @@ figcaption .land.easement { height: 0.4em; background: rgb(0 151 141 / 0.85); bo
 figcaption svg.line { width: 2.1em; height: 0.5em; margin-right: 0.3em; vertical-align: middle; overflow: visible; }   /* the map's road and trail styles (build.py:map_key) */
 figure.map figcaption .key svg.line { color: #ffefae; }   /* roads and trails, as on the screen map (summit.py PALETTES), not the caption's green */
 figcaption .key.private svg.line, figure.map figcaption .key.private svg.line { color: #d9a0ff; }   /* private ways, as on the map (summit.py PALETTES) */
+figure.map figcaption .key.route svg.line { color: var(--golden-yellow); }   /* the hike and the drive to it, as on the screen map */
 figcaption .dot {
   display: inline-block;
   width: 0.75em;
