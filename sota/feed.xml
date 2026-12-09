@@ -9,6 +9,16 @@
   <author><name>AJ6X</name><uri>https://aj6x.com/</uri></author>
   <icon>https://aj6x.com/favicon.svg</icon>
   <entry>
+    <title>Sagehen Hills W6/NS-193</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ns-193/"/>
+    <id>https://aj6x.com/w6-ns-193/</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Ten years to the day after the first activation: a short walk on a bike trail, the first of two summits with Derek W7DLZ that day, and Stampede Reservoir from the top.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
     <title>Carpenter Ridge W6/NS-123</title>
     <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ns-123/"/>
     <id>https://aj6x.com/w6-ns-123/</id>
@@ -196,16 +206,6 @@
     <updated>2026-11-24T00:00:00Z</updated>
     <category term="sota" label="SOTA"/>
     <summary>A summit that used to be hard to reach, now a public trail: three activations next to a noisy antenna farm, from 4 cold contacts to the three of us on the air.</summary>
-    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
-  </entry>
-  <entry>
-    <title>Hawkins Peak W6/SC-213</title>
-    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-sc-213/"/>
-    <id>https://aj6x.com/w6-sc-213/</id>
-    <published>2026-10-29T00:00:00Z</published>
-    <updated>2026-10-29T00:00:00Z</updated>
-    <category term="sota" label="SOTA"/>
-    <summary>A 4 AM start by last week&#x27;s clock, stairs cut into the rock on the High Peaks, a volunteer with a Yagi, and a very hot way down Condor Gulch.</summary>
     <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
   </entry>
 </feed>
