@@ -57,11 +57,12 @@
   addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
     const img = s.parentNode.querySelector('img');
     s.dataset.media = s.media; s.media = 'not all';
-    img.dataset.srcset = img.srcset; img.srcset = '';
+    if (!('srcset' in img.dataset)) { img.dataset.srcset = img.srcset; img.srcset = ''; }
   }));
   addEventListener('afterprint', () => document.querySelectorAll('picture source[data-media]').forEach(s => {
     const img = s.parentNode.querySelector('img');
-    s.media = s.dataset.media; img.srcset = img.dataset.srcset;
+    s.media = s.dataset.media; delete s.dataset.media;
+    if ('srcset' in img.dataset) { img.srcset = img.dataset.srcset; delete img.dataset.srcset; }
   }));
   </script>
   <link rel="canonical" href="https://aj6x.com/w7n-wc-003/">
