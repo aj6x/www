@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="aj6x.com" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>10940 W6/WH-008</name><desc>Route guide, from memory: simplified, not tested. Elevations from the terrain model.</desc></metadata>
+<rte><name>10940 W6/WH-008: route guide, from memory</name>
+<rtept lat="37.437486" lon="-118.197539"><ele>3287.2</ele></rtept>
+<rtept lat="37.437567" lon="-118.197491"><ele>3288.5</ele></rtept>
+<rtept lat="37.437648" lon="-118.197444"><ele>3290.3</ele></rtept>
+<rtept lat="37.437729" lon="-118.197396"><ele>3292.1</ele></rtept>
+<rtept lat="37.437810" lon="-118.197349"><ele>3293.8</ele></rtept>
+<rtept lat="37.437891" lon="-118.197301"><ele>3295.4</ele></rtept>
+<rtept lat="37.437972" lon="-118.197253"><ele>3296.7</ele></rtept>
+<rtept lat="37.438053" lon="-118.197206"><ele>3298.3</ele></rtept>
+<rtept lat="37.438134" lon="-118.197158"><ele>3301.1</ele></rtept>
+<rtept lat="37.438215" lon="-118.197111"><ele>3304.0</ele></rtept>
+<rtept lat="37.438296" lon="-118.197063"><ele>3306.7</ele></rtept>
+<rtept lat="37.438378" lon="-118.197015"><ele>3309.6</ele></rtept>
+<rtept lat="37.438459" lon="-118.196968"><ele>3312.7</ele></rtept>
+<rtept lat="37.438540" lon="-118.196920"><ele>3315.9</ele></rtept>
+<rtept lat="37.438621" lon="-118.196873"><ele>3318.6</ele></rtept>
+<rtept lat="37.438702" lon="-118.196825"><ele>3320.7</ele></rtept>
+<rtept lat="37.438783" lon="-118.196777"><ele>3322.3</ele></rtept>
+<rtept lat="37.438864" lon="-118.196730"><ele>3323.9</ele></rtept>
+<rtept lat="37.438945" lon="-118.196682"><ele>3325.8</ele></rtept>
+<rtept lat="37.439026" lon="-118.196635"><ele>3327.9</ele></rtept>
+<rtept lat="37.439107" lon="-118.196587"><ele>3328.3</ele></rtept>
+</rte>
+</gpx>
