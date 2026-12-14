@@ -33,6 +33,7 @@
   --text: var(--pale-lemon-yellow);
   --accent: var(--cobalt-green);
   --route: var(--golden-yellow);
+  --route-guide: #ff7eb6;                /* a route guide from memory, where the recording stops (route.gpx): thicker, never the route's colour */
   --rule: color-mix(in oklab, var(--accent) 35%, var(--bg));
 
   --measure: 63rem;          /* 1008px: column and image width */
@@ -220,6 +221,7 @@ figcaption svg.line { width: 2.1em; height: 0.5em; margin-right: 0.3em; vertical
 figure.map figcaption .key svg.line { color: #ffefae; }   /* roads and trails, as on the screen map (summit.py PALETTES), not the caption's green */
 figcaption .key.private svg.line, figure.map figcaption .key.private svg.line { color: #d9a0ff; }   /* private ways, as on the map (summit.py PALETTES) */
 figure.map figcaption .key.route svg.line { color: var(--golden-yellow); }   /* the hike and the drive to it, as on the screen map */
+figure.map figcaption .key.guide svg.line { color: var(--route-guide); }   /* the route guide, as on the screen map */
 figcaption .dot {
   display: inline-block;
   width: 0.75em;
@@ -324,6 +326,7 @@ dl.facts.grid dd { font-size: 0.9em; }
 @media (min-width: 40em) { .profile .plot { height: 13rem; margin-left: 3.6em; } }
 .profile svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .profile .line { fill: none; stroke: var(--route); stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.profile .line.guide { stroke: var(--route-guide); stroke-width: 3.2; }   /* a route guide, not recorded: its own color, thicker */
 .profile .area { fill: color-mix(in oklab, var(--accent) 30%, var(--bg)); }
 .profile .grid { stroke: var(--rule); stroke-width: 1; vector-effect: non-scaling-stroke; }
 .profile .az { fill: color-mix(in oklab, var(--text) 10%, var(--bg)); }

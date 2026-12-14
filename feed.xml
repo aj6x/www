@@ -8,6 +8,16 @@
   <author><name>AJ6X</name><uri>https://aj6x.com/</uri></author>
   <icon>https://aj6x.com/favicon.svg</icon>
   <entry>
+    <title>County Line Hill W6/WH-006</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-wh-006/"/>
+    <id>https://aj6x.com/w6-wh-006/</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A short walk with no trail from the dirt part of White Mountain Road, above the bristlecone pines, with the kids: storm clouds, rain and lightning on the higher summits, and a quick way down.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
     <title>Sheep Mountain W6/ND-378</title>
     <link rel="alternate" type="text/html" href="https://aj6x.com/w6-nd-378/"/>
     <id>https://aj6x.com/w6-nd-378/</id>
@@ -195,16 +205,6 @@
     <updated>2026-11-30T00:00:00Z</updated>
     <category term="sota" label="SOTA"/>
     <summary>Three trips to Sonora Peak: a slow scramble up the ridge with the kids, a summit guarded by a swarm, a flag for the 250th Fourth of July, and a clear call from Briones Hills, 138 miles away, on the way down.</summary>
-    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
-  </entry>
-  <entry>
-    <title>7779 W6/NS-392</title>
-    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ns-392/"/>
-    <id>https://aj6x.com/w6-ns-392/</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <category term="sota" label="SOTA"/>
-    <summary>A short Class 2 climb above Heenan Lake, on the way to Leviathan Peak, with a twisted old tree on top and a register full of SOTA goats, Derek W7DLZ and Rob K6KM a month ahead of me.</summary>
     <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
   </entry>
 </feed>
