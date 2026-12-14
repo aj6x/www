@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>SOTA · AJ6X</title>
+  <subtitle>Summits On The Air: activation reports and trail notes.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://aj6x.com/sota/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://aj6x.com/sota/"/>
+  <id>https://aj6x.com/sota/feed.xml</id>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <author><name>AJ6X</name><uri>https://aj6x.com/</uri></author>
+  <icon>https://aj6x.com/favicon.svg</icon>
+  <entry>
+    <title>Sheep Mountain W6/ND-378</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-nd-378/"/>
+    <id>https://aj6x.com/w6-nd-378/</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Sixteen miles of dirt road past the bristlecone pines, a short climb over rocks without a trail, a colony of ladybugs, and the highest summit we had activated so far.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>10660 W6/WH-009</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-wh-009/"/>
+    <id>https://aj6x.com/w6-wh-009/</id>
+    <published>2026-12-13T00:00:00Z</published>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>An easy walk from the Schulman Grove Visitor Center, past the cabins of an old lead and zinc mine: a top that took a while to find, and a 2m S2S with friends we had not met yet.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Clem Nelson Peak W6/WH-007</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-wh-007/"/>
+    <id>https://aj6x.com/w6-wh-007/</id>
+    <published>2026-12-12T00:00:00Z</published>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A short, steep walk from the Schulman Grove Visitor Center, among the longest-lived trees in the world: seven hours on top with the kids, a summit register that needed a second chance, and the World Cup final watched from 11,000′.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>8185 W6/ND-393</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-nd-393/"/>
+    <id>https://aj6x.com/w6-nd-393/</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Rock crags in the Benton Range, a short walk from the end of a dirt road: twice right after Banner Ridge, with the kids and Derek W7DLZ.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Banner Ridge W6/ND-029</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-nd-029/"/>
+    <id>https://aj6x.com/w6-nd-029/</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A short, steep walk with no trail from a good dirt road in the Benton Range, with the White Mountains across the valley: twice the first summit of the day, with the kids and Derek W7DLZ.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Wildcat Ridge W6/NS-229</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ns-229/"/>
+    <id>https://aj6x.com/w6-ns-229/</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A rarely activated ridge near Susanville, with Derek W7DLZ: young aspens, old snow, and only four contacts.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Sagehen Hills W6/NS-193</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ns-193/"/>
+    <id>https://aj6x.com/w6-ns-193/</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Ten years to the day after the first activation: a short walk on a bike trail, the first of two summits with Derek W7DLZ that day, and Stampede Reservoir from the top.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Carpenter Ridge W6/NS-123</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ns-123/"/>
+    <id>https://aj6x.com/w6-ns-123/</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Rough roads, a steep traverse that convinced me to carry hiking poles, and a picnic lunch above Independence Lake.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>McAbee Mountain W6/NC-537</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-nc-537/"/>
+    <id>https://aj6x.com/w6-nc-537/</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Take two, through the burned redwoods of Big Basin: the worst crawl in a long time to get into the zone, and a runner heading up the trail to get down.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Flint Ridge W6/NC-536</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-nc-536/"/>
+    <id>https://aj6x.com/w6-nc-536/</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>An ethereal redwood forest, an overgrown trail, and a long wait on a steep slope for the fourth contact.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Odell Butte W7O/CE-032</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7o-ce-032/"/>
+    <id>https://aj6x.com/w7o-ce-032/</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A fire lookout and a radio site at the end of a gravel road: our fourth summit on the Saturday of the 2026 campout, with S2S on 2m to the summits all around.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Applegate Peak W7O/CS-010</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7o-cs-010/"/>
+    <id>https://aj6x.com/w7o-cs-010/</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Over Garfield Peak and along the rim of Crater Lake, cross-country to Applegate: alone at the end of the 2025 campout, and with a party of five in 2026, on the way to the next one.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Hillman Peak W7O/CS-008</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7o-cs-008/"/>
+    <id>https://aj6x.com/w7o-cs-008/</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A short hike that looks easy on paper. In 2025, a balancing act below a vertical rock face, just short of the top; in 2026, the edge of the activation zone with the kids, trading contacts with a father and son who came over from Mount Scott.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Dutton Ridge W7O/CS-009</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7o-cs-009/"/>
+    <id>https://aj6x.com/w7o-cs-009/</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Straight up from Sun Notch to a front-row view of Crater Lake, a shady spot on the cliff edge, Alex AC6M met in person at last, and S2S with the campout&#x27;s summits all around.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Mount Scott W7O/CS-003</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7o-cs-003/"/>
+    <id>https://aj6x.com/w7o-cs-003/</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>The highest point in Crater Lake National Park, twice from the W7O/PNW SOTA Campout: continuous S2S pile-ups above the bluest lake, a river of butterflies around the summit, and a ground squirrel eating them one by one.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Genoa Peak W7N/TR-007</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7n-tr-007/"/>
+    <id>https://aj6x.com/w7n-tr-007/</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Two ways up Genoa Peak Road: a long walk in the rain, and a high-clearance drive past a brand-new side-by-side lying on its side in the middle of the road.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Snow Valley Peak W7N/TR-006</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w7n-tr-006/"/>
+    <id>https://aj6x.com/w7n-tr-006/</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A long walk on the Tahoe Rim Trail to meet David K7DMJ on top: news of his contact with France on the way up, geophysics and minerals on the summit, and Shack Sloth for Derek W7DLZ.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Deer Mountain W6/SS-306</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ss-306/"/>
+    <id>https://aj6x.com/w6-ss-306/</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A short hike past the Inyo Craters, blasted open by steam about 650 years ago, with the kids and Derek W7DLZ, and a shortcut up a ridge that was too narrow to keep.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>Sonora Peak W6/SN-032</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-sn-032/"/>
+    <id>https://aj6x.com/w6-sn-032/</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>Three trips to Sonora Peak: a slow scramble up the ridge with the kids, a summit guarded by a swarm, a flag for the 250th Fourth of July, and a clear call from Briones Hills, 138 miles away, on the way down.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+  <entry>
+    <title>7779 W6/NS-392</title>
+    <link rel="alternate" type="text/html" href="https://aj6x.com/w6-ns-392/"/>
+    <id>https://aj6x.com/w6-ns-392/</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <category term="sota" label="SOTA"/>
+    <summary>A short Class 2 climb above Heenan Lake, on the way to Leviathan Peak, with a twisted old tree on top and a register full of SOTA goats, Derek W7DLZ and Rob K6KM a month ahead of me.</summary>
+    <rights>© 2026 G Blaj · CC BY-NC-ND 4.0</rights>
+  </entry>
+</feed>

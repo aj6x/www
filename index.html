@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AJ6X</title>
+  <meta name="description" content="Amateur radio, Summits On The Air, and photographs from the trail.">
+  <meta name="author" content="G Blaj">
+  <meta name="theme-color" content="#00978d">
+  <link rel="alternate" type="application/atom+xml" title="AJ6X" href="/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AJ6X">
+  <meta property="og:title" content="AJ6X">
+  <meta property="og:description" content="Amateur radio, Summits On The Air, and photographs from the trail.">
+  <meta property="og:url" content="https://aj6x.com/">
+  <meta property="og:image" content="https://aj6x.com/images/sota-2023-0327-banner/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Summit view">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://aj6x.com/images/sota-2023-0327-banner/preview.jpg">
+  <script>
+  addEventListener('beforeprint', () => document.querySelectorAll('picture source[type="image/avif"]').forEach(s => {
+    const img = s.parentNode.querySelector('img');
+    s.dataset.media = s.media; s.media = 'not all';
+    if (!('srcset' in img.dataset)) { img.dataset.srcset = img.srcset; img.srcset = ''; }
+  }));
+  addEventListener('afterprint', () => document.querySelectorAll('picture source[data-media]').forEach(s => {
+    const img = s.parentNode.querySelector('img');
+    s.media = s.dataset.media; delete s.dataset.media;
+    if ('srcset' in img.dataset) { img.srcset = img.dataset.srcset; delete img.dataset.srcset; }
+  }));
+  </script>
+  <link rel="canonical" href="https://aj6x.com/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/roboto-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/screen.css" media="screen">
+  <link rel="stylesheet" href="/css/print.css" media="print">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <a class="logo" href="/"><img class="screen-only" src="/logo.svg" alt="AJ6X" width="240" height="240"><img class="print-only" src="/logo-print.svg" alt="AJ6X" width="240" height="240"></a>
+    <nav aria-label="Main">
+    <a href="/" aria-current="page">Home</a>
+    <a href="/sota/">SOTA</a>
+    <a href="/s2s/">VHF+ S2S</a>
+    <a href="/about/">About</a>
+    </nav>
+  </header>
+  <main id="content">
+    <article>
+      <div class="banner cropped">
+        <picture>
+          <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0327-banner/hdr-small.avif 1008w, /images/sota-2023-0327-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <source media="screen" type="image/avif" srcset="/images/sota-2023-0327-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0327-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+          <img src="/images/sota-2023-0327-banner/sdr-small.jpg" srcset="/images/sota-2023-0327-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Summit view" width="2016" height="672" fetchpriority="high">
+        </picture>
+      </div>
+      <header>
+        <h1>AJ6X</h1>
+      </header>
+      <p>Amateur radio, Summits On The Air, and photographs from the trail.</p>
+    </article>
+    <section class="latest">
+      <h2>Articles</h2>
+      <article class="card">
+        <a href="/w6-nd-378/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1065-banner/hdr-small.avif 1008w, /images/sota-2026-1065-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1065-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1065-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-1065-banner/sdr-small.jpg" srcset="/images/sota-2026-1065-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A pointed brown and gray peak under heavy white and gray clouds, beyond a wide, bare, rolling plateau with cloud shadows, a dirt road and a few small white buildings" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-nd-378/">Sheep Mountain W6/ND-378</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-14">14 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Sixteen miles of dirt road past the bristlecone pines, a short climb over rocks without a trail, a colony of ladybugs, and the highest summit we had activated so far.</p>
+        <p class="more"><a href="/w6-nd-378/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-wh-009/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1026-banner/hdr-small.avif 1008w, /images/sota-2026-1026-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1026-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1026-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-1026-banner/sdr-small.jpg" srcset="/images/sota-2026-1026-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A bare, pale dead bristlecone pine above a tilted rock outcrop on a summit, with green pines next to it and a snowy mountain range far behind, under a blue sky with thin clouds" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-wh-009/">10660 W6/WH-009</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-13">13 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>An easy walk from the Schulman Grove Visitor Center, past the cabins of an old lead and zinc mine: a top that took a while to find, and a 2m S2S with friends we had not met yet.</p>
+        <p class="more"><a href="/w6-wh-009/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-wh-007/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1532-pano-banner/hdr-small.avif 1008w, /images/sota-2026-1532-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1532-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1532-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-1532-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-1532-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A wide view from a rocky summit with scattered bristlecone pines and bare dead trees, over forested ridges and a pale valley to long mountain ranges on the horizon, under scattered white clouds" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-wh-007/">Clem Nelson Peak W6/WH-007</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-12">12 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A short, steep walk from the Schulman Grove Visitor Center, among the longest-lived trees in the world: seven hours on top with the kids, a summit register that needed a second chance, and the World Cup final watched from 11,000′.</p>
+        <p class="more"><a href="/w6-wh-007/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-nd-393/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0512-banner/hdr-small.avif 1008w, /images/sota-2024-0512-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0512-banner/sdr-avif-small.avif 1008w, /images/sota-2024-0512-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2024-0512-banner/sdr-small.jpg" srcset="/images/sota-2024-0512-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Rounded rock outcrops with a stack of balanced boulders in the foreground, dark forested hills behind them, and a snowy mountain range on the horizon under a blue sky with white clouds" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-nd-393/">8185 W6/ND-393</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-11">11 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Rock crags in the Benton Range, a short walk from the end of a dirt road: twice right after Banner Ridge, with the kids and Derek W7DLZ.</p>
+        <p class="more"><a href="/w6-nd-393/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-nd-029/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-1560-banner/hdr-small.avif 1008w, /images/sota-2024-1560-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-1560-banner/sdr-avif-small.avif 1008w, /images/sota-2024-1560-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2024-1560-banner/sdr-small.jpg" srcset="/images/sota-2024-1560-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A long bare mountain range across a wide, pale valley with a few green fields, and hills covered with dark pines in the foreground, under a blue sky" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-nd-029/">Banner Ridge W6/ND-029</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-11">11 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A short, steep walk with no trail from a good dirt road in the Benton Range, with the White Mountains across the valley: twice the first summit of the day, with the kids and Derek W7DLZ.</p>
+        <p class="more"><a href="/w6-nd-029/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-ns-229/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0571-banner/hdr-small.avif 1008w, /images/sota-2025-0571-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0571-banner/sdr-avif-small.avif 1008w, /images/sota-2025-0571-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2025-0571-banner/sdr-small.jpg" srcset="/images/sota-2025-0571-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A white fire lookout with a pointed roof on a rocky summit, a low gray concrete building beside it and a hiker on the slope to the right, under a blue sky" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-ns-229/">Wildcat Ridge W6/NS-229</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-10">10 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A rarely activated ridge near Susanville, with Derek W7DLZ: young aspens, old snow, and only four contacts.</p>
+        <p class="more"><a href="/w6-ns-229/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-ns-193/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0198-banner/hdr-small.avif 1008w, /images/sota-2022-0198-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0198-banner/sdr-avif-small.avif 1008w, /images/sota-2022-0198-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2022-0198-banner/sdr-small.jpg" srcset="/images/sota-2022-0198-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Tall firs against a blue sky with white clouds, and far off between them a lake below forested hills" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-ns-193/">Sagehen Hills W6/NS-193</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-09">9 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Ten years to the day after the first activation: a short walk on a bike trail, the first of two summits with Derek W7DLZ that day, and Stampede Reservoir from the top.</p>
+        <p class="more"><a href="/w6-ns-193/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-ns-123/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0203-banner/hdr-small.avif 1008w, /images/sota-2022-0203-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0203-banner/sdr-avif-small.avif 1008w, /images/sota-2022-0203-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2022-0203-banner/sdr-small.jpg" srcset="/images/sota-2022-0203-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Independence Lake far below, long and blue in a forested canyon, a lone fir on the right, hazy ridges and valleys to the horizon under white clouds" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-ns-123/">Carpenter Ridge W6/NS-123</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-09">9 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Rough roads, a steep traverse that convinced me to carry hiking poles, and a picnic lunch above Independence Lake.</p>
+        <p class="more"><a href="/w6-ns-123/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-nc-537/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0810-banner/hdr-small.avif 1008w, /images/sota-2026-0810-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0810-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0810-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-0810-banner/sdr-small.jpg" srcset="/images/sota-2026-0810-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Bare, burned trees in front of forested ridges falling away to the south, young green growth below, the ocean in the haze on the horizon" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-nc-537/">McAbee Mountain W6/NC-537</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-09">9 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Take two, through the burned redwoods of Big Basin: the worst crawl in a long time to get into the zone, and a runner heading up the trail to get down.</p>
+        <p class="more"><a href="/w6-nc-537/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-nc-536/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0364-banner/hdr-small.avif 1008w, /images/sota-2023-0364-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0364-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0364-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2023-0364-banner/sdr-small.jpg" srcset="/images/sota-2023-0364-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="An Icom IC-705 on the forest floor among ferns and dry redwood twigs, tuned to 7.178 MHz, its coax running off into the brush" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-nc-536/">Flint Ridge W6/NC-536</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-09">9 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>An ethereal redwood forest, an overgrown trail, and a long wait on a steep slope for the fourth contact.</p>
+        <p class="more"><a href="/w6-nc-536/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7o-ce-032/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1005-banner/hdr-small.avif 1008w, /images/sota-2026-1005-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1005-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1005-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-1005-banner/sdr-small.jpg" srcset="/images/sota-2026-1005-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="The Odell Butte fire lookout on its wooden tower, stairs climbing the dark summit rocks below it, tall firs on both sides, blue sky with thin clouds" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7o-ce-032/">Odell Butte W7O/CE-032</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-02">2 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A fire lookout and a radio site at the end of a gravel road: our fourth summit on the Saturday of the 2026 campout, with S2S on 2m to the summits all around.</p>
+        <p class="more"><a href="/w7o-ce-032/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7o-cs-010/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0989-pano-banner/hdr-small.avif 1008w, /images/sota-2026-0989-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0989-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0989-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-0989-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-0989-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake deep blue from the top of Applegate Peak, Wizard Island and the far rim beyond, Mount Thielsen on the horizon, summit rocks and a pine in front" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7o-cs-010/">Applegate Peak W7O/CS-010</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-01">1 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Over Garfield Peak and along the rim of Crater Lake, cross-country to Applegate: alone at the end of the 2025 campout, and with a party of five in 2026, on the way to the next one.</p>
+        <p class="more"><a href="/w7o-cs-010/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7o-cs-008/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-1565-banner/hdr-small.avif 1008w, /images/sota-2025-1565-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-1565-banner/sdr-avif-small.avif 1008w, /images/sota-2025-1565-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2025-1565-banner/sdr-small.jpg" srcset="/images/sota-2025-1565-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake from the top of Hillman Peak, Wizard Island in the middle, the far rim and white clouds beyond, dark rocks in front" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7o-cs-008/">Hillman Peak W7O/CS-008</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-12-01">1 December 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A short hike that looks easy on paper. In 2025, a balancing act below a vertical rock face, just short of the top; in 2026, the edge of the activation zone with the kids, trading contacts with a father and son who came over from Mount Scott.</p>
+        <p class="more"><a href="/w7o-cs-008/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7o-cs-009/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0650-banner/hdr-small.avif 1008w, /images/sota-2025-0650-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0650-banner/sdr-avif-small.avif 1008w, /images/sota-2025-0650-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2025-0650-banner/sdr-small.jpg" srcset="/images/sota-2025-0650-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake in its caldera from Dutton Ridge, rocky cliffs on both sides, the far rim and a sky with small clouds" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7o-cs-009/">Dutton Ridge W7O/CS-009</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-30">30 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Straight up from Sun Notch to a front-row view of Crater Lake, a shady spot on the cliff edge, Alex AC6M met in person at last, and S2S with the campout&#x27;s summits all around.</p>
+        <p class="more"><a href="/w7o-cs-009/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7o-cs-003/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-1564-banner/hdr-small.avif 1008w, /images/sota-2025-1564-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-1564-banner/sdr-avif-small.avif 1008w, /images/sota-2025-1564-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2025-1564-banner/sdr-small.jpg" srcset="/images/sota-2025-1564-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Crater Lake and Wizard Island seen from high on Mount Scott, the steep caldera walls beyond, forest and meadows in front, butterflies in the sky" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7o-cs-003/">Mount Scott W7O/CS-003</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-30">30 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>The highest point in Crater Lake National Park, twice from the W7O/PNW SOTA Campout: continuous S2S pile-ups above the bluest lake, a river of butterflies around the summit, and a ground squirrel eating them one by one.</p>
+        <p class="more"><a href="/w7o-cs-003/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7n-tr-007/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0934-pano-banner/hdr-small.avif 1008w, /images/sota-2026-0934-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0934-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0934-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-0934-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-0934-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Dark summit rocks spotted with yellow lichen climbing to a pink relay hut with antennas and a dish, under a clear blue sky, the Carson Valley far below on the right" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7n-tr-007/">Genoa Peak W7N/TR-007</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-30">30 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Two ways up Genoa Peak Road: a long walk in the rain, and a high-clearance drive past a brand-new side-by-side lying on its side in the middle of the road.</p>
+        <p class="more"><a href="/w7n-tr-007/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7n-tr-006/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0184-banner/hdr-small.avif 1008w, /images/sota-2022-0184-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0184-banner/sdr-avif-small.avif 1008w, /images/sota-2022-0184-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2022-0184-banner/sdr-small.jpg" srcset="/images/sota-2022-0184-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A thin vertical antenna on guy lines on the open, rocky summit, Lake Tahoe and its far shore below under a blue sky with small clouds" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7n-tr-006/">Snow Valley Peak W7N/TR-006</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-30">30 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A long walk on the Tahoe Rim Trail to meet David K7DMJ on top: news of his contact with France on the way up, geophysics and minerals on the summit, and Shack Sloth for Derek W7DLZ.</p>
+        <p class="more"><a href="/w7n-tr-006/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-ss-306/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2025-0591-banner/hdr-small.avif 1008w, /images/sota-2025-0591-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2025-0591-banner/sdr-avif-small.avif 1008w, /images/sota-2025-0591-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2025-0591-banner/sdr-small.jpg" srcset="/images/sota-2025-0591-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Two hikers, one with a red pack, climbing down a steep slope of pale pumice and scattered rocks, a few pines on the skyline under a clear blue sky" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-ss-306/">Deer Mountain W6/SS-306</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-30">30 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A short hike past the Inyo Craters, blasted open by steam about 650 years ago, with the kids and Derek W7DLZ, and a shortcut up a ridge that was too narrow to keep.</p>
+        <p class="more"><a href="/w6-ss-306/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-sn-032/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0954-pano-banner/hdr-small.avif 1008w, /images/sota-2026-0954-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0954-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0954-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-0954-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-0954-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Rows of dark, snow-streaked peaks of the Sierra under big white clouds, forest and meadows in the valleys below, seen from the top of Sonora Peak" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-sn-032/">Sonora Peak W6/SN-032</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-30">30 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Three trips to Sonora Peak: a slow scramble up the ridge with the kids, a summit guarded by a swarm, a flag for the 250th Fourth of July, and a clear call from Briones Hills, 138 miles away, on the way down.</p>
+        <p class="more"><a href="/w6-sn-032/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-ns-392/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0270-banner/hdr-small.avif 1008w, /images/sota-2022-0270-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0270-banner/sdr-avif-small.avif 1008w, /images/sota-2022-0270-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2022-0270-banner/sdr-small.jpg" srcset="/images/sota-2022-0270-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A lake in a wide valley below slopes of burned trees and yellow aspens, a dirt road winding down to it, blue ridges and clouds beyond" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-ns-392/">7779 W6/NS-392</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-30">30 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A short Class 2 climb above Heenan Lake, on the way to Leviathan Peak, with a twisted old tree on top and a register full of SOTA goats, Derek W7DLZ and Rob K6KM a month ahead of me.</p>
+        <p class="more"><a href="/w6-ns-392/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7n-wc-005/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-0165-banner/hdr-small.avif 1008w, /images/sota-2022-0165-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-0165-banner/sdr-avif-small.avif 1008w, /images/sota-2022-0165-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2022-0165-banner/sdr-small.jpg" srcset="/images/sota-2022-0165-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Granite boulders on the ridge top, a dark storm cloud with rain falling over a lake and far mountains beyond" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7n-wc-005/">Chickadee Ridge W7N/WC-005</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-28">28 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>An easy walk on the Tahoe Rim Trail with chickadees eating from your hand, a short scramble to a boulder-topped ridge, and a storm that cut the 2022 activation short.</p>
+        <p class="more"><a href="/w7n-wc-005/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7n-wc-004/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0378-banner/hdr-small.avif 1008w, /images/sota-2023-0378-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0378-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0378-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2023-0378-banner/sdr-small.jpg" srcset="/images/sota-2023-0378-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A red and white mast and other towers on the skyline above dead and living pines, lit by low evening sun under a clear sky" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7n-wc-004/">Slide Mountain W7N/WC-004</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-28">28 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>The other easy 10-pointer above the Mount Rose Highway: a steep service road to an antenna farm and a ski lift, a pen lost between the rocks, and enough RFI to send me to FT8.</p>
+        <p class="more"><a href="/w7n-wc-004/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7n-wc-001/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2024-0550-banner/hdr-small.avif 1008w, /images/sota-2024-0550-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2024-0550-banner/sdr-avif-small.avif 1008w, /images/sota-2024-0550-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2024-0550-banner/sdr-small.jpg" srcset="/images/sota-2024-0550-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A low wall of stacked rocks on the summit ridge, the rocky top of Mount Rose beyond it, under a sky full of small white clouds" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7n-wc-001/">Mount Rose W7N/WC-001</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-28">28 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>The highest summit above Lake Tahoe&#x27;s north shore: a popular trail past a waterfall, a long summit ridge, and three activators on top the same morning, which is how I met Derek W7DLZ and David K7DMJ.</p>
+        <p class="more"><a href="/w7n-wc-001/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7n-wc-003/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1155-banner/hdr-small.avif 1008w, /images/sota-2022-1155-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1155-banner/sdr-avif-small.avif 1008w, /images/sota-2022-1155-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2022-1155-banner/sdr-small.jpg" srcset="/images/sota-2022-1155-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A snowy ridge with scattered pines falling away to forested hills, a peak with radio towers on the left and a lake in the valley far beyond" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7n-wc-003/">Tamarack Peak W7N/WC-003</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-27">27 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Three times up the peak next to Mount Rose: in April snow among the skiers, with the day it clicked and the worst sunburn of my life; on a rushed Friday with Slide Mountain after; and with the kids, who built their mascots a log shelter.</p>
+        <p class="more"><a href="/w7n-wc-003/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-ns-296/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1116-pano-banner/hdr-small.avif 1008w, /images/sota-2026-1116-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1116-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1116-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-1116-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-1116-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A hiker crossing low brush and young pines on the ridge, with Lake Spaulding and forested Sierra ridges beyond" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-ns-296/">Clyde Mountain W6/NS-296</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-27">27 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A steep bushwhack off Bowman Lake Road with our friend Derek W7DLZ: old jeep trails that lead nowhere, manzanita to swim through, and 10m for the 2024 challenge.</p>
+        <p class="more"><a href="/w6-ns-296/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w7n-wc-002/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2022-1547-banner/hdr-small.avif 1008w, /images/sota-2022-1547-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2022-1547-banner/sdr-avif-small.avif 1008w, /images/sota-2022-1547-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2022-1547-banner/sdr-small.jpg" srcset="/images/sota-2022-1547-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A rocky summit with a row of wind-bent whitebark pines, bare light-gray peaks beyond, and a desert valley under big clouds on the left" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w7n-wc-002/">Mount Houghton W7N/WC-002</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-21">21 November 2026</time> · updated <time datetime="2026-11-24">24 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A long, pleasant walk with our friend Derek W7DLZ, past a lake and through ancient whitebark pines, to a windy summit with 15m open to Japan, Brazil and Australia.</p>
+        <p class="more"><a href="/w7n-wc-002/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-ne-020/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1138-banner/hdr-small.avif 1008w, /images/sota-2026-1138-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1138-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1138-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-1138-banner/sdr-small.jpg" srcset="/images/sota-2026-1138-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="A small weathered cabin with solar panels on its roof, on a dry, grassy summit above miles of forested ridges, under a cloudy sky" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-ne-020/">West Prospect Peak W6/NE-020</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-21">21 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>On the way home from our first California QSO Party: a fire lookout, a singing dog, and hours of great conversation. SOTA came second, and that was fine.</p>
+        <p class="more"><a href="/w6-ne-020/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-nc-244/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0353-banner/hdr-small.avif 1008w, /images/sota-2023-0353-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0353-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0353-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2023-0353-banner/sdr-small.jpg" srcset="/images/sota-2023-0353-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Lattice towers covered in dish antennas and a green equipment building on a grassy summit, fading into fog" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-nc-244/">Sunol Peak W6/NC-244</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-11-21">21 November 2026</time> · updated <time datetime="2026-11-24">24 November 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A summit that used to be hard to reach, now a public trail: three activations next to a noisy antenna farm, from 4 cold contacts to the three of us on the air.</p>
+        <p class="more"><a href="/w6-nc-244/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-sc-213/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0855-banner/hdr-small.avif 1008w, /images/sota-2026-0855-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0855-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0855-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-0855-banner/sdr-small.jpg" srcset="/images/sota-2026-0855-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="The antenna mast on a grassy slope at the base of Hawkins Peak&#x27;s summit rock, under pines" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-sc-213/">Hawkins Peak W6/SC-213</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-10-29">29 October 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>A 4 AM start by last week&#x27;s clock, stairs cut into the rock on the High Peaks, a volunteer with a Yagi, and a very hot way down Condor Gulch.</p>
+        <p class="more"><a href="/w6-sc-213/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-sc-153/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2023-0347-banner/hdr-small.avif 1008w, /images/sota-2023-0347-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2023-0347-banner/sdr-avif-small.avif 1008w, /images/sota-2023-0347-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2023-0347-banner/sdr-small.jpg" srcset="/images/sota-2023-0347-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="South Chalone trail" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-sc-153/">South Chalone Peak W6/SC-153</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-10-28">28 October 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Three ways into South Chalone&#x27;s activation zone: a summit decorated with trash, a snake that wouldn&#x27;t move, and 15m open to Japan from deep in the brush.</p>
+        <p class="more"><a href="/w6-sc-153/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-sc-149/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0826-banner/hdr-small.avif 1008w, /images/sota-2026-0826-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0826-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0826-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-0826-banner/sdr-small.jpg" srcset="/images/sota-2026-0826-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="North Chalone summit with the fire lookout tower" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-sc-149/">North Chalone Peak W6/SC-149</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-10-28">28 October 2026</time> · <a href="/sota/">SOTA</a></p>
+        <p>Three trips through the Bear Gulch caves to the fire lookout on North Chalone: 20m CW, and an Outhouse On The Air.</p>
+        <p class="more"><a href="/w6-sc-149/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-nc-386/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-0869-pano-banner/hdr-small.avif 1008w, /images/sota-2026-0869-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-0869-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-0869-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-0869-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-0869-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Panorama from the summit: the antenna mast in the grass, and Nicasio Reservoir below among green hills" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-nc-386/">Black Mountain W6/NC-386</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-10-26">26 October 2026</time> · <a href="/sota/">SOTA</a> · <span class="tag">First activation</span></p>
+        <p>The first ever activation of Black Mountain, on MALT&#x27;s Day on the Ranch: 40m for the regulars, 15m for DX, and a QRT mid-pileup.</p>
+        <p class="more"><a href="/w6-nc-386/">continue reading →</a></p>
+      </article>
+
+      <article class="card">
+        <a href="/w6-nc-362/" tabindex="-1" aria-hidden="true"><div class="banner cropped">
+          <picture>
+            <source media="screen and (dynamic-range: high)" type="image/avif" srcset="/images/sota-2026-1129-pano-banner/hdr-small.avif 1008w, /images/sota-2026-1129-pano-banner/hdr-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <source media="screen" type="image/avif" srcset="/images/sota-2026-1129-pano-banner/sdr-avif-small.avif 1008w, /images/sota-2026-1129-pano-banner/sdr-avif-large.avif 2016w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)">
+            <img src="/images/sota-2026-1129-pano-banner/sdr-small.jpg" srcset="/images/sota-2026-1129-pano-banner/sdr-small.jpg 1008w" sizes="(min-width: 64em) min(63rem, calc(100vw - 19rem)), (min-width: 40em) min(63rem, calc(100vw - 4rem)), calc(100vw - 2rem)" alt="Panorama from the activation point: grassy ridges, the summit on the right, Nicasio Reservoir on the left and Black Mountain just to its right" width="2016" height="672" decoding="async">
+          </picture>
+        </div></a>
+        <h3><a href="/w6-nc-362/">Hicks Mountain W6/NC-362</a></h3>
+        <p class="meta">AJ6X · <time datetime="2026-10-26">26 October 2026</time> · <a href="/sota/">SOTA</a> · <span class="tag">First activation</span></p>
+        <p>The first ever activation of a private Marin summit, on a MALT ranch hike: six contacts on 40m CW, with seven minutes to spare.</p>
+        <p class="more"><a href="/w6-nc-362/">continue reading →</a></p>
+      </article>
+
+    </section>
+  </main>
+  <footer class="site">
+    © 2026 G Blaj · <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> · <a href="/about/#made">One of one</a>
+  </footer>
+  <img class="count" src="https://aj6x.goatcounter.com/count?p=%2F&amp;t=AJ6X" alt="" width="1" height="1" referrerpolicy="no-referrer-when-downgrade">
+</body>
+</html>

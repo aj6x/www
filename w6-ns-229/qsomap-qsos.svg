@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2016 2016" width="2016" height="2016" class="qsos" font-family='"Roboto Condensed", "Avenir Next Condensed", "Arial Narrow", sans-serif' role="group" aria-label="QSOs">
+<metadata><georef xmlns="https://aj6x.com/ns/georef" crs="+proj=aeqd +lat_0=40.260600 +lon_0=-120.628300" projection="azimuthal equidistant around the summit" centre-x="1008" centre-y="1008" radius-px="1008" radius-km="947" radial-scale="linear"/></metadata>
+<g fill="none" stroke-linecap="round">
+<path d="M1008.0,1008.0L1271.5,1782.2" stroke="#ffffff" stroke-opacity="0.6" stroke-width="8.8"/>
+<path d="M1008.0,1008.0L883.2,1326.4" stroke="#ffffff" stroke-opacity="0.6" stroke-width="8.8"/>
+<path d="M1008.0,1008.0L875.3,117.8" stroke="#ffffff" stroke-opacity="0.6" stroke-width="8.8"/>
+<path d="M1008.0,1008.0L1076.8,1100.2" stroke="#ffffff" stroke-opacity="0.6" stroke-width="8.8"/>
+<path d="M1008.0,1008.0L1271.5,1782.2" stroke="#5959ff" stroke-width="3.8"/>
+<path d="M1008.0,1008.0L883.2,1326.4" stroke="#5959ff" stroke-width="3.8"/>
+<path d="M1008.0,1008.0L875.3,117.8" stroke="#5959ff" stroke-width="3.8"/>
+<path d="M1008.0,1008.0L1076.8,1100.2" stroke="#5959ff" stroke-width="3.8"/>
+</g>
+<circle cx="898.3" cy="1366.1" r="8.2" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="8.2"/>
+<circle cx="898.3" cy="1366.1" r="8.2" fill="none" stroke="#5959ff" stroke-width="4.1"/>
+<circle cx="859.4" cy="1345.8" r="8.2" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="8.2"/>
+<circle cx="859.4" cy="1345.8" r="8.2" fill="none" stroke="#5959ff" stroke-width="4.1"/>
+<circle cx="1364.4" cy="1848.1" r="8.2" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="8.2"/>
+<circle cx="1364.4" cy="1848.1" r="8.2" fill="none" stroke="#5959ff" stroke-width="4.1"/>
+<circle cx="1271.5" cy="1782.2" r="11.0" fill="#5959ff" stroke="#ffffff" stroke-width="3.1"/>
+<circle cx="883.2" cy="1326.4" r="11.0" fill="#5959ff" stroke="#ffffff" stroke-width="3.1"/>
+<circle cx="875.3" cy="117.8" r="11.0" fill="#5959ff" stroke="#ffffff" stroke-width="3.1"/>
+<circle cx="1076.8" cy="1100.2" r="11.0" fill="#5959ff" stroke="#ffffff" stroke-width="3.1"/>
+<path d="M1008.0,991.0l16.4,28.3h-32.9z" fill="#ffffff" stroke="#001018" stroke-width="3.8" stroke-linejoin="round"/>
+<circle class="hit" cx="898.3" cy="1366.1" r="12.6" fill="transparent" tabindex="0" aria-label="N6TV heard AJ6X · 40m CW · 5 dB · 12 wpm · 23:34Z"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="917.2" y="1336.1" width="874.1" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="929.8" y="1378.2">N6TV heard AJ6X · 40m CW · 5 dB · 12 wpm · 23:34Z</text></g>
+<circle class="hit" cx="859.4" cy="1345.8" r="12.6" fill="transparent" tabindex="0" aria-label="W6YX heard AJ6X · 40m CW · 19 dB · 12 wpm · 23:34Z; W6YX heard AJ6X · 40m CW · 22 dB · 12 wpm · 23:44Z"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="878.3" y="1293.3" width="891.5" height="104.9" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="890.9" y="1335.4">W6YX heard AJ6X · 40m CW · 19 dB · 12 wpm · 23:34Z</text><text x="890.9" y="1380.4">W6YX heard AJ6X · 40m CW · 22 dB · 12 wpm · 23:44Z</text></g>
+<circle class="hit" cx="1364.4" cy="1848.1" r="12.6" fill="transparent" tabindex="0" aria-label="NT6Q heard AJ6X · 40m CW · 14 dB · 12 wpm · 23:44Z"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="454.1" y="1818.2" width="891.5" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="466.7" y="1860.3">NT6Q heard AJ6X · 40m CW · 14 dB · 12 wpm · 23:44Z</text></g>
+<circle class="hit" cx="1271.5" cy="1782.2" r="22.1" fill="transparent" tabindex="0" aria-label="W6LEN · 40m CW"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="975.4" y="1752.2" width="267.8" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="988.0" y="1794.3">W6LEN · 40m CW</text></g>
+<circle class="hit" cx="883.2" cy="1326.4" r="22.1" fill="transparent" tabindex="0" aria-label="KN6OMN · 40m CW"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="911.5" y="1296.5" width="285.1" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="924.1" y="1338.5">KN6OMN · 40m CW</text></g>
+<circle class="hit" cx="875.3" cy="117.8" r="22.1" fill="transparent" tabindex="0" aria-label="WU7H · 40m CW"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="903.7" y="87.9" width="250.4" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="916.3" y="130.0">WU7H · 40m CW</text></g>
+<circle class="hit" cx="1076.8" cy="1100.2" r="22.1" fill="transparent" tabindex="0" aria-label="AE7I · 40m CW"/>
+<g class="tip" font-size="34.6" fill="#ffffff"><rect x="798.0" y="1070.3" width="250.4" height="59.8" rx="9.4" fill="#001018" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.9"/><text x="810.6" y="1112.3">AE7I · 40m CW</text></g>
+</svg>
